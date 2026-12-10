@@ -1,0 +1,5030 @@
+{
+  "dataset": "ARTIST RADAR",
+  "schema_version": "1.0.0",
+  "as_of_date": "2026-12-09",
+  "timezone": "Asia/Seoul",
+  "language": "ko",
+  "scope_notes": [
+    "이 데이터는 2026-12-09 한국시간 기준으로 공개 근거에서 확인한 주요 관계를 담는다. 팀 레코드는 단체 활동을 기본으로 하며, 개인 계약·멤버 변동은 별도 범위로 표시했다.",
+    "기간은 레코드에 적힌 활동·계약·공개일의 범위다. 공개일만 알 수 있는 작품·캠페인은 공개일을 시작일로 기록했다. 선정·갱신·예정 공개는 발표일에 적었다. 연·월 단위 날짜는 확인된 정밀도를 유지했다.",
+    "미확인(JSON null)은 공개 근거에서 값을 특정하지 못했다는 뜻이다. 과거 광고 캠페인 참여만 확인된 경우 계약의 현재 유효 상태를 추정할 수 없다. 운영 기업은 캠페인 시장의 공개 주체를 우선 기록했고, 별도 확인된 브랜드 소유사와 플랫폼은 각각 기록했다.",
+    "해외 활동은 확인된 일부 사례다. 지역 코드는 국가·시장 단위이며 목록은 근거에서 확인한 범위다. 발표·취소 행은 실제 공연 이력에서 제외한다.",
+    "보도에 인용된 공식 입장은 발표된 내용의 근거로 사용했다. 공연·공개·방영은 공개 일정 또는 시행 보도로 확인했으며 배급·상영 지속 여부는 별도 확인이 필요하다."
+  ],
+  "relation_types": {
+    "agency": "소속·매니지먼트",
+    "brand": "광고·브랜드",
+    "collaboration": "공식 협업",
+    "appearance": "출연작",
+    "performance": "공개 공연",
+    "membership": "멤버·활동 범위",
+    "name_change": "활동명 변경",
+    "overseas": "해외 활동"
+  },
+  "status_definitions": {
+    "current": {
+      "label": "현재 확인",
+      "validity": "active",
+      "definition": "기준일 공개 자료에서 지속 관계 또는 진행 중인 활동으로 확인된다."
+    },
+    "past": {
+      "label": "과거 확인",
+      "validity": "historical",
+      "definition": "과거 공개 활동이나 종료가 확인된 관계다. 캠페인 이력으로 상위 계약의 종료일을 추정하지 않는다."
+    },
+    "unknown": {
+      "label": "현재 유효성 미확인",
+      "validity": "unverified",
+      "definition": "발표 또는 과거 관계의 근거가 있고 기준일 유효 여부는 미확인이다."
+    },
+    "announced": {
+      "label": "발표됨",
+      "validity": "planned",
+      "definition": "공식 발표가 확인된 예정 활동이다."
+    },
+    "cancelled": {
+      "label": "취소됨",
+      "validity": "cancelled",
+      "definition": "발표됐던 일정의 취소가 확인됐다."
+    }
+  },
+  "date_format": "ISO 8601 reduced precision (YYYY, YYYY-MM, YYYY-MM-DD) or null",
+  "artists": [
+    {
+      "artist_id": "bts",
+      "name": "BTS",
+      "type": "group",
+      "aliases": [
+        "방탄소년단"
+      ],
+      "former_names": [],
+      "agency": "BIGHIT MUSIC",
+      "agency_relation_id": "bts-01",
+      "name_evidence": [
+        {
+          "title": "PROFILE | BTS | BIGHIT MUSIC",
+          "url": "https://bighitsmusic.com/bts/profile"
+        },
+        {
+          "title": "All BTS members renew contract with BigHit | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20230925004600315"
+        }
+      ],
+      "relation_ids": [
+        "bts-01",
+        "bts-02",
+        "bts-03",
+        "bts-04",
+        "bts-05",
+        "bts-06",
+        "bts-07"
+      ]
+    },
+    {
+      "artist_id": "blackpink",
+      "name": "BLACKPINK",
+      "type": "group",
+      "aliases": [
+        "블랙핑크"
+      ],
+      "former_names": [],
+      "agency": null,
+      "agency_relation_id": "blackpink-01",
+      "name_evidence": [
+        {
+          "title": "YG Entertainment 공식 BLACKPINK 프로필",
+          "url": "https://www.ygfamily.com/en/artists/blackpink/profile"
+        },
+        {
+          "title": "Blackpink removed from YG Entertainment's exclusive artist contract list",
+          "url": "https://www.koreajoongangdaily.com/entertainment/blackpink-absent-from-ygs-latest-exclusive-contract-list-for-q3/12975680"
+        }
+      ],
+      "relation_ids": [
+        "blackpink-01",
+        "blackpink-02",
+        "blackpink-03",
+        "blackpink-04",
+        "blackpink-05",
+        "blackpink-06"
+      ]
+    },
+    {
+      "artist_id": "seventeen",
+      "name": "SEVENTEEN",
+      "type": "group",
+      "aliases": [
+        "세븐틴"
+      ],
+      "former_names": [],
+      "agency": "PLEDIS Entertainment",
+      "agency_relation_id": "seventeen-01",
+      "name_evidence": [
+        {
+          "title": "Profile - SEVENTEEN 공식 홈페이지",
+          "url": "https://www.pledis.co.kr/artist/detail/seventeen/profile/"
+        }
+      ],
+      "relation_ids": [
+        "seventeen-01",
+        "seventeen-02",
+        "seventeen-03",
+        "seventeen-04",
+        "seventeen-05",
+        "seventeen-06",
+        "seventeen-07"
+      ]
+    },
+    {
+      "artist_id": "stray-kids",
+      "name": "Stray Kids",
+      "type": "group",
+      "aliases": [
+        "스트레이 키즈"
+      ],
+      "former_names": [],
+      "agency": "JYP Entertainment",
+      "agency_relation_id": "stray-kids-01",
+      "name_evidence": [
+        {
+          "title": "Stray Kids : Profile",
+          "url": "https://straykids.jype.com/profile"
+        },
+        {
+          "title": "스트레이 키즈, 멤버 전원 JYP엔터와 재계약…\"두터운 믿음 바탕으로\"",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1007727837"
+        }
+      ],
+      "relation_ids": [
+        "stray-kids-01",
+        "stray-kids-02",
+        "stray-kids-03",
+        "stray-kids-04",
+        "stray-kids-05"
+      ]
+    },
+    {
+      "artist_id": "aespa",
+      "name": "aespa",
+      "type": "group",
+      "aliases": [
+        "에스파"
+      ],
+      "former_names": [],
+      "agency": "SM Entertainment",
+      "agency_relation_id": "aespa-01",
+      "name_evidence": [
+        {
+          "title": "Microsoft PowerPoint - 3Q26_PPT(ENG)_실적_F",
+          "url": "https://cdn2.smentertainment.com/wp-content/uploads/2026/11/04135142/3Q26_%EC%8B%A4%EC%A0%81%EB%B0%9C%ED%91%9C_Eng_vF-2.pdf#page=7"
+        }
+      ],
+      "relation_ids": [
+        "aespa-01",
+        "aespa-02",
+        "aespa-03",
+        "aespa-04",
+        "aespa-05",
+        "aespa-06"
+      ]
+    },
+    {
+      "artist_id": "ive",
+      "name": "IVE",
+      "type": "group",
+      "aliases": [
+        "아이브"
+      ],
+      "former_names": [],
+      "agency": "STARSHIP Entertainment",
+      "agency_relation_id": "ive-01",
+      "name_evidence": [
+        {
+          "title": "STARSHIP Entertainment",
+          "url": "https://www.starship-ent.com/musician/ive"
+        }
+      ],
+      "relation_ids": [
+        "ive-01",
+        "ive-02",
+        "ive-03",
+        "ive-04",
+        "ive-05",
+        "ive-06"
+      ]
+    },
+    {
+      "artist_id": "newjeans",
+      "name": "NewJeans",
+      "type": "group",
+      "aliases": [
+        "뉴진스"
+      ],
+      "former_names": [],
+      "agency": "ADOR",
+      "agency_relation_id": "newjeans-01",
+      "name_evidence": [
+        {
+          "title": "[NOTICE] Update on NewJeans Members’ Activities",
+          "url": "https://weverse.io/newjeansofficial/notice/41702"
+        },
+        {
+          "title": "Yonhap — NewJeans to return in first half of 2027 with Haerin, Hyein",
+          "url": "https://en.yna.co.kr/view/AEN20261208005651315"
+        }
+      ],
+      "relation_ids": [
+        "newjeans-01",
+        "newjeans-02",
+        "newjeans-03",
+        "newjeans-04",
+        "newjeans-05",
+        "newjeans-06",
+        "newjeans-07",
+        "newjeans-08"
+      ]
+    },
+    {
+      "artist_id": "le-sserafim",
+      "name": "LE SSERAFIM",
+      "type": "group",
+      "aliases": [
+        "르세라핌"
+      ],
+      "former_names": [],
+      "agency": "SOURCE MUSIC",
+      "agency_relation_id": "le-sserafim-01",
+      "name_evidence": [
+        {
+          "title": "SOURCE MUSIC",
+          "url": "https://sourcemusic.com/en/lesserafim/profile"
+        },
+        {
+          "title": "Le Sserafim drops new single 'Made My Night' | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20260911005100315?section=culture%2Fk-pop"
+        }
+      ],
+      "relation_ids": [
+        "le-sserafim-01",
+        "le-sserafim-02",
+        "le-sserafim-03",
+        "le-sserafim-04",
+        "le-sserafim-05",
+        "le-sserafim-06"
+      ]
+    },
+    {
+      "artist_id": "twice",
+      "name": "TWICE",
+      "type": "group",
+      "aliases": [
+        "트와이스"
+      ],
+      "former_names": [],
+      "agency": "JYP Entertainment",
+      "agency_relation_id": "twice-01",
+      "name_evidence": [
+        {
+          "title": "TWICE : Profile",
+          "url": "https://twice.jype.com/Default/Profile"
+        },
+        {
+          "title": "K-Pop Superstars TWICE Announce WORLD TOUR Across North America, Europe, & The UK",
+          "url": "https://news.livenationentertainment.com/news/k-pop-superstars-twice-announce-world-tour-across-north-america-europe-the-uk"
+        }
+      ],
+      "relation_ids": [
+        "twice-01",
+        "twice-02",
+        "twice-03",
+        "twice-04",
+        "twice-05"
+      ]
+    },
+    {
+      "artist_id": "nct",
+      "name": "NCT",
+      "type": "group",
+      "aliases": [
+        "엔시티"
+      ],
+      "former_names": [],
+      "agency": "SM Entertainment",
+      "agency_relation_id": "nct-01",
+      "name_evidence": [
+        {
+          "title": "2024 SM ENTERTAINMENT Sustainability Report",
+          "url": "https://cdn2.smentertainment.com/wp-content/uploads/2025/07/2024-SM-Entertainment-Sustainability-Report_EN-1.pdf#page=15"
+        },
+        {
+          "title": "(LEAD) Mark leaves SM Entertainment after 10 years with NCT | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20260403007651315"
+        }
+      ],
+      "relation_ids": [
+        "nct-01",
+        "nct-02",
+        "nct-03",
+        "nct-04",
+        "nct-05",
+        "nct-06",
+        "nct-07"
+      ]
+    },
+    {
+      "artist_id": "riize",
+      "name": "RIIZE",
+      "type": "group",
+      "aliases": [
+        "라이즈"
+      ],
+      "former_names": [],
+      "agency": "SM Entertainment",
+      "agency_relation_id": "riize-01",
+      "name_evidence": [
+        {
+          "title": "RIIZE named as Louis Vuitton's new house ambassador - The Korea Times",
+          "url": "https://www.koreatimes.co.kr/www/art/2023/12/732_364944.html"
+        },
+        {
+          "title": "RIIZE Concludes First World Tour With 420,000 Fans",
+          "url": "https://www.chosun.com/english/kpop-culture-en/2026/03/09/3DTR6VOPMVEQLJBFEVGH4E33GM/"
+        }
+      ],
+      "relation_ids": [
+        "riize-01",
+        "riize-02",
+        "riize-03",
+        "riize-04",
+        "riize-05",
+        "riize-06"
+      ]
+    },
+    {
+      "artist_id": "illit",
+      "name": "ILLIT",
+      "type": "group",
+      "aliases": [
+        "아일릿"
+      ],
+      "former_names": [],
+      "agency": "BELIFT LAB",
+      "agency_relation_id": "illit-01",
+      "name_evidence": [
+        {
+          "title": "빌리프랩 | BELIFT LAB",
+          "url": "https://beliftlab.com/artist/profile/ILLIT?lang=ko"
+        }
+      ],
+      "relation_ids": [
+        "illit-01",
+        "illit-02",
+        "illit-03",
+        "illit-04",
+        "illit-05",
+        "illit-06"
+      ]
+    },
+    {
+      "artist_id": "i-dle",
+      "name": "i-dle",
+      "type": "group",
+      "aliases": [
+        "아이들",
+        "(여자)아이들",
+        "(G)I-DLE"
+      ],
+      "former_names": [
+        "(여자)아이들",
+        "(G)I-DLE"
+      ],
+      "agency": "Cube Entertainment",
+      "agency_relation_id": "i-dle-01",
+      "name_evidence": [
+        {
+          "title": "(G)I-DLE rebrands as i-dle for fresh start on 7th anniversary - The Korea Times",
+          "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20250502/gi-dle-rebrands-as-i-dle-for-fresh-start-on-7th-anniversary/"
+        },
+        {
+          "title": "デビュー7周年の(G)I-DLE、「i-dle」にグループ名を変更・・・括弧を取って新たなる飛躍 | VT CUBE JAPAN 株式会社のプレスリリース",
+          "url": "https://prtimes.jp/main/html/rd/p/000000059.000124555.html"
+        }
+      ],
+      "relation_ids": [
+        "i-dle-01",
+        "i-dle-02",
+        "i-dle-03",
+        "i-dle-04",
+        "i-dle-05",
+        "i-dle-06",
+        "i-dle-07"
+      ]
+    },
+    {
+      "artist_id": "iu",
+      "name": "IU",
+      "type": "solo",
+      "aliases": [
+        "아이유"
+      ],
+      "former_names": [],
+      "agency": "EDAM Entertainment",
+      "agency_relation_id": "iu-01",
+      "name_evidence": [
+        {
+          "title": "EDAM Entertainment",
+          "url": "https://edam-ent.com/eng/sub03/sub03_0301_view"
+        },
+        {
+          "title": "IU to release new digital single next week | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20260904002900315"
+        }
+      ],
+      "relation_ids": [
+        "iu-01",
+        "iu-02",
+        "iu-03",
+        "iu-04",
+        "iu-05",
+        "iu-06",
+        "iu-07"
+      ]
+    },
+    {
+      "artist_id": "lim-young-woong",
+      "name": "임영웅",
+      "type": "solo",
+      "aliases": [
+        "Lim Young Woong"
+      ],
+      "former_names": [],
+      "agency": "물고기뮤직",
+      "agency_relation_id": "lim-young-woong-01",
+      "name_evidence": [
+        {
+          "title": "스타디움 하늘빛 물들인 임영웅…누적 관객 100만명 기록 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20260907041400005"
+        }
+      ],
+      "relation_ids": [
+        "lim-young-woong-01",
+        "lim-young-woong-02",
+        "lim-young-woong-03",
+        "lim-young-woong-04",
+        "lim-young-woong-05",
+        "lim-young-woong-06",
+        "lim-young-woong-07"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "entity_id": "e-001",
+      "name": "BIGHIT MUSIC",
+      "type": "organization",
+      "aliases": [
+        "빅히트 뮤직",
+        "Big Hit Music"
+      ]
+    },
+    {
+      "entity_id": "e-002",
+      "name": "McDonald’s",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-003",
+      "name": "McDonald’s Corporation",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-004",
+      "name": "Samsung Electronics",
+      "type": "organization",
+      "aliases": [
+        "삼성전자",
+        "Galaxy"
+      ]
+    },
+    {
+      "entity_id": "e-005",
+      "name": "BTS THE COMEBACK LIVE • ARIRANG",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-006",
+      "name": "Netflix",
+      "type": "organization",
+      "aliases": [
+        "넷플릭스"
+      ]
+    },
+    {
+      "entity_id": "e-007",
+      "name": "BTS WORLD TOUR ‘ARIRANG’ 서울 광화문 컴백 공연",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-008",
+      "name": "BTS WORLD TOUR ‘ARIRANG’ 도쿄돔",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-009",
+      "name": "YG Entertainment",
+      "type": "organization",
+      "aliases": [
+        "YG엔터테인먼트",
+        "와이지엔터테인먼트",
+        "YG"
+      ]
+    },
+    {
+      "entity_id": "e-010",
+      "name": "OREO",
+      "type": "brand",
+      "aliases": [
+        "오레오"
+      ]
+    },
+    {
+      "entity_id": "e-011",
+      "name": "Mondelēz International",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-012",
+      "name": "Lady Gaga",
+      "type": "person",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-013",
+      "name": "BLACKPINK: Light Up the Sky",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-014",
+      "name": "BLACKPINK WORLD TOUR <DEADLINE> 홍콩",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-015",
+      "name": "PLEDIS Entertainment",
+      "type": "organization",
+      "aliases": [
+        "플레디스 엔터테인먼트"
+      ]
+    },
+    {
+      "entity_id": "e-016",
+      "name": "UNESCO",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-017",
+      "name": "Airbnb",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-018",
+      "name": "SEVENTEEN WORLD TOUR ‘NEW_’",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-019",
+      "name": "SEVENTEEN WORLD TOUR ‘NEW_’",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-020",
+      "name": "Glastonbury Pyramid Stage",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-021",
+      "name": "JYP Entertainment",
+      "type": "organization",
+      "aliases": [
+        "JYP엔터테인먼트",
+        "JYP"
+      ]
+    },
+    {
+      "entity_id": "e-022",
+      "name": "A BATHING APE (BAPE)",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-023",
+      "name": "Arcane 시즌 2",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-024",
+      "name": "Stray Kids: The dominATE Experience",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-025",
+      "name": "Live Nation Studios",
+      "type": "organization",
+      "aliases": [
+        "라이브 네이션 스튜디오"
+      ]
+    },
+    {
+      "entity_id": "e-026",
+      "name": "Stray Kids World Tour <dominATE> SoFi Stadium",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-027",
+      "name": "SM Entertainment",
+      "type": "organization",
+      "aliases": [
+        "SM엔터테인먼트",
+        "에스엠"
+      ]
+    },
+    {
+      "entity_id": "e-028",
+      "name": "Givenchy",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-029",
+      "name": "Crocs",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-030",
+      "name": "Crocs Japan",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-031",
+      "name": "aespa: WORLD TOUR in cinemas",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-032",
+      "name": "SYNK : PARALLEL LINE in TOKYO DOME",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-033",
+      "name": "STARSHIP Entertainment",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-034",
+      "name": "Pepsi",
+      "type": "brand",
+      "aliases": [
+        "펩시"
+      ]
+    },
+    {
+      "entity_id": "e-035",
+      "name": "PepsiCo",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-036",
+      "name": "Suntory Beverage & Food",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-037",
+      "name": "IVE THE 1ST WORLD TOUR in CINEMA",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-038",
+      "name": "Lollapalooza Chicago",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-039",
+      "name": "ADOR",
+      "type": "organization",
+      "aliases": [
+        "어도어"
+      ]
+    },
+    {
+      "entity_id": "e-040",
+      "name": "Danielle",
+      "type": "person",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-041",
+      "name": "Haerin·Hyein·Minji·Hanni 활동 계획",
+      "type": "activity_plan",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-042",
+      "name": "Coca-Cola Zero Sugar",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-043",
+      "name": "The Coca-Cola Company",
+      "type": "organization",
+      "aliases": [
+        "코카콜라 컴퍼니",
+        "코카-콜라 컴퍼니"
+      ]
+    },
+    {
+      "entity_id": "e-044",
+      "name": "롯데 ZERO",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-045",
+      "name": "株式会社ロッテ",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-046",
+      "name": "Riot Games",
+      "type": "organization",
+      "aliases": [
+        "라이엇 게임즈",
+        "리그 오브 레전드"
+      ]
+    },
+    {
+      "entity_id": "e-047",
+      "name": "유 퀴즈 온 더 블럭",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-048",
+      "name": "tvN",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-049",
+      "name": "Bunnies Camp 2024 Tokyo Dome",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-050",
+      "name": "SOURCE MUSIC",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-051",
+      "name": "Sony 1000X",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-052",
+      "name": "Sony Corporation",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-053",
+      "name": "Blizzard Entertainment",
+      "type": "organization",
+      "aliases": [
+        "블리자드 엔터테인먼트",
+        "Overwatch 2",
+        "오버워치"
+      ]
+    },
+    {
+      "entity_id": "e-054",
+      "name": "LE SSERAFIM – MAKE IT LOOK EASY",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-055",
+      "name": "EASY CRAZY HOT 월드투어",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-056",
+      "name": "Oishi",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-057",
+      "name": "Liwayway Marketing Corporation",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-058",
+      "name": "KPop Demon Hunters",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-059",
+      "name": "Amazon Music Live",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-060",
+      "name": "Amazon Music",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-061",
+      "name": "Mark",
+      "type": "person",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-062",
+      "name": "Sanrio Characters",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-063",
+      "name": "Sanrio",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-064",
+      "name": "NCT NATION : To The World in Cinemas",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-065",
+      "name": "Avex Pictures",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-066",
+      "name": "NCT STADIUM LIVE ‘NCT NATION: To The World-in JAPAN’",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-067",
+      "name": "Fanta",
+      "type": "brand",
+      "aliases": [
+        "환타"
+      ]
+    },
+    {
+      "entity_id": "e-068",
+      "name": "한국 코카-콜라",
+      "type": "organization",
+      "aliases": [
+        "한국 코카콜라",
+        "코카콜라 코리아"
+      ]
+    },
+    {
+      "entity_id": "e-069",
+      "name": "Louis Vuitton",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-070",
+      "name": "Louis Vuitton",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-071",
+      "name": "Darius",
+      "type": "person",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-072",
+      "name": "RIIZING LOUD FINALE IN CINEMAS",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-073",
+      "name": "RIIZING LOUD 월드투어",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-074",
+      "name": "BELIFT LAB",
+      "type": "organization",
+      "aliases": [
+        "빌리프랩"
+      ]
+    },
+    {
+      "entity_id": "e-075",
+      "name": "포카리스웨트",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-076",
+      "name": "동아오츠카",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-077",
+      "name": "Lacoste",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-078",
+      "name": "Lacoste Japan",
+      "type": "organization",
+      "aliases": [
+        "ラコステ ジャパン",
+        "라코스테 재팬"
+      ]
+    },
+    {
+      "entity_id": "e-079",
+      "name": "얼굴만으론 좋아할 수 없어요",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-080",
+      "name": "주간 아이돌 656회",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-081",
+      "name": "ILLIT GLITTER DAY IN JAPAN 가나가와",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-082",
+      "name": "Cube Entertainment",
+      "type": "organization",
+      "aliases": [
+        "큐브엔터테인먼트"
+      ]
+    },
+    {
+      "entity_id": "e-083",
+      "name": "(여자)아이들 / (G)I-DLE → 아이들 / i-dle",
+      "type": "name_transition",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-084",
+      "name": "Rexona",
+      "type": "brand",
+      "aliases": [
+        "렉소나"
+      ]
+    },
+    {
+      "entity_id": "e-085",
+      "name": "Unilever",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-086",
+      "name": "Kakao Entertainment",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-087",
+      "name": "(G)I-DLE WORLD TOUR [iDOL] IN CINEMAS",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-088",
+      "name": "Syncopation 타이베이돔",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-089",
+      "name": "Syncopation 북미 일정",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-090",
+      "name": "EDAM Entertainment",
+      "type": "organization",
+      "aliases": [
+        "이담엔터테인먼트"
+      ]
+    },
+    {
+      "entity_id": "e-091",
+      "name": "New Balance",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-092",
+      "name": "SUGA",
+      "type": "person",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-093",
+      "name": "폭싹 속았수다",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-094",
+      "name": "HEREH 월드투어",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-095",
+      "name": "HEREH WORLD TOUR CONCERT ENCORE: THE WINNING",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-096",
+      "name": "2027년 새 월드투어",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-097",
+      "name": "물고기뮤직",
+      "type": "organization",
+      "aliases": [
+        "Mulgogi Music",
+        "Fish Music"
+      ]
+    },
+    {
+      "entity_id": "e-098",
+      "name": "하나은행",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-099",
+      "name": "하나은행",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-100",
+      "name": "제주삼다수",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-101",
+      "name": "제주특별자치도개발공사",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-102",
+      "name": "신사와 아가씨",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-103",
+      "name": "KBS",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-104",
+      "name": "임영웅│아임히어로 더 스타디움",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-105",
+      "name": "IM HERO – THE STADIUM 2",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-106",
+      "name": "IM HERO in Los Angeles",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-107",
+      "name": "BTS WORLD TOUR ‘ARIRANG’",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-108",
+      "name": "YG Entertainment 개인활동 계약",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-109",
+      "name": "bibigo",
+      "type": "brand",
+      "aliases": [
+        "비비고"
+      ]
+    },
+    {
+      "entity_id": "e-110",
+      "name": "CJ제일제당",
+      "type": "organization",
+      "aliases": [
+        "CJ CheilJedang"
+      ]
+    },
+    {
+      "entity_id": "e-111",
+      "name": "KRAFTON",
+      "type": "organization",
+      "aliases": [
+        "크래프톤",
+        "PUBG: BATTLEGROUNDS"
+      ]
+    },
+    {
+      "entity_id": "e-112",
+      "name": "Saweetie",
+      "type": "person",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-113",
+      "name": "Winwin",
+      "type": "person",
+      "aliases": []
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "bts-01",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "agency",
+      "categories": [
+        "agency"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-001",
+      "related_entity": "BIGHIT MUSIC",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-09",
+      "summary": "공식 프로필에 BTS가 등재되어 있다.",
+      "source_url": "https://bighitsmusic.com/bts/profile",
+      "evidence": [
+        {
+          "title": "PROFILE | BTS | BIGHIT MUSIC",
+          "url": "https://bighitsmusic.com/bts/profile"
+        },
+        {
+          "title": "All BTS members renew contract with BigHit | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20230925004600315"
+        }
+      ]
+    },
+    {
+      "relation_id": "bts-02",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-002",
+      "related_entity": "McDonald’s",
+      "brand_operator_entity_id": "e-003",
+      "brand_operator": "McDonald’s Corporation",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US",
+        "KR"
+      ],
+      "start_date": "2021-05-26",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "미국에서 5월 26일 출시한 한정 메뉴 The BTS Meal 캠페인이다. 국가별 운영 기간은 달랐다.",
+      "source_url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/bts-menu-collab-here.html",
+      "evidence": [
+        {
+          "title": "The Much Anticipated McDonald’s x BTS Menu Collab is Officially Here",
+          "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/bts-menu-collab-here.html"
+        },
+        {
+          "title": "McDonald's BTS meal goes on sale in S. Korea, U.S., other countries | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20210527006200320"
+        }
+      ]
+    },
+    {
+      "relation_id": "bts-03",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-004",
+      "related_entity": "Samsung Electronics",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-09",
+      "summary": "삼성전자가 Galaxy를 통해 ARIRANG 월드투어와 파트너십을 체결했다. 투어 일정으로 계약 기간을 추정하지 않았다.",
+      "source_url": "https://news.samsung.com/us/samsung-partners-bts-world-tour-arirang-share-emotion-fans-worldwide/",
+      "evidence": [
+        {
+          "title": "Samsung Newsroom — Samsung Powers ‘BTS WORLD TOUR ‘ARIRANG’’ With Galaxy",
+          "url": "https://news.samsung.com/us/samsung-partners-bts-world-tour-arirang-share-emotion-fans-worldwide/"
+        }
+      ]
+    },
+    {
+      "relation_id": "bts-04",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-005",
+      "related_entity": "BTS THE COMEBACK LIVE • ARIRANG",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-006",
+      "platform": "Netflix",
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2026-03-21",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2026-03-21",
+      "announced_at_precision": "day",
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "광화문 서울 공연을 Netflix가 글로벌 생중계했다.",
+      "source_url": "https://about.netflix.com/en/news/bts-commands-the-global-stage-as-bts-the-comeback-live-draws-18-million-viewers",
+      "evidence": [
+        {
+          "title": "About Netflix",
+          "url": "https://about.netflix.com/en/news/bts-commands-the-global-stage-as-bts-the-comeback-live-draws-18-million-viewers"
+        },
+        {
+          "title": "BTS THE COMEBACK LIVE | ARIRANG | Netflix Media Center",
+          "url": "https://media.netflix.com/en/only-on-netflix/82157128"
+        }
+      ]
+    },
+    {
+      "relation_id": "bts-05",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "performance",
+      "categories": [
+        "performance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-007",
+      "related_entity": "BTS WORLD TOUR ‘ARIRANG’ 서울 광화문 컴백 공연",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2026-03-21",
+      "start_date_precision": "day",
+      "end_date": "2026-03-21",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "광화문 컴백 공연이 개최됐다. ARIRANG 월드투어 본 일정과 별개의 공연이다.",
+      "source_url": "https://apnews.com/article/9fb788ea4a1916681d09710a3c696dec",
+      "evidence": [
+        {
+          "title": "K-pop sensation BTS returns with a comeback concert in Seoul after a 4-year hiatus",
+          "url": "https://apnews.com/article/9fb788ea4a1916681d09710a3c696dec"
+        }
+      ]
+    },
+    {
+      "relation_id": "bts-06",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-008",
+      "related_entity": "BTS WORLD TOUR ‘ARIRANG’ 도쿄돔",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2026-04-17",
+      "start_date_precision": "day",
+      "end_date": "2026-04-18",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "일본 도쿄돔에서 월드투어 공연을 열었다.",
+      "source_url": "https://www.koreajoongangdaily.com/entertainment/traditional-korean-folk-song-goes-global-as-bts-rocks-tokyo-dome/12550223",
+      "evidence": [
+        {
+          "title": "Traditional Korean folk song goes global as BTS rocks Tokyo Dome",
+          "url": "https://www.koreajoongangdaily.com/entertainment/traditional-korean-folk-song-goes-global-as-bts-rocks-tokyo-dome/12550223"
+        },
+        {
+          "title": "『BTS WORLD TOUR 'ARIRANG' IN JAPAN』 | SCHEDULE | BTS JAPAN OFFICIAL SITE",
+          "url": "https://bts-official.jp/schedule/sFCxox6cj_tg%3D"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-01",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "agency",
+      "categories": [
+        "agency"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-009",
+      "related_entity": "YG Entertainment",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2023-12-06",
+      "announced_at_precision": "day",
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-09",
+      "summary": "2023년 12월 단체 활동 재계약이 발표됐다. 2026년 3분기 공시 전속계약 명단에서 빠졌고 YG는 향후 단체 활동을 논의 중이라고 밝혔다. 현 계약의 유효성과 종료일은 미확인이다.",
+      "source_url": "https://www.koreajoongangdaily.com/entertainment/blackpink-absent-from-ygs-latest-exclusive-contract-list-for-q3/12975680",
+      "evidence": [
+        {
+          "title": "Blackpink removed from YG Entertainment's exclusive artist contract list",
+          "url": "https://www.koreajoongangdaily.com/entertainment/blackpink-absent-from-ygs-latest-exclusive-contract-list-for-q3/12975680"
+        },
+        {
+          "title": "BLACKPINK renews contract for group activities with YG | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20231206002200315"
+        },
+        {
+          "title": "YG Entertainment Addresses Reports About BLACKPINK’s Group Activities | Soompi",
+          "url": "https://www.soompi.com/article/1887648wpp/yg-entertainment-addresses-reports-about-blackpinks-group-activities"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-02",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-010",
+      "related_entity": "OREO",
+      "brand_operator_entity_id": "e-011",
+      "brand_operator": "Mondelēz International",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "아시아 시장을 대상으로 진행한 OREO x BLACKPINK 캠페인이다. Mondelez 투자자 발표에서 확인했다.",
+      "source_url": "https://ir.mondelezinternational.com/static-files/508f233a-c075-4cac-b67e-d32bf0eeb117#page=28",
+      "evidence": [
+        {
+          "title": "CAGNY 2023 Conference",
+          "url": "https://ir.mondelezinternational.com/static-files/508f233a-c075-4cac-b67e-d32bf0eeb117#page=28"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-03",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-012",
+      "related_entity": "Lady Gaga",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2020-05-28",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "공동 음원 Sour Candy를 공개했다.",
+      "source_url": "https://music.apple.com/us/album/sour-candy-single/1515424457",
+      "evidence": [
+        {
+          "title": "‎Sour Candy - Single - Album by Lady Gaga & BLACKPINK - Apple Music",
+          "url": "https://music.apple.com/us/album/sour-candy-single/1515424457"
+        },
+        {
+          "title": "サワー・キャンディー with BLACKPINK[デジタル配信] - レディー・ガガ - UNIVERSAL MUSIC JAPAN",
+          "url": "https://www.universal-music.co.jp/lady-gaga/products/00602507178123/"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-04",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-013",
+      "related_entity": "BLACKPINK: Light Up the Sky",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-006",
+      "platform": "Netflix",
+      "region_codes": null,
+      "start_date": "2020-10-14",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "그룹을 다룬 Netflix 다큐멘터리다.",
+      "source_url": "https://media.netflix.com/en/only-on-netflix/81106901",
+      "evidence": [
+        {
+          "title": "BLACKPINK: Light Up the Sky | Netflix Media Center",
+          "url": "https://media.netflix.com/en/only-on-netflix/81106901"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-05",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-014",
+      "related_entity": "BLACKPINK WORLD TOUR <DEADLINE> 홍콩",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "HK"
+      ],
+      "start_date": "2026-01-24",
+      "start_date_precision": "day",
+      "end_date": "2026-01-26",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "Live Nation 홍콩 공식 입장 공지가 Kai Tak Stadium 공연 날짜를 명시했다.",
+      "source_url": "https://www.livenation.hk/en/blackpink-hk-2026-admission-notice",
+      "evidence": [
+        {
+          "title": "BLACKPINK WORLD TOUR <deadline> IN HONG KONG – Admission Notice</deadline>",
+          "url": "https://www.livenation.hk/en/blackpink-hk-2026-admission-notice"
+        },
+        {
+          "title": "삼성증권 — YG Entertainment Company Update (2026-06-18), p. 4",
+          "url": "https://www.samsungpop.com/common.do?cmd=down&contentType=application%2Fpdf&fileName=2010%2F2026061210530590K_02_05.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "relation_id": "seventeen-01",
+      "artist_id": "seventeen",
+      "artist_name": "SEVENTEEN",
+      "relation_type": "agency",
+      "categories": [
+        "agency"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-015",
+      "related_entity": "PLEDIS Entertainment",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-09",
+      "summary": "PLEDIS 공식 아티스트 프로필에 SEVENTEEN이 등재되어 있다.",
+      "source_url": "https://www.pledis.co.kr/artist/detail/seventeen/profile/",
+      "evidence": [
+        {
+          "title": "Profile - SEVENTEEN 공식 홈페이지",
+          "url": "https://www.pledis.co.kr/artist/detail/seventeen/profile/"
+        }
+      ]
+    },
+    {
+      "relation_id": "seventeen-02",
+      "artist_id": "seventeen",
+      "artist_name": "SEVENTEEN",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-016",
+      "related_entity": "UNESCO",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "FR"
+      ],
+      "start_date": "2024-06-26",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-09",
+      "summary": "UNESCO 청년 친선대사에 위촉됐으며 UNESCO가 공식 대사 프로필을 제공한다.",
+      "source_url": "https://www.unesco.org/en/goodwill-ambassadors/seventeen",
+      "evidence": [
+        {
+          "title": "Seventeen | UNESCO",
+          "url": "https://www.unesco.org/en/goodwill-ambassadors/seventeen"
+        },
+        {
+          "title": "Designation ceremony of SEVENTEEN as Goodwill Ambassador for Youth (26 June 2024): Overview · Indico.UN",
+          "url": "https://indico.un.org/event/1012210/"
+        }
+      ]
+    },
+    {
+      "relation_id": "seventeen-03",
+      "artist_id": "seventeen",
+      "artist_name": "SEVENTEEN",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-017",
+      "related_entity": "Airbnb",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR",
+        "US",
+        "JP"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "서울·로스앤젤레스·도쿄 콘서트 시즌에 맞춘 한정 체험 프로젝트를 발표했다.",
+      "source_url": "https://news.airbnb.com/going-beyond-the-concert-airbnb-and-seventeen-launch-exclusive-concert-wee",
+      "evidence": [
+        {
+          "title": "Exclusive concert experiences in Seoul, LA and Tokyo in partnership with SEVENTEEN",
+          "url": "https://news.airbnb.com/going-beyond-the-concert-airbnb-and-seventeen-launch-exclusive-concert-wee"
+        }
+      ]
+    },
+    {
+      "relation_id": "seventeen-04",
+      "artist_id": "seventeen",
+      "artist_name": "SEVENTEEN",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-018",
+      "related_entity": "SEVENTEEN WORLD TOUR ‘NEW_’",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "HYBE CINE FEST 2026에서 그룹의 콘서트 영상 상영을 공식 안내했다.",
+      "source_url": "https://weverse.io/seventeen/notice/39448",
+      "evidence": [
+        {
+          "title": "[NOTICE] HYBE CINE FEST 2026 INFORMATION",
+          "url": "https://weverse.io/seventeen/notice/39448"
+        },
+        {
+          "title": "[HYBE CINE FEST 2026]   SEVENTEEN WORLD TOUR ‘NEW_’ Trailer - YouTube",
+          "url": "https://www.youtube.com/watch?v=Q76icQIUj3U"
+        }
+      ]
+    },
+    {
+      "relation_id": "seventeen-05",
+      "artist_id": "seventeen",
+      "artist_name": "SEVENTEEN",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-019",
+      "related_entity": "SEVENTEEN WORLD TOUR ‘NEW_’",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "2026년 3월 보도 시점까지 14개 지역 29회 공연이 집계됐다. 집계 범위의 전체 시작·종료일은 이 레코드에서 미확인이다.",
+      "source_url": "https://www.koreajoongangdaily.com/entertainment/seventeens-world-tour-new_-attracts-840000-concertgoers-across-29-shows/12607908",
+      "evidence": [
+        {
+          "title": "Seventeen’s world tour 'NEW_' attracts 840,000 concertgoers across 29 shows",
+          "url": "https://www.koreajoongangdaily.com/entertainment/seventeens-world-tour-new_-attracts-840000-concertgoers-across-29-shows/12607908"
+        }
+      ]
+    },
+    {
+      "relation_id": "seventeen-06",
+      "artist_id": "seventeen",
+      "artist_name": "SEVENTEEN",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-020",
+      "related_entity": "Glastonbury Pyramid Stage",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "GB"
+      ],
+      "start_date": "2024-06-28",
+      "start_date_precision": "day",
+      "end_date": "2024-06-28",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "영국 Glastonbury의 Pyramid Stage에서 공연했다.",
+      "source_url": "https://www.youtube.com/watch?v=yGmHroSCG_8",
+      "evidence": [
+        {
+          "title": "SEVENTEEN - SOS | Glastonbury 2024 - YouTube",
+          "url": "https://www.youtube.com/watch?v=yGmHroSCG_8"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-01",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "agency",
+      "categories": [
+        "agency"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-021",
+      "related_entity": "JYP Entertainment",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2024-07-18",
+      "announced_at_precision": "day",
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-09",
+      "summary": "멤버 8명 전원의 재계약 발표와 공식 프로필을 확인했다.",
+      "source_url": "https://straykids.jype.com/profile",
+      "evidence": [
+        {
+          "title": "Stray Kids : Profile",
+          "url": "https://straykids.jype.com/profile"
+        },
+        {
+          "title": "스트레이 키즈, 멤버 전원 JYP엔터와 재계약…\"두터운 믿음 바탕으로\"",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1007727837"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-02",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "brand",
+      "categories": [
+        "brand",
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-022",
+      "related_entity": "A BATHING APE (BAPE)",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "BAPE가 그룹과 공동 의류 컬렉션을 출시했다. 한정 프로젝트 관계다.",
+      "source_url": "https://us.bape.com/blogs/news/a-bathing-ape-x-stray-kids",
+      "evidence": [
+        {
+          "title": "A BATHING APE® x STRAY KIDS – us.bape.com",
+          "url": "https://us.bape.com/blogs/news/a-bathing-ape-x-stray-kids"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-03",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-023",
+      "related_entity": "Arcane 시즌 2",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2024-11",
+      "start_date_precision": "month",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "Come Play로 애니메이션 공식 사운드트랙에 참여했다.",
+      "source_url": "https://news.livenationentertainment.com/news/bleecker-streets-crosswalk-and-universal-pictures-content-group-acquire-k-pop-concert-film-stray-kids-the-dominate-experience-from-live-nation-studios",
+      "evidence": [
+        {
+          "title": "Bleecker Street’s Crosswalk and Universal Pictures Content Group Acquire K-Pop Concert Film Stray Kids: The dominATE Experience From Live Nation Studios",
+          "url": "https://news.livenationentertainment.com/news/bleecker-streets-crosswalk-and-universal-pictures-content-group-acquire-k-pop-concert-film-stray-kids-the-dominate-experience-from-live-nation-studios"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-04",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-024",
+      "related_entity": "Stray Kids: The dominATE Experience",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-025",
+      "platform": "Live Nation Studios",
+      "region_codes": null,
+      "start_date": "2026-02-06",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "SoFi Stadium 공연 실황과 비하인드를 담은 극장용 영화다. 날짜는 공식 영화 사이트 기준이다.",
+      "source_url": "https://www.straykidsmovie.com/",
+      "evidence": [
+        {
+          "title": "Stray Kids: The dominATE Experience | Official Website | February 06 2026",
+          "url": "https://www.straykidsmovie.com/"
+        },
+        {
+          "title": "Live Nations Studios | Stray Kids: The DominATE Experience",
+          "url": "https://livenationstudios.com/projects/stray-kids-the-dominate-experience"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-05",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-026",
+      "related_entity": "Stray Kids World Tour <dominATE> SoFi Stadium",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2025",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "미국 캘리포니아 SoFi Stadium 매진 공연이 영화 제작사 발표에서 확인됐다.",
+      "source_url": "https://news.livenationentertainment.com/news/bleecker-streets-crosswalk-and-universal-pictures-content-group-acquire-k-pop-concert-film-stray-kids-the-dominate-experience-from-live-nation-studios",
+      "evidence": [
+        {
+          "title": "Bleecker Street’s Crosswalk and Universal Pictures Content Group Acquire K-Pop Concert Film Stray Kids: The dominATE Experience From Live Nation Studios",
+          "url": "https://news.livenationentertainment.com/news/bleecker-streets-crosswalk-and-universal-pictures-content-group-acquire-k-pop-concert-film-stray-kids-the-dominate-experience-from-live-nation-studios"
+        }
+      ]
+    },
+    {
+      "relation_id": "aespa-01",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "agency",
+      "categories": [
+        "agency"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-027",
+      "related_entity": "SM Entertainment",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-09",
+      "summary": "SM 공식 투자자 자료에서 aespa의 활동을 보고했다.",
+      "source_url": "https://cdn2.smentertainment.com/wp-content/uploads/2026/11/04135142/3Q26_%EC%8B%A4%EC%A0%81%EB%B0%9C%ED%91%9C_Eng_vF-2.pdf#page=7",
+      "evidence": [
+        {
+          "title": "Microsoft PowerPoint - 3Q26_PPT(ENG)_실적_F",
+          "url": "https://cdn2.smentertainment.com/wp-content/uploads/2026/11/04135142/3Q26_%EC%8B%A4%EC%A0%81%EB%B0%9C%ED%91%9C_Eng_vF-2.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "relation_id": "aespa-02",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-028",
+      "related_entity": "Givenchy",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2021-02-12",
+      "announced_at_precision": "day",
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-09",
+      "summary": "2021년 그룹 앰버서더 발탁이 확인됐다. 현재 유효기간은 공개 근거로 확인되지 않는다.",
+      "source_url": "https://www.youtube.com/watch?v=JFDUMn5z6-A",
+      "evidence": [
+        {
+          "title": "aespa is now new Givenchy ambassador! - YouTube",
+          "url": "https://www.youtube.com/watch?v=JFDUMn5z6-A"
+        },
+        {
+          "title": "ASIA’S TOP ARTISTS of SM",
+          "url": "https://cdn2.smentertainment.com/wp-content/uploads/2024/02/SM-ENTERTAINMENT-INTRODUCTION_2023_%EC%88%98%EC%A0%95.pdf-2023.01.11-1.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "relation_id": "aespa-03",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "brand",
+      "categories": [
+        "brand",
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-029",
+      "related_entity": "Crocs",
+      "brand_operator_entity_id": "e-030",
+      "brand_operator": "Crocs Japan",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2023-10-04",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "일본에서 10월 4일 출시된 공동 클로그 상품 캠페인이다.",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000144.000023595.html",
+      "evidence": [
+        {
+          "title": "世界的に活躍する韓国の4人組ガールズグループ aespaとクロックスによるコラボレーションが10月4日より発売 | クロックス・ジャパン合同会社のプレスリリース",
+          "url": "https://prtimes.jp/main/html/rd/p/000000144.000023595.html"
+        },
+        {
+          "title": "クロックス×aespa 2023 コラボシューズ",
+          "url": "https://www.crocs.co.jp/collaborations/Aespa2023.html"
+        }
+      ]
+    },
+    {
+      "relation_id": "aespa-04",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-031",
+      "related_entity": "aespa: WORLD TOUR in cinemas",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2024",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "영화진흥위원회가 등록한 그룹 콘서트 실황 영화다.",
+      "source_url": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20249153",
+      "evidence": [
+        {
+          "title": "aespa: WORLD TOUR in cinemas (2024)",
+          "url": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20249153"
+        }
+      ]
+    },
+    {
+      "relation_id": "aespa-05",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-032",
+      "related_entity": "SYNK : PARALLEL LINE in TOKYO DOME",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2024-08-17",
+      "start_date_precision": "day",
+      "end_date": "2024-08-18",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "일본 공식 일정에 등재된 도쿄돔 특별판 공연이다.",
+      "source_url": "https://aespa-official.jp/news/synk-parallelline-in-tokyodome-specialedition-second/",
+      "evidence": [
+        {
+          "title": "『2024 aespa LIVE TOUR – SYNK : PARALLEL LINE – in TOKYO DOME -SPECIAL EDITION-』開催決定！ファンクラブ2次先行受付(抽選)&「SMTOWN OFFICIAL JAPAN」チケット先行受付(抽選)スタート！ | aespa（エスパ）JAPAN OFFICIAL WEBSITE",
+          "url": "https://aespa-official.jp/news/synk-parallelline-in-tokyodome-specialedition-second/"
+        },
+        {
+          "title": "PowerPoint Presentation",
+          "url": "https://cdn2.smentertainment.com/wp-content/uploads/2024/11/3Q24_CEO-MessageENG_20241105_vF-3.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-01",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "agency",
+      "categories": [
+        "agency"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-033",
+      "related_entity": "STARSHIP Entertainment",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-09",
+      "summary": "스타쉽 공식 프로필에 IVE가 등재되어 있다.",
+      "source_url": "https://www.starship-ent.com/musician/ive",
+      "evidence": [
+        {
+          "title": "STARSHIP Entertainment",
+          "url": "https://www.starship-ent.com/musician/ive"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-02",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-034",
+      "related_entity": "Pepsi",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": "e-035",
+      "brand_owner": "PepsiCo",
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2023-07-13",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "2023 Pepsi × STARSHIP 캠페인 곡 I WANT를 공개했다. 한국 캠페인 계약 법인명과 종료일은 이 건에서 미확인이다.",
+      "source_url": "https://www.soompi.com/article/1600451wpp/watch-ive-drops-fun-and-refreshing-i-want-mv-for-2023-pepsi-campaign",
+      "evidence": [
+        {
+          "title": "Watch: IVE Drops Fun And Refreshing \"I WANT\" MV For 2023 Pepsi Campaign | Soompi",
+          "url": "https://www.soompi.com/article/1600451wpp/watch-ive-drops-fun-and-refreshing-i-want-mv-for-2023-pepsi-campaign"
+        },
+        {
+          "title": "[IVE ON] PEPSI 'I WANT' MV BEHIND - YouTube",
+          "url": "https://www.youtube.com/watch?v=X2A9u5bITqQ"
+        },
+        {
+          "title": "PepsiCo 2024 재무 공시 — Pepsi 브랜드",
+          "url": "https://investors.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2024-recast-segment-information.pdf#page=16"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-03",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-034",
+      "related_entity": "Pepsi",
+      "brand_operator_entity_id": "e-036",
+      "brand_operator": "Suntory Beverage & Food",
+      "brand_owner_entity_id": "e-035",
+      "brand_owner": "PepsiCo",
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "일본에서 IVE 디자인 병과 한정 캠페인을 발표했다. 운영사는 일본 보도자료 발행사다.",
+      "source_url": "https://www.suntory.co.jp/softdrink/news/pr/article/SBF1493.html",
+      "evidence": [
+        {
+          "title": "夏は「ペプシ×MUSIC」！ 世界的K－POPグループ「IVE」とコラボした限定企画＆デザインボトルが登場！ | ニュースリリース一覧 | サントリービバレッジ＆フード",
+          "url": "https://www.suntory.co.jp/softdrink/news/pr/article/SBF1493.html"
+        },
+        {
+          "title": "PepsiCo 2024 재무 공시 — Pepsi 브랜드",
+          "url": "https://investors.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2024-recast-segment-information.pdf#page=16"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-04",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-037",
+      "related_entity": "IVE THE 1ST WORLD TOUR in CINEMA",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2025",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "그룹의 첫 월드투어를 다룬 공연 영화다.",
+      "source_url": "https://lsf.go.id/en/film/ive-1st-world-tour-cinema/1409",
+      "evidence": [
+        {
+          "title": "Panduan Film - Lembaga Sensor Film",
+          "url": "https://lsf.go.id/en/film/ive-1st-world-tour-cinema/1409"
+        },
+        {
+          "title": "IVE THE 1ST WORLD TOUR in CINEMA : 作品情報・キャスト・あらすじ・動画 - 映画.com",
+          "url": "https://eiga.com/movie/103551/"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-05",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-038",
+      "related_entity": "Lollapalooza Chicago",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2024-08-03",
+      "start_date_precision": "day",
+      "end_date": "2024-08-03",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "시카고 Grant Park의 Lollapalooza 무대에서 공연했다.",
+      "source_url": "https://www.wbez.org/lollapalooza/2024/08/03/lollapalooza-saturday-day-3-reviews-deftones-romy-ive",
+      "evidence": [
+        {
+          "title": "Lollapalooza Day 3: Deftones prove timeless at Lollapalooza - WBEZ Chicago",
+          "url": "https://www.wbez.org/lollapalooza/2024/08/03/lollapalooza-saturday-day-3-reviews-deftones-romy-ive"
+        },
+        {
+          "title": "IVE successfully makes Lollapalooza debut - The Korea Times",
+          "url": "https://www.koreatimes.co.kr/entertainment/20240804/ive-successfully-makes-lollapalooza-debut"
+        }
+      ]
+    },
+    {
+      "relation_id": "newjeans-01",
+      "artist_id": "newjeans",
+      "artist_name": "NewJeans",
+      "relation_type": "agency",
+      "categories": [
+        "agency"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-039",
+      "related_entity": "ADOR",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-09",
+      "summary": "ADOR가 2026년 12월 8일 NewJeans 활동 계획을 공지했다. 계약 분쟁 이후의 멤버별 활동 범위는 별도 레코드에 기록했다.",
+      "source_url": "https://weverse.io/newjeansofficial/notice/41702",
+      "evidence": [
+        {
+          "title": "[NOTICE] Update on NewJeans Members’ Activities",
+          "url": "https://weverse.io/newjeansofficial/notice/41702"
+        },
+        {
+          "title": "Yonhap — NewJeans to return in first half of 2027 with Haerin, Hyein",
+          "url": "https://en.yna.co.kr/view/AEN20261208005651315"
+        }
+      ]
+    },
+    {
+      "relation_id": "newjeans-02",
+      "artist_id": "newjeans",
+      "artist_name": "NewJeans",
+      "relation_type": "membership",
+      "categories": [
+        "membership"
+      ],
+      "scope": "member",
+      "related_entity_id": "e-040",
+      "related_entity": "Danielle",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": "2025-12-29",
+      "end_date_precision": "day",
+      "announced_at": "2025-12-29",
+      "announced_at_precision": "day",
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "ADOR가 Danielle과의 전속계약 해지를 발표했다. 관련 분쟁의 최종 결과는 이 레코드에서 미확인이다.",
+      "source_url": "https://www.musicbusinessworldwide.com/after-ador-contract-battle-just-two-of-newjeans-five-members-to-return-with-new-album-in-2027-minji-turns-to-acting-hanni-goes-solo-and-danielle-is-out/",
+      "evidence": [
+        {
+          "title": "Music Business Worldwide — ADOR의 2026-12-08 발표 및 계약 분쟁 경과",
+          "url": "https://www.musicbusinessworldwide.com/after-ador-contract-battle-just-two-of-newjeans-five-members-to-return-with-new-album-in-2027-minji-turns-to-acting-hanni-goes-solo-and-danielle-is-out/"
+        },
+        {
+          "title": "Yonhap — NewJeans to return in first half of 2027 with Haerin, Hyein",
+          "url": "https://en.yna.co.kr/view/AEN20261208005651315"
+        },
+        {
+          "title": "SBS — ADOR의 다니엘 계약 해지 발표",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008384851"
+        }
+      ]
+    },
+    {
+      "relation_id": "newjeans-03",
+      "artist_id": "newjeans",
+      "artist_name": "NewJeans",
+      "relation_type": "membership",
+      "categories": [
+        "membership"
+      ],
+      "scope": "member",
+      "related_entity_id": "e-041",
+      "related_entity": "Haerin·Hyein·Minji·Hanni 활동 계획",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2026-12-08",
+      "announced_at_precision": "day",
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-09",
+      "summary": "2027년 상반기 NewJeans 새 음반에 Haerin과 Hyein이 참여할 예정이다. Minji는 연기, Hanni는 솔로 가수 활동을 추진하며 향후 단체 활동 가능성은 열려 있다.",
+      "source_url": "https://weverse.io/newjeansofficial/notice/41702",
+      "evidence": [
+        {
+          "title": "[NOTICE] Update on NewJeans Members’ Activities",
+          "url": "https://weverse.io/newjeansofficial/notice/41702"
+        },
+        {
+          "title": "Yonhap — NewJeans to return in first half of 2027 with Haerin, Hyein",
+          "url": "https://en.yna.co.kr/view/AEN20261208005651315"
+        }
+      ]
+    },
+    {
+      "relation_id": "newjeans-04",
+      "artist_id": "newjeans",
+      "artist_name": "NewJeans",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-042",
+      "related_entity": "Coca-Cola Zero Sugar",
+      "brand_operator_entity_id": "e-043",
+      "brand_operator": "The Coca-Cola Company",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2023-04-03",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "광고 캠페인에서 협업곡 Zero를 공개했다. 앰버서더 계약의 현재 상태 및 종료일은 미확인이다.",
+      "source_url": "https://www.koreatimes.co.kr/www/art/2023/12/398_352590.html",
+      "evidence": [
+        {
+          "title": "Ad or song?: Coca-Cola Zero ad featuring NewJeans becomes marketing blueprint - The Korea Times",
+          "url": "https://www.koreatimes.co.kr/www/art/2023/12/398_352590.html"
+        },
+        {
+          "title": "Girl group NewJeans to promote zero-sugar Coca-Cola",
+          "url": "https://www.koreajoongangdaily.com/business/girl-group-newjeans-to-promote-zerosugar-cocacola/11615804"
+        },
+        {
+          "title": "NewJeans unveil bubbly new Coca-Cola collaboration single ‘Zero’",
+          "url": "https://www.nme.com/news/music/newjeans-coca-cola-collaboration-single-music-video-release-zero-3424949"
+        }
+      ]
+    },
+    {
+      "relation_id": "newjeans-05",
+      "artist_id": "newjeans",
+      "artist_name": "NewJeans",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-044",
+      "related_entity": "롯데 ZERO",
+      "brand_operator_entity_id": "e-045",
+      "brand_operator": "株式会社ロッテ",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2024-05-13",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2024-04-15",
+      "announced_at_precision": "day",
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "롯데 일본 법인이 제로 슈거 과자 브랜드 ZERO 광고 모델로 NewJeans를 기용했다.",
+      "source_url": "https://www.newjeans.jp/news/emarli",
+      "evidence": [
+        {
+          "title": "NewJeans出演のロッテ 『ZERO(ゼロ)』ブランドの新CMが本日公開！ | NEWS | NewJeans OFFICIAL SITE",
+          "url": "https://www.newjeans.jp/news/emarli"
+        },
+        {
+          "title": "PowerPoint プレゼンテーション",
+          "url": "https://www.lotte.co.jp/sp/info/news/pdf/20240214102924.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "relation_id": "newjeans-06",
+      "artist_id": "newjeans",
+      "artist_name": "NewJeans",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-046",
+      "related_entity": "Riot Games",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2023-10",
+      "start_date_precision": "month",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "리그 오브 레전드 2023 월드 챔피언십 공식 주제곡 GODS를 불렀다.",
+      "source_url": "https://www.youtube.com/watch?v=C3GouGa0noM",
+      "evidence": [
+        {
+          "title": "GODS ft. NewJeans (뉴진스) (Official Music Video) | Worlds 2023 Anthem - League of Legends - YouTube",
+          "url": "https://www.youtube.com/watch?v=C3GouGa0noM"
+        },
+        {
+          "title": "人気K-POPグループ『NewJeans』がリーグ・オブ・レジェンドの世界大会「2023 World Championship」テーマ曲のパフォーミングアーティストとなることを発表！ | 合同会社ライアットゲームズのプレスリリース",
+          "url": "https://prtimes.jp/main/html/rd/p/000000568.000024470.html"
+        }
+      ]
+    },
+    {
+      "relation_id": "newjeans-07",
+      "artist_id": "newjeans",
+      "artist_name": "NewJeans",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-047",
+      "related_entity": "유 퀴즈 온 더 블럭",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-048",
+      "platform": "tvN",
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2022-12-14",
+      "start_date_precision": "day",
+      "end_date": "2022-12-14",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "tvN 예능에 그룹으로 출연했다.",
+      "source_url": "https://enews.imbc.com/M/Detail/368094",
+      "evidence": [
+        {
+          "title": "‘유퀴즈’ 민희진 대표 “뉴진스 출산한 기분…데뷔 2개월 만에 정산” | 기사상세 | iMBC 연예",
+          "url": "https://enews.imbc.com/M/Detail/368094"
+        }
+      ]
+    },
+    {
+      "relation_id": "newjeans-08",
+      "artist_id": "newjeans",
+      "artist_name": "NewJeans",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-049",
+      "related_entity": "Bunnies Camp 2024 Tokyo Dome",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2024-06-26",
+      "start_date_precision": "day",
+      "end_date": "2024-06-27",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "일본 도쿄돔에서 이틀 일정의 팬미팅이 열렸다.",
+      "source_url": "https://jp.yna.co.kr/view/AJP20240625001100882",
+      "evidence": [
+        {
+          "title": "［韓流］ＮｅｗＪｅａｎｓが東京ドームでファンミ　２６日から２日間 | 聯合ニュース",
+          "url": "https://jp.yna.co.kr/view/AJP20240625001100882"
+        },
+        {
+          "title": "NewJeans become fastest K-pop artists to perform at Tokyo Dome - YouTube",
+          "url": "https://www.youtube.com/watch?v=M2uTeGaVsj4"
+        }
+      ]
+    },
+    {
+      "relation_id": "le-sserafim-01",
+      "artist_id": "le-sserafim",
+      "artist_name": "LE SSERAFIM",
+      "relation_type": "agency",
+      "categories": [
+        "agency"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-050",
+      "related_entity": "SOURCE MUSIC",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-09",
+      "summary": "쏘스뮤직 공식 프로필 및 2026년 소속사 인용 보도에 등재됐다.",
+      "source_url": "https://sourcemusic.com/en/lesserafim/profile",
+      "evidence": [
+        {
+          "title": "SOURCE MUSIC",
+          "url": "https://sourcemusic.com/en/lesserafim/profile"
+        },
+        {
+          "title": "Le Sserafim drops new single 'Made My Night' | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20260911005100315?section=culture%2Fk-pop"
+        }
+      ]
+    },
+    {
+      "relation_id": "le-sserafim-02",
+      "artist_id": "le-sserafim",
+      "artist_name": "LE SSERAFIM",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-051",
+      "related_entity": "Sony 1000X",
+      "brand_operator_entity_id": "e-052",
+      "brand_operator": "Sony Corporation",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2024-09-19",
+      "announced_at_precision": "day",
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "WH-1000XM5 헤드폰 및 WF-1000XM5 이어폰 캠페인에 출연했다.",
+      "source_url": "https://www.sony.com.hk/press/pdf/20240919_e.pdf#page=2",
+      "evidence": [
+        {
+          "title": "LE SSERAFIM also stars in Sony’s campaign for the WH-1000XM5 headphones and WF-1000XM5 earbuds, featuring their new song “CRAZY” from their same-titled fourth mini album, which released on August 30th.",
+          "url": "https://www.sony.com.hk/press/pdf/20240919_e.pdf#page=2"
+        },
+        {
+          "title": "Sony Deutschland",
+          "url": "https://www.sony.de/headphones/1000x-series/video-transcript-4"
+        }
+      ]
+    },
+    {
+      "relation_id": "le-sserafim-03",
+      "artist_id": "le-sserafim",
+      "artist_name": "LE SSERAFIM",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-053",
+      "related_entity": "Blizzard Entertainment",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2023-11-01",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "Overwatch 2 게임 내 협업 콘텐츠의 공개일이다. 별도로 Perfect Night 뮤직비디오를 공개했다.",
+      "source_url": "https://news.blizzard.com/en-gb/article/24017191/overwatch-2-and-le-sserafim-team-up-in-a-new-collab-event",
+      "evidence": [
+        {
+          "title": "Overwatch® 2 and LE SSERAFIM® team up in a new collab event! — Overwatch 2 — Blizzard News",
+          "url": "https://news.blizzard.com/en-gb/article/24017191/overwatch-2-and-le-sserafim-team-up-in-a-new-collab-event"
+        }
+      ]
+    },
+    {
+      "relation_id": "le-sserafim-04",
+      "artist_id": "le-sserafim",
+      "artist_name": "LE SSERAFIM",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-053",
+      "related_entity": "Blizzard Entertainment",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2026-09-11",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "Overwatch 협업으로 Made My Night 뮤직비디오를 공개했다.",
+      "source_url": "https://en.yna.co.kr/view/AEN20260911005100315?section=culture%2Fk-pop",
+      "evidence": [
+        {
+          "title": "Le Sserafim drops new single 'Made My Night' | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20260911005100315?section=culture%2Fk-pop"
+        },
+        {
+          "title": "LE SSERAFIM (르세라핌) 'Made My Night' OFFICIAL MV with OVERWATCH - YouTube",
+          "url": "https://www.youtube.com/watch?v=Y1Lah0BM0KQ"
+        }
+      ]
+    },
+    {
+      "relation_id": "le-sserafim-05",
+      "artist_id": "le-sserafim",
+      "artist_name": "LE SSERAFIM",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-054",
+      "related_entity": "LE SSERAFIM – MAKE IT LOOK EASY",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2024",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "공식 다큐멘터리 시리즈가 공개됐다.",
+      "source_url": "https://www.youtube.com/watch?v=0vUDtwA1pUk",
+      "evidence": [
+        {
+          "title": "LE SSERAFIM (르세라핌) MAKE IT LOOK EASY - YouTube",
+          "url": "https://www.youtube.com/watch?v=0vUDtwA1pUk"
+        }
+      ]
+    },
+    {
+      "relation_id": "le-sserafim-06",
+      "artist_id": "le-sserafim",
+      "artist_name": "LE SSERAFIM",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-055",
+      "related_entity": "EASY CRAZY HOT 월드투어",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2025",
+      "start_date_precision": "year",
+      "end_date": "2026-02-01",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "해외 일정을 포함한 첫 월드투어가 서울 앙코르로 마무리됐다. 지역은 마지막 공연 기준이다.",
+      "source_url": "https://sports.khan.co.kr/en/article/202602020748007",
+      "evidence": [
+        {
+          "title": "LE SSERAFIM brings their first world tour to a close - 스포츠경향",
+          "url": "https://sports.khan.co.kr/en/article/202602020748007"
+        },
+        {
+          "title": "Le Sserafim concludes world tour with sold-out Seoul finale - CHOSUNBIZ",
+          "url": "https://biz.chosun.com/en/en-entertainment/2026/02/02/LSEIJXP435FKFIPMNQBSPQCHO4/?outputType=amp"
+        }
+      ]
+    },
+    {
+      "relation_id": "twice-01",
+      "artist_id": "twice",
+      "artist_name": "TWICE",
+      "relation_type": "agency",
+      "categories": [
+        "agency"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-021",
+      "related_entity": "JYP Entertainment",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-09",
+      "summary": "JYP 공식 프로필에 TWICE가 등재되어 있다.",
+      "source_url": "https://twice.jype.com/Default/Profile",
+      "evidence": [
+        {
+          "title": "TWICE : Profile",
+          "url": "https://twice.jype.com/Default/Profile"
+        },
+        {
+          "title": "K-Pop Superstars TWICE Announce WORLD TOUR Across North America, Europe, & The UK",
+          "url": "https://news.livenationentertainment.com/news/k-pop-superstars-twice-announce-world-tour-across-north-america-europe-the-uk"
+        }
+      ]
+    },
+    {
+      "relation_id": "twice-02",
+      "artist_id": "twice",
+      "artist_name": "TWICE",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-056",
+      "related_entity": "Oishi",
+      "brand_operator_entity_id": "e-057",
+      "brand_operator": "Liwayway Marketing Corporation",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "PH"
+      ],
+      "start_date": "2024",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "필리핀 Oishi 브랜드 프로모션과 마닐라 팬미팅이 확인됐다.",
+      "source_url": "https://www.oishi.com.ph/stories/twice-set-to-hold-oishi-fan-meeting-in-manila-next-month/",
+      "evidence": [
+        {
+          "title": "TWICE set to hold 'Oishi' fan meeting in Manila next month - Oishi",
+          "url": "https://www.oishi.com.ph/stories/twice-set-to-hold-oishi-fan-meeting-in-manila-next-month/"
+        },
+        {
+          "title": "www.oishi.com.ph",
+          "url": "https://www.oishi.com.ph/info/_history/"
+        },
+        {
+          "title": "TWICE shares advice for aspiring artists | ABS-CBN Entertainment",
+          "url": "https://www.abs-cbn.com/2024/6/1/twice-shares-advice-for-aspiring-artists-306"
+        }
+      ]
+    },
+    {
+      "relation_id": "twice-03",
+      "artist_id": "twice",
+      "artist_name": "TWICE",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-058",
+      "related_entity": "KPop Demon Hunters",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-006",
+      "platform": "Netflix",
+      "region_codes": null,
+      "start_date": "2025-06-20",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "Netflix 영화 OST에 그룹 곡 Strategy가 들어갔다. 별도 곡 Takedown의 TWICE 버전 가창자는 정연·지효·채영이다.",
+      "source_url": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-soundtrack",
+      "evidence": [
+        {
+          "title": "Netflix Tudum — KPop Demon Hunters Soundtrack",
+          "url": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-soundtrack"
+        }
+      ]
+    },
+    {
+      "relation_id": "twice-04",
+      "artist_id": "twice",
+      "artist_name": "TWICE",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-059",
+      "related_entity": "Amazon Music Live",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-060",
+      "platform": "Amazon Music",
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2024",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "Amazon Music Live 공연 콘텐츠에 출연했다.",
+      "source_url": "https://news.livenationentertainment.com/news/k-pop-superstars-twice-announce-world-tour-across-north-america-europe-the-uk",
+      "evidence": [
+        {
+          "title": "K-Pop Superstars TWICE Announce WORLD TOUR Across North America, Europe, & The UK",
+          "url": "https://news.livenationentertainment.com/news/k-pop-superstars-twice-announce-world-tour-across-north-america-europe-the-uk"
+        }
+      ]
+    },
+    {
+      "relation_id": "twice-05",
+      "artist_id": "twice",
+      "artist_name": "TWICE",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-038",
+      "related_entity": "Lollapalooza Chicago",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2025",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "JYP 실적 자료가 2025년 시카고 Lollapalooza 헤드라이너 활동을 기록했다.",
+      "source_url": "https://jyplevel2storage01.blob.core.windows.net/homepage/%5BJYP%20ENT%5D%2025Q2_Result_ENG_F-435cee81b0a84a74b3bcc9f759d5e1d1.pdf#page=6",
+      "evidence": [
+        {
+          "title": "2025 Investor Relations",
+          "url": "https://jyplevel2storage01.blob.core.windows.net/homepage/%5BJYP%20ENT%5D%2025Q2_Result_ENG_F-435cee81b0a84a74b3bcc9f759d5e1d1.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "relation_id": "nct-01",
+      "artist_id": "nct",
+      "artist_name": "NCT",
+      "relation_type": "agency",
+      "categories": [
+        "agency"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-027",
+      "related_entity": "SM Entertainment",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-09",
+      "summary": "SM 지속가능경영보고서의 아티스트 항목과 소속사 인용 후속 보도에서 NCT를 확인했다.",
+      "source_url": "https://cdn2.smentertainment.com/wp-content/uploads/2025/07/2024-SM-Entertainment-Sustainability-Report_EN-1.pdf#page=15",
+      "evidence": [
+        {
+          "title": "2024 SM ENTERTAINMENT Sustainability Report",
+          "url": "https://cdn2.smentertainment.com/wp-content/uploads/2025/07/2024-SM-Entertainment-Sustainability-Report_EN-1.pdf#page=15"
+        },
+        {
+          "title": "(LEAD) Mark leaves SM Entertainment after 10 years with NCT | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20260403007651315"
+        }
+      ]
+    },
+    {
+      "relation_id": "nct-02",
+      "artist_id": "nct",
+      "artist_name": "NCT",
+      "relation_type": "membership",
+      "categories": [
+        "membership"
+      ],
+      "scope": "member",
+      "related_entity_id": "e-061",
+      "related_entity": "Mark",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": "2026-04-08",
+      "end_date_precision": "day",
+      "announced_at": "2026-04-03",
+      "announced_at_precision": "day",
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "SM이 Mark의 전속계약 종료와 NCT 127 및 NCT DREAM 활동 종료를 발표했다. 그룹과 SM의 소속 관계는 별도 레코드다.",
+      "source_url": "https://en.yna.co.kr/view/AEN20260403007651315",
+      "evidence": [
+        {
+          "title": "(LEAD) Mark leaves SM Entertainment after 10 years with NCT | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20260403007651315"
+        },
+        {
+          "title": "NCT 마크, SM 전속계약 종료…소속 그룹도 탈퇴 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20260403106900005"
+        },
+        {
+          "title": "After leaving NCT, Mark Lee returns to starting line with indie album 'Windmill' | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20261204004400315"
+        }
+      ]
+    },
+    {
+      "relation_id": "nct-03",
+      "artist_id": "nct",
+      "artist_name": "NCT",
+      "relation_type": "brand",
+      "categories": [
+        "brand",
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-062",
+      "related_entity": "Sanrio Characters",
+      "brand_operator_entity_id": "e-063",
+      "brand_operator": "Sanrio",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2022",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "NCT x Sanrio Characters의 한국 팝업과 상품 협업이다. 전체 유닛의 개별 광고 계약으로 확장하지 않는다.",
+      "source_url": "https://www.bandwagon.asia/articles/nct-and-sanrio-merchandise-collection-pop-up-seoul-sm-store-10x10-kakao-spao-lotte-cinema-hello-kitty-11st-nct-127-nct-u-nct-dream-wayv-nct-hollywood-july-august-2022",
+      "evidence": [
+        {
+          "title": "NCT and Sanrio team up for special merchandise collection – pajamas, postcards, pens, and more | Bandwagon",
+          "url": "https://www.bandwagon.asia/articles/nct-and-sanrio-merchandise-collection-pop-up-seoul-sm-store-10x10-kakao-spao-lotte-cinema-hello-kitty-11st-nct-127-nct-u-nct-dream-wayv-nct-hollywood-july-august-2022"
+        },
+        {
+          "title": "NEWS | NCT Website",
+          "url": "https://nct-jp.net/en/news/detail.php?id=1105027"
+        }
+      ]
+    },
+    {
+      "relation_id": "nct-04",
+      "artist_id": "nct",
+      "artist_name": "NCT",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-064",
+      "related_entity": "NCT NATION : To The World in Cinemas",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-065",
+      "platform": "Avex Pictures",
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2023-12-06",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "인천 단체 콘서트를 담은 영화다. 일본 개봉일을 기록했다.",
+      "source_url": "https://avex-pictures.co.jp/lineup/88216/",
+      "evidence": [
+        {
+          "title": "NCT NATION: To The World in Cinemas | Avex Pictures Inc.",
+          "url": "https://avex-pictures.co.jp/lineup/88216/"
+        },
+        {
+          "title": "12.6(水)より公開｜映画『NCT NATION : To The World in Cinemas』公式",
+          "url": "https://nctnationincinemas.jp/"
+        }
+      ]
+    },
+    {
+      "relation_id": "nct-05",
+      "artist_id": "nct",
+      "artist_name": "NCT",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-066",
+      "related_entity": "NCT STADIUM LIVE ‘NCT NATION: To The World-in JAPAN’",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2023-09-09",
+      "start_date_precision": "day",
+      "end_date": "2023-09-17",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "오사카 Yanmar Stadium Nagai와 도쿄 Ajinomoto Stadium에서 단체 공연을 열었다.",
+      "source_url": "https://www.nct-jp.net/en/live/tour.php?id=1002327",
+      "evidence": [
+        {
+          "title": "TOUR / CONCERT | NCT Website",
+          "url": "https://www.nct-jp.net/en/live/tour.php?id=1002327"
+        },
+        {
+          "title": "2024 SM ENTERTAINMENT Sustainability Report",
+          "url": "https://cdn2.smentertainment.com/wp-content/uploads/2025/07/2024-SM-Entertainment-Sustainability-Report_EN-1.pdf#page=15"
+        }
+      ]
+    },
+    {
+      "relation_id": "riize-01",
+      "artist_id": "riize",
+      "artist_name": "RIIZE",
+      "relation_type": "agency",
+      "categories": [
+        "agency"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-027",
+      "related_entity": "SM Entertainment",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-09",
+      "summary": "SM 소속 그룹이라는 보도와 제작사 자료를 확인했다.",
+      "source_url": "https://www.koreatimes.co.kr/www/art/2023/12/732_364944.html",
+      "evidence": [
+        {
+          "title": "RIIZE named as Louis Vuitton's new house ambassador - The Korea Times",
+          "url": "https://www.koreatimes.co.kr/www/art/2023/12/732_364944.html"
+        },
+        {
+          "title": "RIIZE Concludes First World Tour With 420,000 Fans",
+          "url": "https://www.chosun.com/english/kpop-culture-en/2026/03/09/3DTR6VOPMVEQLJBFEVGH4E33GM/"
+        }
+      ]
+    },
+    {
+      "relation_id": "riize-02",
+      "artist_id": "riize",
+      "artist_name": "RIIZE",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-067",
+      "related_entity": "Fanta",
+      "brand_operator_entity_id": "e-068",
+      "brand_operator": "한국 코카-콜라",
+      "brand_owner_entity_id": "e-043",
+      "brand_owner": "The Coca-Cola Company",
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2024-04-18",
+      "announced_at_precision": "day",
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "한국 코카-콜라 환타 광고 모델 기용과 원해? 환타! 캠페인이 확인됐다.",
+      "source_url": "https://www.coca-cola.com/kr/ko/offerings/brand-story/fanta-riize-story1",
+      "evidence": [
+        {
+          "title": "[FANTA TIMES ①] 원해? 우린 원해! 라이즈와 함께 환타! | Brand Story | 한국 코카-콜라",
+          "url": "https://www.coca-cola.com/kr/ko/offerings/brand-story/fanta-riize-story1"
+        },
+        {
+          "title": "환타 새 모델에 보이그룹 '라이즈' | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20240418026000030"
+        },
+        {
+          "title": "The Coca-Cola Company 브랜드 포트폴리오",
+          "url": "https://investors.coca-colacompany.com/about"
+        }
+      ]
+    },
+    {
+      "relation_id": "riize-03",
+      "artist_id": "riize",
+      "artist_name": "RIIZE",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-069",
+      "related_entity": "Louis Vuitton",
+      "brand_operator_entity_id": "e-070",
+      "brand_operator": "Louis Vuitton",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2023-12",
+      "announced_at_precision": "month",
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-09",
+      "summary": "브랜드 공식 채널이 RIIZE의 하우스 앰버서더 위촉을 발표했다. 유효기간은 미확인이다.",
+      "source_url": "https://www.linkedin.com/posts/louis-vuitton_riize-shotaro-eunseok-activity-7139871428073385985--Jeg",
+      "evidence": [
+        {
+          "title": "#riize #shotaro #eunseok #sungchan #wonbin #sohee #anton #louisvuitton | Louis Vuitton | 26 comments",
+          "url": "https://www.linkedin.com/posts/louis-vuitton_riize-shotaro-eunseok-activity-7139871428073385985--Jeg"
+        },
+        {
+          "title": "RIIZE named as Louis Vuitton's new house ambassador - The Korea Times",
+          "url": "https://www.koreatimes.co.kr/www/art/2023/12/732_364944.html"
+        }
+      ]
+    },
+    {
+      "relation_id": "riize-04",
+      "artist_id": "riize",
+      "artist_name": "RIIZE",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-071",
+      "related_entity": "Darius",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2024-06-04",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "프랑스 아티스트 Darius가 참여한 Impossible의 iScreaM 리믹스를 공개했다.",
+      "source_url": "https://cdn-p.smehost.net/sites/8e1f40b762984a27a20f577d99b7ac97/wp-content/uploads/2024/06/Riize_iScreaM-Vol.-32-Impossible-Remix-Ft-Darius.pdf#page=2",
+      "evidence": [
+        {
+          "title": "[Los Angeles, CA - June 4, 2024] Today, the next generation global rookie group **RIIZE** releases iScreaM remix of **“Impossible”** featuring leading French house artist **Darius** out now via **SM Entertainment/RCA Records** - listen [HERE](link) and [click here](link) to watch the music video.",
+          "url": "https://cdn-p.smehost.net/sites/8e1f40b762984a27a20f577d99b7ac97/wp-content/uploads/2024/06/Riize_iScreaM-Vol.-32-Impossible-Remix-Ft-Darius.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "relation_id": "riize-05",
+      "artist_id": "riize",
+      "artist_name": "RIIZE",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-072",
+      "related_entity": "RIIZING LOUD FINALE IN CINEMAS",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2026-03",
+      "start_date_precision": "month",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "서울 피날레 공연의 극장 라이브 뷰잉을 공식 공지했다.",
+      "source_url": "https://weverse.io/riize/notice/33697",
+      "evidence": [
+        {
+          "title": "[NOTICE] \"RIIZING LOUD\" FINALE IN CINEMAS Announcement",
+          "url": "https://weverse.io/riize/notice/33697"
+        },
+        {
+          "title": "「2026 RIIZE CONCERT TOUR [RIIZING LOUD] FINALE IN SEOUL LIVE VIEWING」詳細決定！ | NEWS | RIIZE",
+          "url": "https://riizeofficial.jp/news/20260213/"
+        }
+      ]
+    },
+    {
+      "relation_id": "riize-06",
+      "artist_id": "riize",
+      "artist_name": "RIIZE",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-073",
+      "related_entity": "RIIZING LOUD 월드투어",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR",
+        "JP",
+        "HK",
+        "MY",
+        "TW",
+        "TH",
+        "ID",
+        "PH",
+        "SG",
+        "MO"
+      ],
+      "start_date": "2025-07-04",
+      "start_date_precision": "day",
+      "end_date": "2026-03-08",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "서울에서 시작해 일본과 아시아·북미 등에서 공연한 뒤 KSPO DOME 서울 피날레로 마쳤다. 지역 목록은 두 근거에서 특정한 일부 시장이다.",
+      "source_url": "https://www.chosun.com/english/kpop-culture-en/2026/03/09/3DTR6VOPMVEQLJBFEVGH4E33GM/",
+      "evidence": [
+        {
+          "title": "RIIZE Concludes First World Tour With 420,000 Fans",
+          "url": "https://www.chosun.com/english/kpop-culture-en/2026/03/09/3DTR6VOPMVEQLJBFEVGH4E33GM/"
+        },
+        {
+          "title": "[NOTICE] 2025 RIIZE CONCERT TOUR [RIIZING LOUD] – TOUR ANNOUNCEMENT",
+          "url": "https://weverse.io/riize/notice/26847"
+        }
+      ]
+    },
+    {
+      "relation_id": "illit-01",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "agency",
+      "categories": [
+        "agency"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-074",
+      "related_entity": "BELIFT LAB",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-09",
+      "summary": "빌리프랩 공식 프로필에 ILLIT이 등재되어 있다.",
+      "source_url": "https://beliftlab.com/artist/profile/ILLIT?lang=ko",
+      "evidence": [
+        {
+          "title": "빌리프랩 | BELIFT LAB",
+          "url": "https://beliftlab.com/artist/profile/ILLIT?lang=ko"
+        }
+      ]
+    },
+    {
+      "relation_id": "illit-02",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-075",
+      "related_entity": "포카리스웨트",
+      "brand_operator_entity_id": "e-076",
+      "brand_operator": "동아오츠카",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2025",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2026-04-29",
+      "announced_at_precision": "day",
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-09",
+      "summary": "동아오츠카의 그룹 모델 기용과 2026년 재계약 보도가 확인됐다. 공개된 종료일이 없어 기준일의 유효성은 미확인이다.",
+      "source_url": "https://biz.chosun.com/en/en-entertainment/2026/04/29/6O47BX3VVVAW5DOQFPLJI5PF5Q/?outputType=amp",
+      "evidence": [
+        {
+          "title": "ILLIT renews Pocari Sweat endorsement, Won-hee marks third year - CHOSUNBIZ",
+          "url": "https://biz.chosun.com/en/en-entertainment/2026/04/29/6O47BX3VVVAW5DOQFPLJI5PF5Q/?outputType=amp"
+        },
+        {
+          "title": "ILLIT Named New Faces of Pocari Sweat",
+          "url": "https://www.asiaartistawards.com/news/detail/127243/all"
+        }
+      ]
+    },
+    {
+      "relation_id": "illit-03",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-077",
+      "related_entity": "Lacoste",
+      "brand_operator_entity_id": "e-078",
+      "brand_operator": "Lacoste Japan",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "라코스테 재팬의 신발 광고 캠페인 앰버서더로 기용됐다.",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000199.000007377.html",
+      "evidence": [
+        {
+          "title": "世界中で人気沸騰中のK-POPガールグループILLIT（アイリット）が、日本ではグループ初となる広告出演 ラコステ ジャパン『ラコステ履いてどこいこう？』広告キャンペーンのアンバサダーに就任しました | 株式会社 ラコステ ジャパンのプレスリリース",
+          "url": "https://prtimes.jp/main/html/rd/p/000000199.000007377.html"
+        },
+        {
+          "title": "ラコステ (LACOSTE) 公式オンラインストア - 1933年創業のプレミアム ファッションスポーツ ブランド",
+          "url": "https://www.lacoste.jp/topics/news/167"
+        }
+      ]
+    },
+    {
+      "relation_id": "illit-04",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-079",
+      "related_entity": "얼굴만으론 좋아할 수 없어요",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2025",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "일본 영화 顔だけじゃ好きになりません 주제곡 Almond Chocolate을 불렀다.",
+      "source_url": "https://www.kbsworld.co.jp/entertainment/view?blcSn=68569&rowNum=3",
+      "evidence": [
+        {
+          "title": "ILLIT、日本映画『顔だけじゃ好きになりません』の主題歌「Almond Chocolate」を歌唱…来月公開 | KBS World",
+          "url": "https://www.kbsworld.co.jp/entertainment/view?blcSn=68569&rowNum=3"
+        },
+        {
+          "title": "빌리프랩 | BELIFT LAB",
+          "url": "https://beliftlab.com/artist/discography/ILLIT/13"
+        }
+      ]
+    },
+    {
+      "relation_id": "illit-05",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-080",
+      "related_entity": "주간 아이돌 656회",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "그룹 출연 회차가 iMBC 다시보기에 등재돼 있다.",
+      "source_url": "https://playvod.imbc.com/Templete/VodView?bid=1003862100656100000",
+      "evidence": [
+        {
+          "title": "656회 | 주간 아이돌 - ILLIT | 다시보기 | 주간 아이돌; | 만나면 좋은 친구 MBC",
+          "url": "https://playvod.imbc.com/Templete/VodView?bid=1003862100656100000"
+        }
+      ]
+    },
+    {
+      "relation_id": "illit-06",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-081",
+      "related_entity": "ILLIT GLITTER DAY IN JAPAN 가나가와",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2025-08-09",
+      "start_date_precision": "day",
+      "end_date": "2025-08-10",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "가나가와 PIA ARENA MM의 일본 팬 콘서트다.",
+      "source_url": "https://weverse.io/illit/notice/25930",
+      "evidence": [
+        {
+          "title": "[NOTICE] 2025 ILLIT GLITTER DAY IN JAPAN Announcement",
+          "url": "https://weverse.io/illit/notice/25930"
+        },
+        {
+          "title": "ILLIT Captivates Japan with First Fan Concert \"GLITTER DAY\" | DIPE.CO.KR",
+          "url": "https://www.dipe.co.kr/2329689"
+        }
+      ]
+    },
+    {
+      "relation_id": "i-dle-01",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "agency",
+      "categories": [
+        "agency"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-082",
+      "related_entity": "Cube Entertainment",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2024-12",
+      "announced_at_precision": "month",
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-09",
+      "summary": "2024년 말 멤버 5명 재계약이 보도됐고 2026년 공식 투어에도 새 활동명이 쓰였다.",
+      "source_url": "https://en.yna.co.kr/view/AEN20250519007100315",
+      "evidence": [
+        {
+          "title": "K-pop group i-dle returns with new name, sound and style | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20250519007100315"
+        },
+        {
+          "title": "i-dle、2026年ワールドツアー『Syncopation』開催決定！ 2月にソウルで公演スタート - i-dle 日本オフィシャルサイト",
+          "url": "https://i-dle.cubeent.co.jp/news/2588/"
+        }
+      ]
+    },
+    {
+      "relation_id": "i-dle-02",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "name_change",
+      "categories": [
+        "name_change"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-083",
+      "related_entity": "(여자)아이들 / (G)I-DLE → 아이들 / i-dle",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2025-05-02",
+      "start_date_precision": "day",
+      "end_date": "2025-05-02",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "데뷔 7주년을 맞아 활동명을 아이들, 영문 i-dle로 변경했다.",
+      "source_url": "https://www.koreatimes.co.kr/entertainment/k-pop/20250502/gi-dle-rebrands-as-i-dle-for-fresh-start-on-7th-anniversary/",
+      "evidence": [
+        {
+          "title": "(G)I-DLE rebrands as i-dle for fresh start on 7th anniversary - The Korea Times",
+          "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20250502/gi-dle-rebrands-as-i-dle-for-fresh-start-on-7th-anniversary/"
+        },
+        {
+          "title": "デビュー7周年の(G)I-DLE、「i-dle」にグループ名を変更・・・括弧を取って新たなる飛躍 | VT CUBE JAPAN 株式会社のプレスリリース",
+          "url": "https://prtimes.jp/main/html/rd/p/000000059.000124555.html"
+        }
+      ]
+    },
+    {
+      "relation_id": "i-dle-03",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-084",
+      "related_entity": "Rexona",
+      "brand_operator_entity_id": "e-085",
+      "brand_operator": "Unilever",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "ID"
+      ],
+      "start_date": "2024",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "인도네시아에서 당시 (G)I-DLE 명의로 Rexona 광고 캠페인에 참여했다. Unilever는 브랜드 소유 기업이다.",
+      "source_url": "https://wolipop.detik.com/makeup-and-skincare/d-7257541/grup-k-pop-g-i-dle-jadi-brand-ambassador-produk-deodoran-beri-pesan-agar-pd/amp",
+      "evidence": [
+        {
+          "title": "Grup K-Pop (G)I-DLE Jadi Brand Ambassador Produk Deodoran, Beri Pesan Agar PD",
+          "url": "https://wolipop.detik.com/makeup-and-skincare/d-7257541/grup-k-pop-g-i-dle-jadi-brand-ambassador-produk-deodoran-beri-pesan-agar-pd/amp"
+        },
+        {
+          "title": "Rexona | Unilever",
+          "url": "https://www.unilever.com/brands/personal-care/rexona/"
+        }
+      ]
+    },
+    {
+      "relation_id": "i-dle-04",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-086",
+      "related_entity": "Kakao Entertainment",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "Kakao Entertainment의 팬 플랫폼 Berriz에 공식 팬 커뮤니티를 개설했다. 레코드는 개설 사실을 다룬다.",
+      "source_url": "https://newsroom.kakaoent.com/news/i-dle-launches-fan-community-on-berriz-to-connect-with-global-fans/",
+      "evidence": [
+        {
+          "title": "i-dle launches fan community on Berriz to connect with global fans",
+          "url": "https://newsroom.kakaoent.com/news/i-dle-launches-fan-community-on-berriz-to-connect-with-global-fans/"
+        }
+      ]
+    },
+    {
+      "relation_id": "i-dle-05",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-087",
+      "related_entity": "(G)I-DLE WORLD TOUR [iDOL] IN CINEMAS",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2025",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "그룹이 이전 활동명으로 진행한 iDOL 월드투어의 실황 영화다.",
+      "source_url": "https://weverse.io/gidle/notice/24344?hl=ko",
+      "evidence": [
+        {
+          "title": "(G)I-DLE WORLD TOUR [iDOL] IN CINEMAS 개봉 안내 (+ENG)",
+          "url": "https://weverse.io/gidle/notice/24344?hl=ko"
+        },
+        {
+          "title": "BBFC | BBFC",
+          "url": "https://www.bbfc.co.uk/release/g-i-dle-world-tour-idol-in-cinemas-q29sbgvjdglvbjpwwc0xmdi3mja0"
+        }
+      ]
+    },
+    {
+      "relation_id": "i-dle-06",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-088",
+      "related_entity": "Syncopation 타이베이돔",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "TW"
+      ],
+      "start_date": "2026-03-07",
+      "start_date_precision": "day",
+      "end_date": "2026-03-07",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "타이베이돔에서 단독 콘서트를 열었다.",
+      "source_url": "https://www.ajupress.com/view/20260309150024878",
+      "evidence": [
+        {
+          "title": "i-dle becomes first K-pop girl band to host solo concert at Taipei Dome | Aju Press",
+          "url": "https://www.ajupress.com/view/20260309150024878"
+        },
+        {
+          "title": "2026 i-dle WORLD TOUR [Syncopation] IN TAIPEI",
+          "url": "https://kklivetw.kktix.cc/events/rgt6hi7y?locale=en"
+        }
+      ]
+    },
+    {
+      "relation_id": "i-dle-07",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-089",
+      "related_entity": "Syncopation 북미 일정",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US",
+        "CA"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "cancelled",
+      "validity": "cancelled",
+      "verified_at": "2026-12-09",
+      "summary": "10개 도시 북미 일정은 발표 후 취소됐다. 개최일은 비워 두었다.",
+      "source_url": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=469243&id=&lang=e&menu_cate=enternews",
+      "evidence": [
+        {
+          "title": "i-DLE cancels North American leg of world tour l KBS WORLD",
+          "url": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=469243&id=&lang=e&menu_cate=enternews"
+        },
+        {
+          "title": "I-dle cancels North America leg of world tour across 10 cities",
+          "url": "https://www.koreaherald.com/article/10720946"
+        }
+      ]
+    },
+    {
+      "relation_id": "iu-01",
+      "artist_id": "iu",
+      "artist_name": "IU",
+      "relation_type": "agency",
+      "categories": [
+        "agency"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-090",
+      "related_entity": "EDAM Entertainment",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-09",
+      "summary": "EDAM 공식 프로필에 IU가 등재되어 있다.",
+      "source_url": "https://edam-ent.com/eng/sub03/sub03_0301_view",
+      "evidence": [
+        {
+          "title": "EDAM Entertainment",
+          "url": "https://edam-ent.com/eng/sub03/sub03_0301_view"
+        },
+        {
+          "title": "IU to release new digital single next week | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20260904002900315"
+        }
+      ]
+    },
+    {
+      "relation_id": "iu-02",
+      "artist_id": "iu",
+      "artist_name": "IU",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-091",
+      "related_entity": "New Balance",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2025",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "2025년 가을·겨울 앰버서더 화보에 참여했다. 기준일 계약 상태와 현지 계약 법인명은 미확인이다.",
+      "source_url": "https://www.ktnews.com/news/articleView.html?idxno=141477&replyAll=&reply_sc_order_by=I",
+      "evidence": [
+        {
+          "title": "뉴발란스, 앰버서더 아이유와 추동 화보로 펼쳐낸 일상",
+          "url": "https://www.ktnews.com/news/articleView.html?idxno=141477&replyAll=&reply_sc_order_by=I"
+        },
+        {
+          "title": "IU, New Balance 2025 F/W Photoshoot... Revealing a Sophisticated Daily Life",
+          "url": "https://en.fannstar.tf.co.kr/fnnews/read/176581"
+        }
+      ]
+    },
+    {
+      "relation_id": "iu-03",
+      "artist_id": "iu",
+      "artist_name": "IU",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-092",
+      "related_entity": "SUGA",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2020-05-06",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "IU의 에잇(eight)에 SUGA가 피처링과 프로듀싱으로 참여했다. 협업 상대는 개인 SUGA다.",
+      "source_url": "https://en.yna.co.kr/view/AEN20200507003200315",
+      "evidence": [
+        {
+          "title": "IU, Suga's collaboration song 'Eight' becomes chart sensation | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20200507003200315"
+        },
+        {
+          "title": "eight(Prod.&Feat. SUGA of BTS) (에잇(Prod.&Feat. SUGA of BTS)) - YouTube",
+          "url": "https://www.youtube.com/watch?v=5_IYVichXbA"
+        }
+      ]
+    },
+    {
+      "relation_id": "iu-04",
+      "artist_id": "iu",
+      "artist_name": "IU",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-093",
+      "related_entity": "폭싹 속았수다",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-006",
+      "platform": "Netflix",
+      "region_codes": null,
+      "start_date": "2025-03-07",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "Netflix 시리즈 When Life Gives You Tangerines의 주연 배우로 출연했다.",
+      "source_url": "https://about.netflix.com/en/news/when-life-gives-you-tangerines-premieres-march-7",
+      "evidence": [
+        {
+          "title": "About Netflix",
+          "url": "https://about.netflix.com/en/news/when-life-gives-you-tangerines-premieres-march-7"
+        },
+        {
+          "title": "Watch When Life Gives You Tangerines | Netflix Official Site",
+          "url": "https://www.netflix.com/title/81681535/"
+        }
+      ]
+    },
+    {
+      "relation_id": "iu-05",
+      "artist_id": "iu",
+      "artist_name": "IU",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-094",
+      "related_entity": "HEREH 월드투어",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2024",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "해외를 포함해 18개 도시 본 투어를 마쳤다. 서울 앙코르는 별도 레코드다.",
+      "source_url": "https://www.yna.co.kr/view/AKR20240805046000005",
+      "evidence": [
+        {
+          "title": "18개 도시 투어 마친 아이유 \"모든 분께 감사…내가 해냈다\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20240805046000005"
+        }
+      ]
+    },
+    {
+      "relation_id": "iu-06",
+      "artist_id": "iu",
+      "artist_name": "IU",
+      "relation_type": "performance",
+      "categories": [
+        "performance"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-095",
+      "related_entity": "HEREH WORLD TOUR CONCERT ENCORE: THE WINNING",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2024-09-21",
+      "start_date_precision": "day",
+      "end_date": "2024-09-22",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "서울월드컵경기장 앙코르 일정이다.",
+      "source_url": "https://iuherworldtour.com/",
+      "evidence": [
+        {
+          "title": "2024 IU HEREH WORLD TOUR CONCERT ENCORE: THE WINNING",
+          "url": "https://iuherworldtour.com/"
+        }
+      ]
+    },
+    {
+      "relation_id": "iu-07",
+      "artist_id": "iu",
+      "artist_name": "IU",
+      "relation_type": "performance",
+      "categories": [
+        "performance"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-096",
+      "related_entity": "2027년 새 월드투어",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2026-11-24",
+      "announced_at_precision": "day",
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-09",
+      "summary": "2027년 1월 시작 계획이 발표됐다.",
+      "source_url": "https://en.yna.co.kr/view/AEN20261124008300315?section=culture%2Fk-wave",
+      "evidence": [
+        {
+          "title": "IU to begin new world tour in January | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20261124008300315?section=culture%2Fk-wave"
+        }
+      ]
+    },
+    {
+      "relation_id": "lim-young-woong-01",
+      "artist_id": "lim-young-woong",
+      "artist_name": "임영웅",
+      "relation_type": "agency",
+      "categories": [
+        "agency"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-097",
+      "related_entity": "물고기뮤직",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-09",
+      "summary": "2026년 공연 보도에서 임영웅 소속사로 확인된다.",
+      "source_url": "https://www.yna.co.kr/view/AKR20260907041400005",
+      "evidence": [
+        {
+          "title": "스타디움 하늘빛 물들인 임영웅…누적 관객 100만명 기록 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20260907041400005"
+        }
+      ]
+    },
+    {
+      "relation_id": "lim-young-woong-02",
+      "artist_id": "lim-young-woong",
+      "artist_name": "임영웅",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-098",
+      "related_entity": "하나은행",
+      "brand_operator_entity_id": "e-099",
+      "brand_operator": "하나은행",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2024-02-23",
+      "announced_at_precision": "day",
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "하나금융의 모델 발탁 발표 및 하나은행 브랜드 광고를 확인했다. 2025년 신규 광고도 공개됐다.",
+      "source_url": "https://www.khan.co.kr/article/202402231040001/",
+      "evidence": [
+        {
+          "title": "하나금융 새 모델에 가수 임영웅 - 경향신문",
+          "url": "https://www.khan.co.kr/article/202402231040001/"
+        },
+        {
+          "title": "하나은행 '영웅은 하나' 캠페인 - YouTube",
+          "url": "https://www.youtube.com/watch?v=KkLsh04ORGY"
+        },
+        {
+          "title": "\"평생 지켜드릴게요\"… 하나은행, 임영웅 신규 광고 온에어",
+          "url": "https://www.brandbrief.co.kr/site/data/html/2025/02/13/2025021307710.html"
+        }
+      ]
+    },
+    {
+      "relation_id": "lim-young-woong-03",
+      "artist_id": "lim-young-woong",
+      "artist_name": "임영웅",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-100",
+      "related_entity": "제주삼다수",
+      "brand_operator_entity_id": "e-101",
+      "brand_operator": "제주특별자치도개발공사",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2024-03",
+      "start_date_precision": "month",
+      "end_date": "2025-03",
+      "end_date_precision": "month",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "제주특별자치도개발공사의 브랜드 모델 계약이 약 1년 만에 종료됐다.",
+      "source_url": "https://www.yna.co.kr/view/AKR20250313121600030",
+      "evidence": [
+        {
+          "title": "삼다수, 임영웅과 모델 계약 1년 만에 종료 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20250313121600030"
+        },
+        {
+          "title": "제주삼다수, 브랜드 모델에 임영웅 발탁 | 연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20240314038300030"
+        }
+      ]
+    },
+    {
+      "relation_id": "lim-young-woong-04",
+      "artist_id": "lim-young-woong",
+      "artist_name": "임영웅",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-102",
+      "related_entity": "신사와 아가씨",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-103",
+      "platform": "KBS",
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2021-10-11",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "KBS 드라마 OST로 이문세의 사랑은 늘 도망가를 리메이크해 발매했다.",
+      "source_url": "https://www.yna.co.kr/view/AKR20211011042700005",
+      "evidence": [
+        {
+          "title": "OST 첫 도전 임영웅, 이문세 '사랑은 늘 도망가' 리메이크 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20211011042700005"
+        }
+      ]
+    },
+    {
+      "relation_id": "lim-young-woong-05",
+      "artist_id": "lim-young-woong",
+      "artist_name": "임영웅",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-104",
+      "related_entity": "임영웅│아임히어로 더 스타디움",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-006",
+      "platform": "Netflix",
+      "region_codes": [
+        "KR",
+        "US",
+        "JP",
+        "TW",
+        "HK",
+        "MO"
+      ],
+      "start_date": "2025-01-31",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "2024년 서울월드컵경기장 실황 영화가 Netflix에서 공개된 날짜와 시장이다.",
+      "source_url": "https://www.yna.co.kr/view/AKR20250130027400005",
+      "evidence": [
+        {
+          "title": "상암벌의 감동을 한번 더…임영웅 콘서트 영화, 넷플릭스서 공개 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20250130027400005"
+        }
+      ]
+    },
+    {
+      "relation_id": "lim-young-woong-06",
+      "artist_id": "lim-young-woong",
+      "artist_name": "임영웅",
+      "relation_type": "performance",
+      "categories": [
+        "performance"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-105",
+      "related_entity": "IM HERO – THE STADIUM 2",
+      "brand_operator_entity_id": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2026-09-04",
+      "start_date_precision": "day",
+      "end_date": "2026-09-06",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "고양종합운동장 주경기장에서 3일간 공연했다.",
+      "source_url": "https://www.yna.co.kr/view/AKR20260907041400005",
+      "evidence": [
+        {
+          "title": "스타디움 하늘빛 물들인 임영웅…누적 관객 100만명 기록 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20260907041400005"
+        }
+      ]
+    },
+    {
+      "relation_id": "lim-young-woong-07",
+      "artist_id": "lim-young-woong",
+      "artist_name": "임영웅",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-106",
+      "related_entity": "IM HERO in Los Angeles",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2023-02-11",
+      "start_date_precision": "day",
+      "end_date": "2023-02-12",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "미국 로스앤젤레스 Dolby Theatre에서 공연했다.",
+      "source_url": "https://mobile.newsis.com/view/NISX20230211_0002189307",
+      "evidence": [
+        {
+          "title": "임영웅, 11~12일 LA콘서트…오감자극 무대공개",
+          "url": "https://mobile.newsis.com/view/NISX20230211_0002189307"
+        },
+        {
+          "title": "임영웅, LA에서도 빛났다…전세계서 온 팬들 기립박수",
+          "url": "https://www.xportsnews.com/article/1688380"
+        }
+      ]
+    },
+    {
+      "relation_id": "bts-07",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "performance",
+      "categories": [
+        "performance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-107",
+      "related_entity": "BTS WORLD TOUR ‘ARIRANG’",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2026-04",
+      "start_date_precision": "month",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-09",
+      "summary": "고양에서 투어가 시작됐으며 BIGHIT MUSIC 공식 일정에 기준일 이후 공연도 올라 있다. 마지막 실제 공연 날짜는 미확인이다.",
+      "source_url": "https://bighitsmusic.com/bts/tour/",
+      "evidence": [
+        {
+          "title": "TOUR | BTS | BIGHIT MUSIC",
+          "url": "https://bighitsmusic.com/bts/tour/"
+        },
+        {
+          "title": "BTS opens world tour in South Korea after hiatus for military service",
+          "url": "https://apnews.com/article/5ef0c4a7d3f4876d26cc879fa6153560"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-06",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "agency",
+      "categories": [
+        "agency"
+      ],
+      "scope": "member",
+      "related_entity_id": "e-108",
+      "related_entity": "YG Entertainment 개인활동 계약",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2023-12-29",
+      "announced_at_precision": "day",
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "YG가 네 멤버의 개인 활동에 대한 별도 계약을 체결하지 않는다고 발표했다. 종료일은 별도 확인되지 않았다.",
+      "source_url": "https://weverse.io/blackpink/notice/17085",
+      "evidence": [
+        {
+          "title": "블랙핑크 관련 안내 드립니다.",
+          "url": "https://weverse.io/blackpink/notice/17085"
+        },
+        {
+          "title": "BLACKPINK to not extend individual contracts with YG | Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20231229004600315"
+        }
+      ]
+    },
+    {
+      "relation_id": "seventeen-07",
+      "artist_id": "seventeen",
+      "artist_name": "SEVENTEEN",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-109",
+      "related_entity": "bibigo",
+      "brand_operator_entity_id": "e-110",
+      "brand_operator": "CJ제일제당",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2025-05-19",
+      "announced_at_precision": "day",
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-09",
+      "summary": "CJ제일제당이 글로벌 브랜드 앰버서더 발탁을 발표했다. 기준일 유효기간은 미확인이다.",
+      "source_url": "https://www.cj.co.kr/kr/newsroom/pressreleases/news-detail/1660",
+      "evidence": [
+        {
+          "title": "CJ제일제당 비비고, 브랜드 글로벌 앰버서더로 인기 K-팝 그룹 ‘세븐틴’ 발탁…글로벌 젠지(Gen-Z) 소비자와 소통한다",
+          "url": "https://www.cj.co.kr/kr/newsroom/pressreleases/news-detail/1660"
+        },
+        {
+          "title": "Bibigo Selects SEVENTEEN as Global Brand Ambassador - The Asia Business Daily",
+          "url": "https://view.asiae.co.kr/en/article/2025051908494897616"
+        }
+      ]
+    },
+    {
+      "relation_id": "aespa-06",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-111",
+      "related_entity": "KRAFTON",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2025-07",
+      "start_date_precision": "month",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "PUBG: BATTLEGROUNDS 업데이트 36.2에서 aespa 협업 콘텐츠를 선보였다.",
+      "source_url": "https://press.krafton.com/PUBG-BATTLEGROUNDS-TEAMS-UP-WITH-K-POP-GROUP-AESPA-IN-UPDATE-362",
+      "evidence": [
+        {
+          "title": "\"PUBG: BATTLEGROUNDS TEAMS UP WITH K-POP GROUP AESPA IN UPDATE 36.2\" - KRAFTON Press Room",
+          "url": "https://press.krafton.com/PUBG-BATTLEGROUNDS-TEAMS-UP-WITH-K-POP-GROUP-AESPA-IN-UPDATE-362"
+        },
+        {
+          "title": "aespa x PUBG 'Dark Arts' Collaboration Film - YouTube",
+          "url": "https://www.youtube.com/watch?v=Mk-lWh31BK4"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-06",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-112",
+      "related_entity": "Saweetie",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2024-01-19",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "첫 영어 싱글 All Night를 Saweetie와 함께 발표했다.",
+      "source_url": "https://www.koreajoongangdaily.com/entertainment/ive-drops-first-english-single-featuring-saweetie/11528842",
+      "evidence": [
+        {
+          "title": "IVE drops first English single featuring Saweetie",
+          "url": "https://www.koreajoongangdaily.com/entertainment/ive-drops-first-english-single-featuring-saweetie/11528842"
+        },
+        {
+          "title": "‎All Night - Single - Album by IVE & Saweetie - Apple Music",
+          "url": "https://music.apple.com/us/album/all-night-single/1724240361"
+        }
+      ]
+    },
+    {
+      "relation_id": "nct-06",
+      "artist_id": "nct",
+      "artist_name": "NCT",
+      "relation_type": "membership",
+      "categories": [
+        "membership"
+      ],
+      "scope": "member",
+      "related_entity_id": "e-113",
+      "related_entity": "Winwin",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": "2026-07-09",
+      "end_date_precision": "day",
+      "announced_at": "2026-07-08",
+      "announced_at_precision": "day",
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "SM이 Winwin의 전속계약이 7월 9일 종료되고 NCT 및 WayV 활동도 종료된다고 발표했다.",
+      "source_url": "https://www.koreajoongangdaily.com/entertainment/winwin-to-leave-boy-band-nctnbsp/12762711",
+      "evidence": [
+        {
+          "title": "NCT’s Winwin leaves group and ends SM Entertainment contract",
+          "url": "https://www.koreajoongangdaily.com/entertainment/winwin-to-leave-boy-band-nctnbsp/12762711"
+        },
+        {
+          "title": "WinWin Leaves NCT And SM + Shares Heartfelt Letter To Fans | Soompi",
+          "url": "https://www.soompi.com/article/1853167wpp/winwin-leaves-sm-entertainment-and-nct-shares-heartfelt-letter-to-fans"
+        }
+      ]
+    },
+    {
+      "relation_id": "nct-07",
+      "artist_id": "nct",
+      "artist_name": "NCT",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-063",
+      "related_entity": "Sanrio",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2022",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-09",
+      "summary": "Sanrio Characters 공동 상품과 팝업을 선보였다. 광고·브랜드 행에는 같은 프로젝트의 브랜드명이 별도로 연결돼 있다.",
+      "source_url": "https://nct-jp.net/en/news/detail.php?id=1105027",
+      "evidence": [
+        {
+          "title": "NEWS | NCT Website",
+          "url": "https://nct-jp.net/en/news/detail.php?id=1105027"
+        },
+        {
+          "title": "NCT and Sanrio team up for special merchandise collection – pajamas, postcards, pens, and more | Bandwagon",
+          "url": "https://www.bandwagon.asia/articles/nct-and-sanrio-merchandise-collection-pop-up-seoul-sm-store-10x10-kakao-spao-lotte-cinema-hello-kitty-11st-nct-127-nct-u-nct-dream-wayv-nct-hollywood-july-august-2022"
+        }
+      ]
+    }
+  ]
+}
