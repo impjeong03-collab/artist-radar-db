@@ -1,7 +1,7 @@
 {
   "dataset": "ARTIST RADAR",
   "schema_version": "1.0.0",
-  "as_of_date": "2026-12-09",
+  "as_of_date": "2026-12-12",
   "timezone": "Asia/Seoul",
   "language": "ko",
   "scope_notes": [
@@ -9,7 +9,8 @@
     "기간은 레코드에 적힌 활동·계약·공개일의 범위다. 공개일만 알 수 있는 작품·캠페인은 공개일을 시작일로 기록했다. 선정·갱신·예정 공개는 발표일에 적었다. 연·월 단위 날짜는 확인된 정밀도를 유지했다.",
     "미확인(JSON null)은 공개 근거에서 값을 특정하지 못했다는 뜻이다. 과거 광고 캠페인 참여만 확인된 경우 계약의 현재 유효 상태를 추정할 수 없다. 운영 기업은 캠페인 시장의 공개 주체를 우선 기록했고, 별도 확인된 브랜드 소유사와 플랫폼은 각각 기록했다.",
     "해외 활동은 확인된 일부 사례다. 지역 코드는 국가·시장 단위이며 목록은 근거에서 확인한 범위다. 발표·취소 행은 실제 공연 이력에서 제외한다.",
-    "보도에 인용된 공식 입장은 발표된 내용의 근거로 사용했다. 공연·공개·방영은 공개 일정 또는 시행 보도로 확인했으며 배급·상영 지속 여부는 별도 확인이 필요하다."
+    "보도에 인용된 공식 입장은 발표된 내용의 근거로 사용했다. 공연·공개·방영은 공개 일정 또는 시행 보도로 확인했으며 배급·상영 지속 여부는 별도 확인이 필요하다.",
+    "2026-12-12 추가분은 각 행의 verified_at과 출처를 기준으로 한다. 기존 행의 확인일과 상태는 유지했다. 도시·공연장 기준으로 같은 일정의 복수 회차는 첫날과 마지막 날을 기록한다. 날짜가 지난 발표 자료만 있는 행은 unknown/unverified로 표시한다. 음원 카탈로그와 공개 라이선스 문구는 기재된 플랫폼·작품·시장으로 한정한다."
   ],
   "relation_types": {
     "agency": "소속·매니지먼트",
@@ -77,7 +78,18 @@
         "bts-04",
         "bts-05",
         "bts-06",
-        "bts-07"
+        "bts-07",
+        "bts-08",
+        "bts-09",
+        "bts-10",
+        "bts-11",
+        "bts-12",
+        "bts-13",
+        "bts-14",
+        "bts-15",
+        "bts-16",
+        "bts-17",
+        "bts-18"
       ]
     },
     {
@@ -106,7 +118,24 @@
         "blackpink-03",
         "blackpink-04",
         "blackpink-05",
-        "blackpink-06"
+        "blackpink-06",
+        "blackpink-07",
+        "blackpink-08",
+        "blackpink-09",
+        "blackpink-10",
+        "blackpink-11",
+        "blackpink-12",
+        "blackpink-13",
+        "blackpink-14",
+        "blackpink-15",
+        "blackpink-16",
+        "blackpink-17",
+        "blackpink-18",
+        "blackpink-19",
+        "blackpink-20",
+        "blackpink-21",
+        "blackpink-22",
+        "blackpink-23"
       ]
     },
     {
@@ -132,7 +161,10 @@
         "seventeen-04",
         "seventeen-05",
         "seventeen-06",
-        "seventeen-07"
+        "seventeen-07",
+        "seventeen-08",
+        "seventeen-09",
+        "seventeen-10"
       ]
     },
     {
@@ -160,7 +192,35 @@
         "stray-kids-02",
         "stray-kids-03",
         "stray-kids-04",
-        "stray-kids-05"
+        "stray-kids-05",
+        "stray-kids-06",
+        "stray-kids-07",
+        "stray-kids-08",
+        "stray-kids-09",
+        "stray-kids-10",
+        "stray-kids-11",
+        "stray-kids-12",
+        "stray-kids-13",
+        "stray-kids-14",
+        "stray-kids-15",
+        "stray-kids-16",
+        "stray-kids-17",
+        "stray-kids-18",
+        "stray-kids-19",
+        "stray-kids-20",
+        "stray-kids-21",
+        "stray-kids-22",
+        "stray-kids-23",
+        "stray-kids-24",
+        "stray-kids-25",
+        "stray-kids-26",
+        "stray-kids-27",
+        "stray-kids-28",
+        "stray-kids-29",
+        "stray-kids-30",
+        "stray-kids-31",
+        "stray-kids-32",
+        "stray-kids-33"
       ]
     },
     {
@@ -185,7 +245,18 @@
         "aespa-03",
         "aespa-04",
         "aespa-05",
-        "aespa-06"
+        "aespa-06",
+        "aespa-07",
+        "aespa-08",
+        "aespa-09",
+        "aespa-10",
+        "aespa-11",
+        "aespa-12",
+        "aespa-13",
+        "aespa-14",
+        "aespa-15",
+        "aespa-16",
+        "aespa-17"
       ]
     },
     {
@@ -210,7 +281,19 @@
         "ive-03",
         "ive-04",
         "ive-05",
-        "ive-06"
+        "ive-06",
+        "ive-07",
+        "ive-08",
+        "ive-09",
+        "ive-10",
+        "ive-11",
+        "ive-12",
+        "ive-13",
+        "ive-14",
+        "ive-15",
+        "ive-16",
+        "ive-17",
+        "ive-18"
       ]
     },
     {
@@ -241,7 +324,10 @@
         "newjeans-05",
         "newjeans-06",
         "newjeans-07",
-        "newjeans-08"
+        "newjeans-08",
+        "newjeans-09",
+        "newjeans-10",
+        "newjeans-11"
       ]
     },
     {
@@ -270,7 +356,12 @@
         "le-sserafim-03",
         "le-sserafim-04",
         "le-sserafim-05",
-        "le-sserafim-06"
+        "le-sserafim-06",
+        "le-sserafim-07",
+        "le-sserafim-08",
+        "le-sserafim-09",
+        "le-sserafim-10",
+        "le-sserafim-11"
       ]
     },
     {
@@ -298,7 +389,9 @@
         "twice-02",
         "twice-03",
         "twice-04",
-        "twice-05"
+        "twice-05",
+        "twice-06",
+        "twice-07"
       ]
     },
     {
@@ -328,7 +421,9 @@
         "nct-04",
         "nct-05",
         "nct-06",
-        "nct-07"
+        "nct-07",
+        "nct-08",
+        "nct-09"
       ]
     },
     {
@@ -357,7 +452,11 @@
         "riize-03",
         "riize-04",
         "riize-05",
-        "riize-06"
+        "riize-06",
+        "riize-07",
+        "riize-08",
+        "riize-09",
+        "riize-10"
       ]
     },
     {
@@ -382,7 +481,18 @@
         "illit-03",
         "illit-04",
         "illit-05",
-        "illit-06"
+        "illit-06",
+        "illit-07",
+        "illit-08",
+        "illit-09",
+        "illit-10",
+        "illit-11",
+        "illit-12",
+        "illit-13",
+        "illit-14",
+        "illit-15",
+        "illit-16",
+        "illit-17"
       ]
     },
     {
@@ -417,7 +527,18 @@
         "i-dle-04",
         "i-dle-05",
         "i-dle-06",
-        "i-dle-07"
+        "i-dle-07",
+        "i-dle-08",
+        "i-dle-09",
+        "i-dle-10",
+        "i-dle-11",
+        "i-dle-12",
+        "i-dle-13",
+        "i-dle-14",
+        "i-dle-15",
+        "i-dle-16",
+        "i-dle-17",
+        "i-dle-18"
       ]
     },
     {
@@ -447,7 +568,10 @@
         "iu-04",
         "iu-05",
         "iu-06",
-        "iu-07"
+        "iu-07",
+        "iu-08",
+        "iu-09",
+        "iu-10"
       ]
     },
     {
@@ -473,7 +597,14 @@
         "lim-young-woong-04",
         "lim-young-woong-05",
         "lim-young-woong-06",
-        "lim-young-woong-07"
+        "lim-young-woong-07",
+        "lim-young-woong-08",
+        "lim-young-woong-09",
+        "lim-young-woong-10",
+        "lim-young-woong-11",
+        "lim-young-woong-12",
+        "lim-young-woong-13",
+        "lim-young-woong-14"
       ]
     }
   ],
@@ -1218,6 +1349,788 @@
       "entity_id": "e-113",
       "name": "Winwin",
       "type": "person",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-114",
+      "name": "Stray Kids World Tour <RUN IT> — Bangkok (Impact Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-115",
+      "name": "Stray Kids World Tour <RUN IT> — Singapore (Singapore Indoor Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-116",
+      "name": "Stray Kids World Tour <RUN IT> — Seattle (Lumen Field)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-117",
+      "name": "Stray Kids World Tour <RUN IT> — Vancouver (BC Place)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-118",
+      "name": "Stray Kids World Tour <RUN IT> — Santa Clara (Levi’s Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-119",
+      "name": "Stray Kids World Tour <RUN IT> — San Diego (Petco Park)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-120",
+      "name": "Stray Kids World Tour <RUN IT> — Los Angeles (SoFi Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-121",
+      "name": "Stray Kids World Tour <RUN IT> — Arlington (AT&T Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-122",
+      "name": "Stray Kids World Tour <RUN IT> — Houston (Reliant Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-123",
+      "name": "Stray Kids World Tour <RUN IT> — Atlanta (Mercedes-Benz Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-124",
+      "name": "Stray Kids World Tour <RUN IT> — Miami (Hard Rock Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-125",
+      "name": "Stray Kids World Tour <RUN IT> — Orlando (Camping World Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-126",
+      "name": "Stray Kids World Tour <RUN IT> — Chicago (Soldier Field)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-127",
+      "name": "Stray Kids World Tour <RUN IT> — Baltimore (M&T Bank Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-128",
+      "name": "Stray Kids World Tour <RUN IT> — Toronto (Rogers Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-129",
+      "name": "Stray Kids World Tour <RUN IT> — East Rutherford (MetLife Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-130",
+      "name": "Stray Kids World Tour <RUN IT> — Paris (Plenitude Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-131",
+      "name": "Stray Kids World Tour <RUN IT> — London (Tottenham Hotspur Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-132",
+      "name": "Stray Kids World Tour <RUN IT> — Munich (Allianz Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-133",
+      "name": "Stray Kids World Tour <RUN IT> — Vienna (Ernst-Happel-Stadion)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-134",
+      "name": "Stray Kids World Tour <RUN IT> — Barcelona (Estadi Olímpic Lluís Companys)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-135",
+      "name": "Stray Kids World Tour <RUN IT> — Arnhem (GelreDome)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-136",
+      "name": "Stray Kids World Tour <RUN IT> — Milan (Stadio San Siro)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-137",
+      "name": "Stray Kids World Tour <RUN IT SEOUL SPECIAL> — Seoul (Gocheok Sky Dome)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-138",
+      "name": "Stray Kids World Tour <RUN IT> — Taipei (Taipei Dome)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-139",
+      "name": "aespa LIVE TOUR — SYNK : COMPLæXITY — Manchester (AO Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-140",
+      "name": "aespa LIVE TOUR — SYNK : COMPLæXITY — London (The O2)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-141",
+      "name": "aespa LIVE TOUR — SYNK : COMPLæXITY — Amsterdam (Ziggo Dome)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-142",
+      "name": "aespa LIVE TOUR — SYNK : COMPLæXITY — Stockholm (Avicii Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-143",
+      "name": "aespa LIVE TOUR — SYNK : COMPLæXITY — Copenhagen (Royal Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-144",
+      "name": "aespa LIVE TOUR — SYNK : COMPLæXITY — Berlin (Uber Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-145",
+      "name": "aespa LIVE TOUR — SYNK : COMPLæXITY — Milan (Santa Giulia Arena)",
+      "type": "event",
+      "aliases": [
+        "Unipol Dome"
+      ]
+    },
+    {
+      "entity_id": "e-146",
+      "name": "aespa LIVE TOUR — SYNK : COMPLæXITY — Barcelona (Palau Sant Jordi)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-147",
+      "name": "aespa LIVE TOUR — SYNK : COMPLæXITY — Paris (Accor Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-148",
+      "name": "BTS WORLD TOUR ‘ARIRANG’ — Kuala Lumpur",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-149",
+      "name": "BTS WORLD TOUR ‘ARIRANG’ — Singapore",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-150",
+      "name": "BTS WORLD TOUR ‘ARIRANG’ — Jakarta",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-151",
+      "name": "BTS WORLD TOUR ‘ARIRANG’ — Melbourne",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-152",
+      "name": "BTS WORLD TOUR ‘ARIRANG’ — Sydney",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-153",
+      "name": "BTS WORLD TOUR ‘ARIRANG’ — Hong Kong (Kai Tak Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-154",
+      "name": "BTS WORLD TOUR ‘ARIRANG’ — Bulacan",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-155",
+      "name": "ILLIT LIVE ‘PRESS START♥︎’ ENCORE — Tokyo Bay (LaLa arena TOKYO-BAY)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-156",
+      "name": "BLACKPINK WORLD TOUR <DEADLINE> — Goyang (Goyang Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-157",
+      "name": "BLACKPINK WORLD TOUR <DEADLINE> — Los Angeles (SoFi Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-158",
+      "name": "BLACKPINK WORLD TOUR <DEADLINE> — Chicago (Soldier Field)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-159",
+      "name": "BLACKPINK WORLD TOUR <DEADLINE> — Toronto (Rogers Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-160",
+      "name": "BLACKPINK WORLD TOUR <DEADLINE> — New York (Citi Field)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-161",
+      "name": "BLACKPINK WORLD TOUR <DEADLINE> — Paris (Stade de France)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-162",
+      "name": "BLACKPINK WORLD TOUR <DEADLINE> — Milan (Ippodromo SNAI La Maura)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-163",
+      "name": "BLACKPINK WORLD TOUR <DEADLINE> — Barcelona (Estadi Olímpic)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-164",
+      "name": "BLACKPINK WORLD TOUR <DEADLINE> — London (Wembley Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-165",
+      "name": "BLACKPINK WORLD TOUR <DEADLINE> — Kaohsiung (Kaohsiung National Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-166",
+      "name": "BLACKPINK WORLD TOUR <DEADLINE> — Bangkok (Rajamangala National Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-167",
+      "name": "BLACKPINK WORLD TOUR <DEADLINE> — Jakarta (Gelora Bung Karno Main Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-168",
+      "name": "BLACKPINK WORLD TOUR <DEADLINE> — Bulacan (Philippine Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-169",
+      "name": "BLACKPINK WORLD TOUR <DEADLINE> — Singapore (National Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-170",
+      "name": "BLACKPINK WORLD TOUR <DEADLINE> — Tokyo (Tokyo Dome)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-171",
+      "name": "IVE WORLD TOUR <SHOW WHAT I AM> — Manila (SM Mall of Asia Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-172",
+      "name": "IVE WORLD TOUR <SHOW WHAT I AM> — Singapore (Singapore Indoor Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-173",
+      "name": "IVE WORLD TOUR <SHOW WHAT I AM> — Sydney (Qudos Bank Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-174",
+      "name": "IVE WORLD TOUR <SHOW WHAT I AM> — Melbourne (Rod Laver Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-175",
+      "name": "IVE WORLD TOUR <SHOW WHAT I AM> — Kuala Lumpur (Axiata Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-176",
+      "name": "IVE WORLD TOUR <SHOW WHAT I AM> — Macao (The Venetian Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-177",
+      "name": "IVE WORLD TOUR <SHOW WHAT I AM> — Auckland (Spark Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-178",
+      "name": "IVE WORLD TOUR <SHOW WHAT I AM> — Hong Kong (AsiaWorld-Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-179",
+      "name": "IVE WORLD TOUR <SHOW WHAT I AM> — Taipei (Taipei Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-180",
+      "name": "i-dle WORLD TOUR [SYNCOPATION] — Bangkok (Impact Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-181",
+      "name": "i-dle WORLD TOUR [SYNCOPATION] — Melbourne (Rod Laver Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-182",
+      "name": "i-dle WORLD TOUR [SYNCOPATION] — Sydney (Qudos Bank Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-183",
+      "name": "i-dle WORLD TOUR [SYNCOPATION] — Singapore (Singapore Indoor Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-184",
+      "name": "i-dle WORLD TOUR [SYNCOPATION] — Yokohama (K-Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-185",
+      "name": "i-dle WORLD TOUR [SYNCOPATION] — Hong Kong (Kai Tak Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-186",
+      "name": "i-dle WORLD TOUR [SYNCOPATION] — Macau (Galaxy Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-187",
+      "name": "BTS WORLD TOUR ‘ARIRANG’ — Kaohsiung (Kaohsiung National Stadium)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-188",
+      "name": "BTS: THE RETURN",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-189",
+      "name": "PUBG MOBILE",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-190",
+      "name": "Anderson .Paak",
+      "type": "person",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-191",
+      "name": "Coke Studio — Free the Rhythms",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-192",
+      "name": "Columbia Records",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-193",
+      "name": "Perfect Crown (21세기 대군부인)",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-194",
+      "name": "Disney+",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-195",
+      "name": "NCT NATION : To The World in INCHEON",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-196",
+      "name": "인 악토버 (In October)",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-197",
+      "name": "TVING",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-198",
+      "name": "미스터트롯 : 더 무비",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-199",
+      "name": "뽕숭아학당",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-200",
+      "name": "PLAVE",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-201",
+      "name": "서울관광 글로벌 캠페인",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-202",
+      "name": "SUIATSU",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-203",
+      "name": "Be Alright",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-204",
+      "name": "Sunburst",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-205",
+      "name": "We made",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-206",
+      "name": "Supernatural — NJ × MURAKAMI",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-207",
+      "name": "LE SSERAFIM TOUR ‘PUREFLOW’ — Macau (Galaxy Arena)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-208",
+      "name": "SEVENTEEN NEW_ 투어 세트리스트",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-209",
+      "name": "Apple Music",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-210",
+      "name": "TWICE THIS IS FOR 투어 세트리스트",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-211",
+      "name": "ILLIT 2026 설맞이 플레이리스트",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-212",
+      "name": "ARIRANG",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-213",
+      "name": "DEADLINE (JISOO ver.)",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-214",
+      "name": "HAPPY BURSTDAY",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-215",
+      "name": "Rich Man",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-216",
+      "name": "REVIVE+",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-217",
+      "name": "Get Up",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-218",
+      "name": "PUREFLOW, Pt. 1",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-219",
+      "name": "THIS IS FOR",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-220",
+      "name": "Golden Age",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-221",
+      "name": "ODYSSEY",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-222",
+      "name": "SUPER REAL ME",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-223",
+      "name": "We are",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-224",
+      "name": "Unknown Planet",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-225",
+      "name": "IM HERO 2",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-226",
+      "name": "BMG Rights Management (US) LLC",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-227",
+      "name": "Tencent Music Entertainment Group",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-228",
+      "name": "ILLIT LIVE ‘PRESS START♥︎’ — Aichi (Aichi Prefectural Art Theater)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-229",
+      "name": "ILLIT LIVE ‘PRESS START♥︎’ — Osaka (ORIX Theater)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-230",
+      "name": "ILLIT LIVE ‘PRESS START♥︎’ — Fukuoka (Fukuoka Sunpalace)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-231",
+      "name": "ILLIT LIVE ‘PRESS START♥︎’ — Kobe (GLION Arena Kobe)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-232",
+      "name": "ILLIT LIVE ‘PRESS START♥︎’ — Tokyo (Toyota Arena Tokyo)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-233",
+      "name": "ILLIT LIVE ‘PRESS START♥︎’ 추가 회차 — Hong Kong (AsiaWorld-Expo Hall 10)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-234",
+      "name": "BREAK EVEN",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-235",
+      "name": "아임 히어로 (IM HERO) — 서울 콘서트 VOD",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-236",
+      "name": "2023 임영웅 앵콜 콘서트 VOD",
+      "type": "work",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-237",
+      "name": "FILA",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-238",
+      "name": "ABC-MART",
+      "type": "organization",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-239",
+      "name": "Rakuten Viki",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-240",
+      "name": "LE SSERAFIM TOUR ‘PUREFLOW’ — Osaka (Kyocera Dome Osaka)",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-241",
+      "name": "i-dle WORLD TOUR [SYNCOPATION] — Mexico City",
+      "type": "event",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-242",
+      "name": "Tommy Hilfiger",
+      "type": "brand",
+      "aliases": []
+    },
+    {
+      "entity_id": "e-243",
+      "name": "Tommy Hilfiger",
+      "type": "organization",
       "aliases": []
     }
   ],
@@ -5023,6 +5936,5076 @@
         {
           "title": "NCT and Sanrio team up for special merchandise collection – pajamas, postcards, pens, and more | Bandwagon",
           "url": "https://www.bandwagon.asia/articles/nct-and-sanrio-merchandise-collection-pop-up-seoul-sm-store-10x10-kakao-spao-lotte-cinema-hello-kitty-11st-nct-127-nct-u-nct-dream-wayv-nct-hollywood-july-august-2022"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-06",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-114",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Bangkok (Impact Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "TH"
+      ],
+      "start_date": "2027-01-16",
+      "start_date_precision": "day",
+      "end_date": "2027-01-17",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Bangkok Impact Arena 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-07",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-115",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Singapore (Singapore Indoor Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "SG"
+      ],
+      "start_date": "2027-03-06",
+      "start_date_precision": "day",
+      "end_date": "2027-03-07",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Singapore Singapore Indoor Stadium 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-08",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-116",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Seattle (Lumen Field)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2027-05-16",
+      "start_date_precision": "day",
+      "end_date": "2027-05-16",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Seattle Lumen Field 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-09",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-117",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Vancouver (BC Place)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "CA"
+      ],
+      "start_date": "2027-05-19",
+      "start_date_precision": "day",
+      "end_date": "2027-05-19",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Vancouver BC Place 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-10",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-118",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Santa Clara (Levi’s Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2027-05-22",
+      "start_date_precision": "day",
+      "end_date": "2027-05-22",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Santa Clara Levi’s Stadium 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-11",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-119",
+      "related_entity": "Stray Kids World Tour <RUN IT> — San Diego (Petco Park)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2027-05-25",
+      "start_date_precision": "day",
+      "end_date": "2027-05-25",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "San Diego Petco Park 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-12",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-120",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Los Angeles (SoFi Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2027-05-29",
+      "start_date_precision": "day",
+      "end_date": "2027-05-29",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Los Angeles SoFi Stadium 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-13",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-121",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Arlington (AT&T Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2027-06-03",
+      "start_date_precision": "day",
+      "end_date": "2027-06-03",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Arlington AT&T Stadium 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-14",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-122",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Houston (Reliant Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2027-06-05",
+      "start_date_precision": "day",
+      "end_date": "2027-06-05",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Houston Reliant Stadium 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-15",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-123",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Atlanta (Mercedes-Benz Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2027-06-08",
+      "start_date_precision": "day",
+      "end_date": "2027-06-08",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Atlanta Mercedes-Benz Stadium 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-16",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-124",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Miami (Hard Rock Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2027-06-11",
+      "start_date_precision": "day",
+      "end_date": "2027-06-11",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Miami Hard Rock Stadium 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-17",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-125",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Orlando (Camping World Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2027-06-14",
+      "start_date_precision": "day",
+      "end_date": "2027-06-14",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Orlando Camping World Stadium 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-18",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-126",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Chicago (Soldier Field)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2027-06-18",
+      "start_date_precision": "day",
+      "end_date": "2027-06-19",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Chicago Soldier Field 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-19",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-127",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Baltimore (M&T Bank Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2027-06-22",
+      "start_date_precision": "day",
+      "end_date": "2027-06-22",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Baltimore M&T Bank Stadium 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-20",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-128",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Toronto (Rogers Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "CA"
+      ],
+      "start_date": "2027-06-25",
+      "start_date_precision": "day",
+      "end_date": "2027-06-25",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Toronto Rogers Stadium 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-21",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-129",
+      "related_entity": "Stray Kids World Tour <RUN IT> — East Rutherford (MetLife Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2027-06-29",
+      "start_date_precision": "day",
+      "end_date": "2027-06-29",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "East Rutherford MetLife Stadium 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-22",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-130",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Paris (Plenitude Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "FR"
+      ],
+      "start_date": "2027-07-09",
+      "start_date_precision": "day",
+      "end_date": "2027-07-10",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Paris Plenitude Arena 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-23",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-131",
+      "related_entity": "Stray Kids World Tour <RUN IT> — London (Tottenham Hotspur Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "GB"
+      ],
+      "start_date": "2027-07-13",
+      "start_date_precision": "day",
+      "end_date": "2027-07-14",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "London Tottenham Hotspur Stadium 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-24",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-132",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Munich (Allianz Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "DE"
+      ],
+      "start_date": "2027-07-17",
+      "start_date_precision": "day",
+      "end_date": "2027-07-18",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Munich Allianz Arena 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-25",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-133",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Vienna (Ernst-Happel-Stadion)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "AT"
+      ],
+      "start_date": "2027-07-21",
+      "start_date_precision": "day",
+      "end_date": "2027-07-21",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Vienna Ernst-Happel-Stadion 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-26",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-134",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Barcelona (Estadi Olímpic Lluís Companys)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "ES"
+      ],
+      "start_date": "2027-07-24",
+      "start_date_precision": "day",
+      "end_date": "2027-07-24",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Barcelona Estadi Olímpic Lluís Companys 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-27",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-135",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Arnhem (GelreDome)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "NL"
+      ],
+      "start_date": "2027-07-27",
+      "start_date_precision": "day",
+      "end_date": "2027-07-28",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Arnhem GelreDome 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-28",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-136",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Milan (Stadio San Siro)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "IT"
+      ],
+      "start_date": "2027-07-31",
+      "start_date_precision": "day",
+      "end_date": "2027-07-31",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Milan Stadio San Siro 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events",
+      "evidence": [
+        {
+          "title": "Live Nation — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.com/artist/K8vZ9179Vpf/stray-kids-events"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-29",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-137",
+      "related_entity": "Stray Kids World Tour <RUN IT SEOUL SPECIAL> — Seoul (Gocheok Sky Dome)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2027-01-01",
+      "start_date_precision": "day",
+      "end_date": "2027-01-02",
+      "end_date_precision": "day",
+      "announced_at": "2026-11-24",
+      "announced_at_precision": "day",
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Seoul Gocheok Sky Dome 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://straykids.jype.com/notice/b6bj5grg",
+      "evidence": [
+        {
+          "title": "JYP — RUN IT SEOUL SPECIAL",
+          "url": "https://straykids.jype.com/notice/b6bj5grg"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-30",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-138",
+      "related_entity": "Stray Kids World Tour <RUN IT> — Taipei (Taipei Dome)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "TW"
+      ],
+      "start_date": "2026-12-12",
+      "start_date_precision": "day",
+      "end_date": "2026-12-12",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Taipei Taipei Dome 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.livenation.asia/stray-kids-tickets-adp1182958",
+      "evidence": [
+        {
+          "title": "Live Nation Asia — Stray Kids 공식 투어 일정",
+          "url": "https://www.livenation.asia/stray-kids-tickets-adp1182958"
+        }
+      ]
+    },
+    {
+      "relation_id": "aespa-07",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-139",
+      "related_entity": "aespa LIVE TOUR — SYNK : COMPLæXITY — Manchester (AO Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "GB"
+      ],
+      "start_date": "2027-01-14",
+      "start_date_precision": "day",
+      "end_date": "2027-01-14",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Manchester AO Arena 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://weverse.io/aespa/notice/35317",
+      "evidence": [
+        {
+          "title": "SM Entertainment — SYNK : COMPLaeXITY Europe 수정 공지",
+          "url": "https://weverse.io/aespa/notice/35317"
+        },
+        {
+          "title": "Live Nation Asia — aespa 유럽 공연 일정",
+          "url": "https://www.livenation.asia/aespa-tickets-adp1422768"
+        }
+      ]
+    },
+    {
+      "relation_id": "aespa-08",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-140",
+      "related_entity": "aespa LIVE TOUR — SYNK : COMPLæXITY — London (The O2)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "GB"
+      ],
+      "start_date": "2027-01-16",
+      "start_date_precision": "day",
+      "end_date": "2027-01-16",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "London The O2 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://weverse.io/aespa/notice/35317",
+      "evidence": [
+        {
+          "title": "SM Entertainment — SYNK : COMPLaeXITY Europe 수정 공지",
+          "url": "https://weverse.io/aespa/notice/35317"
+        },
+        {
+          "title": "Live Nation Asia — aespa 유럽 공연 일정",
+          "url": "https://www.livenation.asia/aespa-tickets-adp1422768"
+        }
+      ]
+    },
+    {
+      "relation_id": "aespa-09",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-141",
+      "related_entity": "aespa LIVE TOUR — SYNK : COMPLæXITY — Amsterdam (Ziggo Dome)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "NL"
+      ],
+      "start_date": "2027-01-19",
+      "start_date_precision": "day",
+      "end_date": "2027-01-19",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Amsterdam Ziggo Dome 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://weverse.io/aespa/notice/35317",
+      "evidence": [
+        {
+          "title": "SM Entertainment — SYNK : COMPLaeXITY Europe 수정 공지",
+          "url": "https://weverse.io/aespa/notice/35317"
+        },
+        {
+          "title": "Live Nation Asia — aespa 유럽 공연 일정",
+          "url": "https://www.livenation.asia/aespa-tickets-adp1422768"
+        }
+      ]
+    },
+    {
+      "relation_id": "aespa-10",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-142",
+      "related_entity": "aespa LIVE TOUR — SYNK : COMPLæXITY — Stockholm (Avicii Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "SE"
+      ],
+      "start_date": "2027-01-22",
+      "start_date_precision": "day",
+      "end_date": "2027-01-22",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Stockholm Avicii Arena 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://weverse.io/aespa/notice/35317",
+      "evidence": [
+        {
+          "title": "SM Entertainment — SYNK : COMPLaeXITY Europe 수정 공지",
+          "url": "https://weverse.io/aespa/notice/35317"
+        },
+        {
+          "title": "Live Nation Asia — aespa 유럽 공연 일정",
+          "url": "https://www.livenation.asia/aespa-tickets-adp1422768"
+        }
+      ]
+    },
+    {
+      "relation_id": "aespa-11",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-143",
+      "related_entity": "aespa LIVE TOUR — SYNK : COMPLæXITY — Copenhagen (Royal Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "DK"
+      ],
+      "start_date": "2027-01-24",
+      "start_date_precision": "day",
+      "end_date": "2027-01-24",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Copenhagen Royal Arena 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://weverse.io/aespa/notice/35317",
+      "evidence": [
+        {
+          "title": "SM Entertainment — SYNK : COMPLaeXITY Europe 수정 공지",
+          "url": "https://weverse.io/aespa/notice/35317"
+        },
+        {
+          "title": "Live Nation Asia — aespa 유럽 공연 일정",
+          "url": "https://www.livenation.asia/aespa-tickets-adp1422768"
+        }
+      ]
+    },
+    {
+      "relation_id": "aespa-12",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-144",
+      "related_entity": "aespa LIVE TOUR — SYNK : COMPLæXITY — Berlin (Uber Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "DE"
+      ],
+      "start_date": "2027-01-26",
+      "start_date_precision": "day",
+      "end_date": "2027-01-26",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Berlin Uber Arena 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://weverse.io/aespa/notice/35317",
+      "evidence": [
+        {
+          "title": "SM Entertainment — SYNK : COMPLaeXITY Europe 수정 공지",
+          "url": "https://weverse.io/aespa/notice/35317"
+        },
+        {
+          "title": "Live Nation Asia — aespa 유럽 공연 일정",
+          "url": "https://www.livenation.asia/aespa-tickets-adp1422768"
+        }
+      ]
+    },
+    {
+      "relation_id": "aespa-13",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-145",
+      "related_entity": "aespa LIVE TOUR — SYNK : COMPLæXITY — Milan (Santa Giulia Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "IT"
+      ],
+      "start_date": "2027-01-29",
+      "start_date_precision": "day",
+      "end_date": "2027-01-29",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "밀라노 공연의 2027-01-29 일정을 확인했다. 소속사 공지는 Santa Giulia Arena, Live Nation 예매 일정은 Unipol Dome으로 공연장을 표기한다.",
+      "source_url": "https://weverse.io/aespa/notice/35317",
+      "evidence": [
+        {
+          "title": "SM Entertainment — SYNK : COMPLaeXITY Europe 수정 공지",
+          "url": "https://weverse.io/aespa/notice/35317"
+        },
+        {
+          "title": "Live Nation Asia — aespa 유럽 공연 일정",
+          "url": "https://www.livenation.asia/aespa-tickets-adp1422768"
+        }
+      ]
+    },
+    {
+      "relation_id": "aespa-14",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-146",
+      "related_entity": "aespa LIVE TOUR — SYNK : COMPLæXITY — Barcelona (Palau Sant Jordi)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "ES"
+      ],
+      "start_date": "2027-01-31",
+      "start_date_precision": "day",
+      "end_date": "2027-01-31",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Barcelona Palau Sant Jordi 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://weverse.io/aespa/notice/35317",
+      "evidence": [
+        {
+          "title": "SM Entertainment — SYNK : COMPLaeXITY Europe 수정 공지",
+          "url": "https://weverse.io/aespa/notice/35317"
+        },
+        {
+          "title": "Live Nation Asia — aespa 유럽 공연 일정",
+          "url": "https://www.livenation.asia/aespa-tickets-adp1422768"
+        }
+      ]
+    },
+    {
+      "relation_id": "aespa-15",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-147",
+      "related_entity": "aespa LIVE TOUR — SYNK : COMPLæXITY — Paris (Accor Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "FR"
+      ],
+      "start_date": "2027-02-02",
+      "start_date_precision": "day",
+      "end_date": "2027-02-02",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Paris Accor Arena 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://weverse.io/aespa/notice/35317",
+      "evidence": [
+        {
+          "title": "SM Entertainment — SYNK : COMPLaeXITY Europe 수정 공지",
+          "url": "https://weverse.io/aespa/notice/35317"
+        },
+        {
+          "title": "Live Nation Asia — aespa 유럽 공연 일정",
+          "url": "https://www.livenation.asia/aespa-tickets-adp1422768"
+        }
+      ]
+    },
+    {
+      "relation_id": "bts-08",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-148",
+      "related_entity": "BTS WORLD TOUR ‘ARIRANG’ — Kuala Lumpur",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "MY"
+      ],
+      "start_date": "2026-12-12",
+      "start_date_precision": "day",
+      "end_date": "2026-12-13",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Kuala Lumpur 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://spot.weverse.io/tour/bts-world-tour-arirang",
+      "evidence": [
+        {
+          "title": "Weverse Spot — BTS WORLD TOUR ARIRANG",
+          "url": "https://spot.weverse.io/tour/bts-world-tour-arirang"
+        },
+        {
+          "title": "BIGHIT MUSIC — ARIRANG 아시아·호주 티켓 공지",
+          "url": "https://weverse.io/bts/notice/36080"
+        }
+      ]
+    },
+    {
+      "relation_id": "bts-09",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-149",
+      "related_entity": "BTS WORLD TOUR ‘ARIRANG’ — Singapore",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "SG"
+      ],
+      "start_date": "2026-12-17",
+      "start_date_precision": "day",
+      "end_date": "2026-12-22",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Singapore 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://spot.weverse.io/tour/bts-world-tour-arirang",
+      "evidence": [
+        {
+          "title": "Weverse Spot — BTS WORLD TOUR ARIRANG",
+          "url": "https://spot.weverse.io/tour/bts-world-tour-arirang"
+        },
+        {
+          "title": "BIGHIT MUSIC — ARIRANG 아시아·호주 티켓 공지",
+          "url": "https://weverse.io/bts/notice/36080"
+        }
+      ]
+    },
+    {
+      "relation_id": "bts-10",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-150",
+      "related_entity": "BTS WORLD TOUR ‘ARIRANG’ — Jakarta",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "ID"
+      ],
+      "start_date": "2026-12-26",
+      "start_date_precision": "day",
+      "end_date": "2026-12-27",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Jakarta 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://spot.weverse.io/tour/bts-world-tour-arirang",
+      "evidence": [
+        {
+          "title": "Weverse Spot — BTS WORLD TOUR ARIRANG",
+          "url": "https://spot.weverse.io/tour/bts-world-tour-arirang"
+        },
+        {
+          "title": "BIGHIT MUSIC — ARIRANG 아시아·호주 티켓 공지",
+          "url": "https://weverse.io/bts/notice/36080"
+        }
+      ]
+    },
+    {
+      "relation_id": "bts-11",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-151",
+      "related_entity": "BTS WORLD TOUR ‘ARIRANG’ — Melbourne",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "AU"
+      ],
+      "start_date": "2027-02-12",
+      "start_date_precision": "day",
+      "end_date": "2027-02-13",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Melbourne 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://spot.weverse.io/tour/bts-world-tour-arirang",
+      "evidence": [
+        {
+          "title": "Weverse Spot — BTS WORLD TOUR ARIRANG",
+          "url": "https://spot.weverse.io/tour/bts-world-tour-arirang"
+        },
+        {
+          "title": "BIGHIT MUSIC — ARIRANG 아시아·호주 티켓 공지",
+          "url": "https://weverse.io/bts/notice/36080"
+        }
+      ]
+    },
+    {
+      "relation_id": "bts-12",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-152",
+      "related_entity": "BTS WORLD TOUR ‘ARIRANG’ — Sydney",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "AU"
+      ],
+      "start_date": "2027-02-20",
+      "start_date_precision": "day",
+      "end_date": "2027-02-21",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Sydney 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://spot.weverse.io/tour/bts-world-tour-arirang",
+      "evidence": [
+        {
+          "title": "Weverse Spot — BTS WORLD TOUR ARIRANG",
+          "url": "https://spot.weverse.io/tour/bts-world-tour-arirang"
+        },
+        {
+          "title": "BIGHIT MUSIC — ARIRANG 아시아·호주 티켓 공지",
+          "url": "https://weverse.io/bts/notice/36080"
+        }
+      ]
+    },
+    {
+      "relation_id": "bts-13",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-153",
+      "related_entity": "BTS WORLD TOUR ‘ARIRANG’ — Hong Kong (Kai Tak Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "HK"
+      ],
+      "start_date": "2027-03-04",
+      "start_date_precision": "day",
+      "end_date": "2027-03-07",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "홍콩 Kai Tak Stadium의 2027-03-04, 03-06, 03-07 회차가 공식 일정에 등재됐다.",
+      "source_url": "https://spot.weverse.io/tour/bts-world-tour-arirang",
+      "evidence": [
+        {
+          "title": "Weverse Spot — BTS WORLD TOUR ARIRANG",
+          "url": "https://spot.weverse.io/tour/bts-world-tour-arirang"
+        },
+        {
+          "title": "BIGHIT MUSIC — ARIRANG 아시아·호주 티켓 공지",
+          "url": "https://weverse.io/bts/notice/36080"
+        },
+        {
+          "title": "Live Nation Asia — BTS 홍콩 공연장 및 날짜",
+          "url": "https://www.livenation.asia/bts-tickets-adp830746"
+        }
+      ]
+    },
+    {
+      "relation_id": "bts-14",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-154",
+      "related_entity": "BTS WORLD TOUR ‘ARIRANG’ — Bulacan",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "PH"
+      ],
+      "start_date": "2027-03-13",
+      "start_date_precision": "day",
+      "end_date": "2027-03-14",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Bulacan 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://spot.weverse.io/tour/bts-world-tour-arirang",
+      "evidence": [
+        {
+          "title": "Weverse Spot — BTS WORLD TOUR ARIRANG",
+          "url": "https://spot.weverse.io/tour/bts-world-tour-arirang"
+        },
+        {
+          "title": "BIGHIT MUSIC — ARIRANG 아시아·호주 티켓 공지",
+          "url": "https://weverse.io/bts/notice/36080"
+        }
+      ]
+    },
+    {
+      "relation_id": "illit-07",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-155",
+      "related_entity": "ILLIT LIVE ‘PRESS START♥︎’ ENCORE — Tokyo Bay (LaLa arena TOKYO-BAY)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2026-12-23",
+      "start_date_precision": "day",
+      "end_date": "2026-12-27",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Tokyo Bay LaLa arena TOKYO-BAY 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://weverse.io/illit/notice/37855",
+      "evidence": [
+        {
+          "title": "BELIFT LAB — PRESS START ENCORE 공지",
+          "url": "https://weverse.io/illit/notice/37855"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-07",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "performance",
+      "categories": [
+        "performance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-156",
+      "related_entity": "BLACKPINK WORLD TOUR <DEADLINE> — Goyang (Goyang Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2025-07-05",
+      "start_date_precision": "day",
+      "end_date": "2025-07-06",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Goyang Goyang Stadium 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html",
+      "evidence": [
+        {
+          "title": "YG — DEADLINE 공식 도시별 일정",
+          "url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html"
+        },
+        {
+          "title": "YG — DEADLINE 투어 종료 보도자료",
+          "url": "https://ygfamily.com/en/news/report/7368"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-08",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-157",
+      "related_entity": "BLACKPINK WORLD TOUR <DEADLINE> — Los Angeles (SoFi Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2025-07-12",
+      "start_date_precision": "day",
+      "end_date": "2025-07-13",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Los Angeles SoFi Stadium 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html",
+      "evidence": [
+        {
+          "title": "YG — DEADLINE 공식 도시별 일정",
+          "url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html"
+        },
+        {
+          "title": "YG — DEADLINE 투어 종료 보도자료",
+          "url": "https://ygfamily.com/en/news/report/7368"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-09",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-158",
+      "related_entity": "BLACKPINK WORLD TOUR <DEADLINE> — Chicago (Soldier Field)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2025-07-18",
+      "start_date_precision": "day",
+      "end_date": "2025-07-18",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Chicago Soldier Field 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html",
+      "evidence": [
+        {
+          "title": "YG — DEADLINE 공식 도시별 일정",
+          "url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html"
+        },
+        {
+          "title": "YG — DEADLINE 투어 종료 보도자료",
+          "url": "https://ygfamily.com/en/news/report/7368"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-10",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-159",
+      "related_entity": "BLACKPINK WORLD TOUR <DEADLINE> — Toronto (Rogers Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "CA"
+      ],
+      "start_date": "2025-07-22",
+      "start_date_precision": "day",
+      "end_date": "2025-07-23",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Toronto Rogers Stadium 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html",
+      "evidence": [
+        {
+          "title": "YG — DEADLINE 공식 도시별 일정",
+          "url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html"
+        },
+        {
+          "title": "YG — DEADLINE 투어 종료 보도자료",
+          "url": "https://ygfamily.com/en/news/report/7368"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-11",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-160",
+      "related_entity": "BLACKPINK WORLD TOUR <DEADLINE> — New York (Citi Field)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2025-07-26",
+      "start_date_precision": "day",
+      "end_date": "2025-07-27",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "New York Citi Field 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html",
+      "evidence": [
+        {
+          "title": "YG — DEADLINE 공식 도시별 일정",
+          "url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html"
+        },
+        {
+          "title": "YG — DEADLINE 투어 종료 보도자료",
+          "url": "https://ygfamily.com/en/news/report/7368"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-12",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-161",
+      "related_entity": "BLACKPINK WORLD TOUR <DEADLINE> — Paris (Stade de France)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "FR"
+      ],
+      "start_date": "2025-08-02",
+      "start_date_precision": "day",
+      "end_date": "2025-08-03",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Paris Stade de France 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html",
+      "evidence": [
+        {
+          "title": "YG — DEADLINE 공식 도시별 일정",
+          "url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html"
+        },
+        {
+          "title": "YG — DEADLINE 투어 종료 보도자료",
+          "url": "https://ygfamily.com/en/news/report/7368"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-13",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-162",
+      "related_entity": "BLACKPINK WORLD TOUR <DEADLINE> — Milan (Ippodromo SNAI La Maura)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "IT"
+      ],
+      "start_date": "2025-08-06",
+      "start_date_precision": "day",
+      "end_date": "2025-08-06",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Milan Ippodromo SNAI La Maura 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html",
+      "evidence": [
+        {
+          "title": "YG — DEADLINE 공식 도시별 일정",
+          "url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html"
+        },
+        {
+          "title": "YG — DEADLINE 투어 종료 보도자료",
+          "url": "https://ygfamily.com/en/news/report/7368"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-14",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-163",
+      "related_entity": "BLACKPINK WORLD TOUR <DEADLINE> — Barcelona (Estadi Olímpic)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "ES"
+      ],
+      "start_date": "2025-08-09",
+      "start_date_precision": "day",
+      "end_date": "2025-08-09",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Barcelona Estadi Olímpic 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html",
+      "evidence": [
+        {
+          "title": "YG — DEADLINE 공식 도시별 일정",
+          "url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html"
+        },
+        {
+          "title": "YG — DEADLINE 투어 종료 보도자료",
+          "url": "https://ygfamily.com/en/news/report/7368"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-15",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-164",
+      "related_entity": "BLACKPINK WORLD TOUR <DEADLINE> — London (Wembley Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "GB"
+      ],
+      "start_date": "2025-08-15",
+      "start_date_precision": "day",
+      "end_date": "2025-08-16",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "London Wembley Stadium 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html",
+      "evidence": [
+        {
+          "title": "YG — DEADLINE 공식 도시별 일정",
+          "url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html"
+        },
+        {
+          "title": "YG — DEADLINE 투어 종료 보도자료",
+          "url": "https://ygfamily.com/en/news/report/7368"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-16",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-165",
+      "related_entity": "BLACKPINK WORLD TOUR <DEADLINE> — Kaohsiung (Kaohsiung National Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "TW"
+      ],
+      "start_date": "2025-10-18",
+      "start_date_precision": "day",
+      "end_date": "2025-10-19",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Kaohsiung Kaohsiung National Stadium 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html",
+      "evidence": [
+        {
+          "title": "YG — DEADLINE 공식 도시별 일정",
+          "url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html"
+        },
+        {
+          "title": "YG — DEADLINE 투어 종료 보도자료",
+          "url": "https://ygfamily.com/en/news/report/7368"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-17",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-166",
+      "related_entity": "BLACKPINK WORLD TOUR <DEADLINE> — Bangkok (Rajamangala National Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "TH"
+      ],
+      "start_date": "2025-10-24",
+      "start_date_precision": "day",
+      "end_date": "2025-10-26",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Bangkok Rajamangala National Stadium 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html",
+      "evidence": [
+        {
+          "title": "YG — DEADLINE 공식 도시별 일정",
+          "url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html"
+        },
+        {
+          "title": "YG — DEADLINE 투어 종료 보도자료",
+          "url": "https://ygfamily.com/en/news/report/7368"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-18",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-167",
+      "related_entity": "BLACKPINK WORLD TOUR <DEADLINE> — Jakarta (Gelora Bung Karno Main Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "ID"
+      ],
+      "start_date": "2025-11-01",
+      "start_date_precision": "day",
+      "end_date": "2025-11-02",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Jakarta Gelora Bung Karno Main Stadium 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html",
+      "evidence": [
+        {
+          "title": "YG — DEADLINE 공식 도시별 일정",
+          "url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html"
+        },
+        {
+          "title": "YG — DEADLINE 투어 종료 보도자료",
+          "url": "https://ygfamily.com/en/news/report/7368"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-19",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-168",
+      "related_entity": "BLACKPINK WORLD TOUR <DEADLINE> — Bulacan (Philippine Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "PH"
+      ],
+      "start_date": "2025-11-22",
+      "start_date_precision": "day",
+      "end_date": "2025-11-23",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Bulacan Philippine Arena 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html",
+      "evidence": [
+        {
+          "title": "YG — DEADLINE 공식 도시별 일정",
+          "url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html"
+        },
+        {
+          "title": "YG — DEADLINE 투어 종료 보도자료",
+          "url": "https://ygfamily.com/en/news/report/7368"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-20",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-169",
+      "related_entity": "BLACKPINK WORLD TOUR <DEADLINE> — Singapore (National Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "SG"
+      ],
+      "start_date": "2025-11-28",
+      "start_date_precision": "day",
+      "end_date": "2025-11-30",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Singapore National Stadium 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html",
+      "evidence": [
+        {
+          "title": "YG — DEADLINE 공식 도시별 일정",
+          "url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html"
+        },
+        {
+          "title": "YG — DEADLINE 투어 종료 보도자료",
+          "url": "https://ygfamily.com/en/news/report/7368"
+        }
+      ]
+    },
+    {
+      "relation_id": "blackpink-21",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-170",
+      "related_entity": "BLACKPINK WORLD TOUR <DEADLINE> — Tokyo (Tokyo Dome)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2026-01-16",
+      "start_date_precision": "day",
+      "end_date": "2026-01-18",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Tokyo Tokyo Dome 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html",
+      "evidence": [
+        {
+          "title": "YG — DEADLINE 공식 도시별 일정",
+          "url": "https://artist.ygfamily.com/ARTISTS/BLACKPINK/concert/2025TOUR/index.html"
+        },
+        {
+          "title": "YG — DEADLINE 투어 종료 보도자료",
+          "url": "https://ygfamily.com/en/news/report/7368"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-07",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-171",
+      "related_entity": "IVE WORLD TOUR <SHOW WHAT I AM> — Manila (SM Mall of Asia Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "PH"
+      ],
+      "start_date": "2026-04-25",
+      "start_date_precision": "day",
+      "end_date": "2026-04-25",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Manila SM Mall of Asia Arena 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://newsroom.kakaoent.com/news/kakao-entertainment-sm-entertainment-artists-bring-global-tours-this-summer/",
+      "evidence": [
+        {
+          "title": "Kakao Entertainment — IVE 투어 개최 실적",
+          "url": "https://newsroom.kakaoent.com/news/kakao-entertainment-sm-entertainment-artists-bring-global-tours-this-summer/"
+        },
+        {
+          "title": "Live Nation — SHOW WHAT I AM 공연장 및 일정",
+          "url": "https://news.livenationentertainment.com/news/k-pop-superstars-ive-reveal-north-america-and-asia-dates-on-world-tour"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-08",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-172",
+      "related_entity": "IVE WORLD TOUR <SHOW WHAT I AM> — Singapore (Singapore Indoor Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "SG"
+      ],
+      "start_date": "2026-05-09",
+      "start_date_precision": "day",
+      "end_date": "2026-05-09",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Singapore Singapore Indoor Stadium 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://newsroom.kakaoent.com/news/kakao-entertainment-sm-entertainment-artists-bring-global-tours-this-summer/",
+      "evidence": [
+        {
+          "title": "Kakao Entertainment — IVE 투어 개최 실적",
+          "url": "https://newsroom.kakaoent.com/news/kakao-entertainment-sm-entertainment-artists-bring-global-tours-this-summer/"
+        },
+        {
+          "title": "Live Nation — SHOW WHAT I AM 공연장 및 일정",
+          "url": "https://news.livenationentertainment.com/news/k-pop-superstars-ive-reveal-north-america-and-asia-dates-on-world-tour"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-09",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-173",
+      "related_entity": "IVE WORLD TOUR <SHOW WHAT I AM> — Sydney (Qudos Bank Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "AU"
+      ],
+      "start_date": "2026-06-13",
+      "start_date_precision": "day",
+      "end_date": "2026-06-13",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Sydney Qudos Bank Arena 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://newsroom.kakaoent.com/news/kakao-entertainment-sm-entertainment-artists-bring-global-tours-this-summer/",
+      "evidence": [
+        {
+          "title": "Kakao Entertainment — IVE 투어 개최 실적",
+          "url": "https://newsroom.kakaoent.com/news/kakao-entertainment-sm-entertainment-artists-bring-global-tours-this-summer/"
+        },
+        {
+          "title": "Live Nation — SHOW WHAT I AM 공연장 및 일정",
+          "url": "https://news.livenationentertainment.com/news/k-pop-superstars-ive-reveal-north-america-and-asia-dates-on-world-tour"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-10",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-174",
+      "related_entity": "IVE WORLD TOUR <SHOW WHAT I AM> — Melbourne (Rod Laver Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "AU"
+      ],
+      "start_date": "2026-06-16",
+      "start_date_precision": "day",
+      "end_date": "2026-06-16",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "Melbourne Rod Laver Arena 공연의 과거 개최를 공식 자료에서 확인했다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://newsroom.kakaoent.com/news/kakao-entertainment-sm-entertainment-artists-bring-global-tours-this-summer/",
+      "evidence": [
+        {
+          "title": "Kakao Entertainment — IVE 투어 개최 실적",
+          "url": "https://newsroom.kakaoent.com/news/kakao-entertainment-sm-entertainment-artists-bring-global-tours-this-summer/"
+        },
+        {
+          "title": "Live Nation — SHOW WHAT I AM 공연장 및 일정",
+          "url": "https://news.livenationentertainment.com/news/k-pop-superstars-ive-reveal-north-america-and-asia-dates-on-world-tour"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-11",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-175",
+      "related_entity": "IVE WORLD TOUR <SHOW WHAT I AM> — Kuala Lumpur (Axiata Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "MY"
+      ],
+      "start_date": "2026-04-04",
+      "start_date_precision": "day",
+      "end_date": "2026-04-04",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Kuala Lumpur Axiata Arena 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://news.livenationentertainment.com/news/k-pop-superstars-ive-reveal-north-america-and-asia-dates-on-world-tour",
+      "evidence": [
+        {
+          "title": "Live Nation — SHOW WHAT I AM 공식 일정",
+          "url": "https://news.livenationentertainment.com/news/k-pop-superstars-ive-reveal-north-america-and-asia-dates-on-world-tour"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-12",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-176",
+      "related_entity": "IVE WORLD TOUR <SHOW WHAT I AM> — Macao (The Venetian Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "MO"
+      ],
+      "start_date": "2026-05-23",
+      "start_date_precision": "day",
+      "end_date": "2026-05-24",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Macao The Venetian Arena 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://news.livenationentertainment.com/news/k-pop-superstars-ive-reveal-north-america-and-asia-dates-on-world-tour",
+      "evidence": [
+        {
+          "title": "Live Nation — SHOW WHAT I AM 공식 일정",
+          "url": "https://news.livenationentertainment.com/news/k-pop-superstars-ive-reveal-north-america-and-asia-dates-on-world-tour"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-13",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-177",
+      "related_entity": "IVE WORLD TOUR <SHOW WHAT I AM> — Auckland (Spark Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "NZ"
+      ],
+      "start_date": "2026-06-20",
+      "start_date_precision": "day",
+      "end_date": "2026-06-20",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Auckland Spark Arena 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://news.livenationentertainment.com/news/k-pop-superstars-ive-reveal-north-america-and-asia-dates-on-world-tour",
+      "evidence": [
+        {
+          "title": "Live Nation — SHOW WHAT I AM 공식 일정",
+          "url": "https://news.livenationentertainment.com/news/k-pop-superstars-ive-reveal-north-america-and-asia-dates-on-world-tour"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-14",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-178",
+      "related_entity": "IVE WORLD TOUR <SHOW WHAT I AM> — Hong Kong (AsiaWorld-Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "HK"
+      ],
+      "start_date": "2026-09-04",
+      "start_date_precision": "day",
+      "end_date": "2026-09-05",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Hong Kong AsiaWorld-Arena 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://news.livenationentertainment.com/news/k-pop-superstars-ive-reveal-north-america-and-asia-dates-on-world-tour",
+      "evidence": [
+        {
+          "title": "Live Nation — SHOW WHAT I AM 공식 일정",
+          "url": "https://news.livenationentertainment.com/news/k-pop-superstars-ive-reveal-north-america-and-asia-dates-on-world-tour"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-15",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-179",
+      "related_entity": "IVE WORLD TOUR <SHOW WHAT I AM> — Taipei (Taipei Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "TW"
+      ],
+      "start_date": "2026-09-11",
+      "start_date_precision": "day",
+      "end_date": "2026-09-12",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Taipei Taipei Arena 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://news.livenationentertainment.com/news/k-pop-superstars-ive-reveal-north-america-and-asia-dates-on-world-tour",
+      "evidence": [
+        {
+          "title": "Live Nation — SHOW WHAT I AM 공식 일정",
+          "url": "https://news.livenationentertainment.com/news/k-pop-superstars-ive-reveal-north-america-and-asia-dates-on-world-tour"
+        }
+      ]
+    },
+    {
+      "relation_id": "i-dle-08",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-180",
+      "related_entity": "i-dle WORLD TOUR [SYNCOPATION] — Bangkok (Impact Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "TH"
+      ],
+      "start_date": "2026-03-21",
+      "start_date_precision": "day",
+      "end_date": "2026-03-21",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Bangkok Impact Arena 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://odist.co.kr/shows/2026-i-dle-world-tour-syncopation-in-asia",
+      "evidence": [
+        {
+          "title": "ODIST — SYNCOPATION 아시아 공식 공연 목록",
+          "url": "https://odist.co.kr/shows/2026-i-dle-world-tour-syncopation-in-asia"
+        }
+      ]
+    },
+    {
+      "relation_id": "i-dle-09",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-181",
+      "related_entity": "i-dle WORLD TOUR [SYNCOPATION] — Melbourne (Rod Laver Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "AU"
+      ],
+      "start_date": "2026-05-27",
+      "start_date_precision": "day",
+      "end_date": "2026-05-27",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Melbourne Rod Laver Arena 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://odist.co.kr/shows/2026-i-dle-world-tour-syncopation-in-asia",
+      "evidence": [
+        {
+          "title": "ODIST — SYNCOPATION 아시아 공식 공연 목록",
+          "url": "https://odist.co.kr/shows/2026-i-dle-world-tour-syncopation-in-asia"
+        }
+      ]
+    },
+    {
+      "relation_id": "i-dle-10",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-182",
+      "related_entity": "i-dle WORLD TOUR [SYNCOPATION] — Sydney (Qudos Bank Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "AU"
+      ],
+      "start_date": "2026-05-30",
+      "start_date_precision": "day",
+      "end_date": "2026-05-30",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Sydney Qudos Bank Arena 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://odist.co.kr/shows/2026-i-dle-world-tour-syncopation-in-asia",
+      "evidence": [
+        {
+          "title": "ODIST — SYNCOPATION 아시아 공식 공연 목록",
+          "url": "https://odist.co.kr/shows/2026-i-dle-world-tour-syncopation-in-asia"
+        }
+      ]
+    },
+    {
+      "relation_id": "i-dle-11",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-183",
+      "related_entity": "i-dle WORLD TOUR [SYNCOPATION] — Singapore (Singapore Indoor Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "SG"
+      ],
+      "start_date": "2026-06-14",
+      "start_date_precision": "day",
+      "end_date": "2026-06-14",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Singapore Singapore Indoor Stadium 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://odist.co.kr/shows/2026-i-dle-world-tour-syncopation-in-asia",
+      "evidence": [
+        {
+          "title": "ODIST — SYNCOPATION 아시아 공식 공연 목록",
+          "url": "https://odist.co.kr/shows/2026-i-dle-world-tour-syncopation-in-asia"
+        }
+      ]
+    },
+    {
+      "relation_id": "i-dle-12",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-184",
+      "related_entity": "i-dle WORLD TOUR [SYNCOPATION] — Yokohama (K-Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2026-06-20",
+      "start_date_precision": "day",
+      "end_date": "2026-06-20",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Yokohama K-Arena 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://odist.co.kr/shows/2026-i-dle-world-tour-syncopation-in-asia",
+      "evidence": [
+        {
+          "title": "ODIST — SYNCOPATION 아시아 공식 공연 목록",
+          "url": "https://odist.co.kr/shows/2026-i-dle-world-tour-syncopation-in-asia"
+        }
+      ]
+    },
+    {
+      "relation_id": "i-dle-13",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-185",
+      "related_entity": "i-dle WORLD TOUR [SYNCOPATION] — Hong Kong (Kai Tak Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "HK"
+      ],
+      "start_date": "2026-06-27",
+      "start_date_precision": "day",
+      "end_date": "2026-06-27",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Hong Kong Kai Tak Stadium 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://odist.co.kr/shows/2026-i-dle-world-tour-syncopation-in-asia",
+      "evidence": [
+        {
+          "title": "ODIST — SYNCOPATION 아시아 공식 공연 목록",
+          "url": "https://odist.co.kr/shows/2026-i-dle-world-tour-syncopation-in-asia"
+        }
+      ]
+    },
+    {
+      "relation_id": "i-dle-14",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-186",
+      "related_entity": "i-dle WORLD TOUR [SYNCOPATION] — Macau (Galaxy Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "MO"
+      ],
+      "start_date": "2026-08-29",
+      "start_date_precision": "day",
+      "end_date": "2026-08-30",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Macau Galaxy Arena 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://odist.co.kr/shows/2026-i-dle-world-tour-syncopation-in-asia",
+      "evidence": [
+        {
+          "title": "ODIST — SYNCOPATION 아시아 공식 공연 목록",
+          "url": "https://odist.co.kr/shows/2026-i-dle-world-tour-syncopation-in-asia"
+        }
+      ]
+    },
+    {
+      "relation_id": "bts-15",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-187",
+      "related_entity": "BTS WORLD TOUR ‘ARIRANG’ — Kaohsiung (Kaohsiung National Stadium)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "TW"
+      ],
+      "start_date": "2026-11-19",
+      "start_date_precision": "day",
+      "end_date": "2026-11-19",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "가오슝시가 11월 19일 첫 회차 개최와 공연 종료를 확인했다. 해당 회차에 한정한다.",
+      "source_url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=4AF050340725D7DB",
+      "evidence": [
+        {
+          "title": "가오슝시 교통국 — BTS 첫 회차 퇴장 수송 완료",
+          "url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=4AF050340725D7DB"
+        }
+      ]
+    },
+    {
+      "relation_id": "bts-16",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-188",
+      "related_entity": "BTS: THE RETURN",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-006",
+      "region_codes": null,
+      "start_date": "2026-03-27",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "ARIRANG 제작 과정을 담은 BTS 다큐멘터리가 Netflix에서 공개됐다. 확인 범위는 작품의 공개 이력이다.",
+      "source_url": "https://www.netflix.com/tudum/articles/bts-live-concert-documentary-release-date-news?inapp=true%2F",
+      "evidence": [
+        {
+          "title": "Netflix Tudum — BTS 다큐멘터리 및 라이브 공개",
+          "url": "https://www.netflix.com/tudum/articles/bts-live-concert-documentary-release-date-news?inapp=true%2F"
+        }
+      ],
+      "platform": "Netflix"
+    },
+    {
+      "relation_id": "blackpink-22",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-189",
+      "related_entity": "PUBG MOBILE",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2022-07",
+      "start_date_precision": "month",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "공식 뮤직비디오에서 PUBG MOBILE과의 Ready For Love 협업을 확인했다.",
+      "source_url": "https://www.youtube.com/watch?v=7WyHtSlvHD4",
+      "evidence": [
+        {
+          "title": "BLACKPINK 공식 채널 — PUBG MOBILE Ready For Love",
+          "url": "https://www.youtube.com/watch?v=7WyHtSlvHD4"
+        }
+      ]
+    },
+    {
+      "relation_id": "aespa-16",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-190",
+      "related_entity": "Anderson .Paak",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "영화 K-POPS!의 OST 수록곡 Keychain에서 Anderson .Paak과 협업했다.",
+      "source_url": "https://news.livenationentertainment.com/news/global-k-pop-force-aespa-unveils-details-of-upcoming-world-tour-2026-27-aespa-live-tour-synk-complaexity",
+      "evidence": [
+        {
+          "title": "Live Nation — aespa 투어 발표 및 Keychain 참여 정보",
+          "url": "https://news.livenationentertainment.com/news/global-k-pop-force-aespa-unveils-details-of-upcoming-world-tour-2026-27-aespa-live-tour-synk-complaexity"
+        }
+      ]
+    },
+    {
+      "relation_id": "newjeans-09",
+      "artist_id": "newjeans",
+      "artist_name": "NewJeans",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-191",
+      "related_entity": "Coke Studio — Free the Rhythms",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "NewJeans가 Jon Batiste 등이 참여한 Coke Studio 캠페인 오리지널 음원에 참여했다. 해당 협업으로 범위를 한정했다.",
+      "source_url": "https://www.vml.com/work/free-the-rhythms",
+      "evidence": [
+        {
+          "title": "VML — Coke Studio Free the Rhythms 캠페인",
+          "url": "https://www.vml.com/work/free-the-rhythms"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-16",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-192",
+      "related_entity": "Columbia Records",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US",
+        "CA"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2023-03",
+      "announced_at_precision": "month",
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Kakao Entertainment America와 Columbia Records의 파트너십은 IVE의 I’ve IVE 및 Kitsch 유통과 북미 마케팅·프로모션을 포함했다. 계약의 현재 유효성 및 개별 권리 기간은 미확인이다.",
+      "source_url": "https://newsroom.kakaoent.com/news/kakao-entertainment-accelerates-global-expansion-in-partnership-with-sony-music-beginning-with-ives-north-america-debut/",
+      "evidence": [
+        {
+          "title": "Kakao Entertainment — IVE 북미 사업과 Sony Music 파트너십",
+          "url": "https://newsroom.kakaoent.com/news/kakao-entertainment-accelerates-global-expansion-in-partnership-with-sony-music-beginning-with-ives-north-america-debut/"
+        }
+      ]
+    },
+    {
+      "relation_id": "iu-08",
+      "artist_id": "iu",
+      "artist_name": "IU",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-193",
+      "related_entity": "Perfect Crown (21세기 대군부인)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-194",
+      "region_codes": [
+        "SG"
+      ],
+      "start_date": "2026-04-10",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "IU가 성희주 역으로 출연했다. 싱가포르 Disney+의 현지 첫 공개일 기준이다.",
+      "source_url": "https://www.disneyplus.com/en-sg/explore/articles/perfect-crown-cast-guide",
+      "evidence": [
+        {
+          "title": "Disney+ Singapore — Perfect Crown 출연자 및 공개 일정",
+          "url": "https://www.disneyplus.com/en-sg/explore/articles/perfect-crown-cast-guide"
+        }
+      ],
+      "platform": "Disney+"
+    },
+    {
+      "relation_id": "iu-09",
+      "artist_id": "iu",
+      "artist_name": "IU",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-193",
+      "related_entity": "Perfect Crown (21세기 대군부인)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-194",
+      "region_codes": [
+        "AU"
+      ],
+      "start_date": "2026-04-11",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "IU가 성희주 역으로 출연했다. 호주 Disney+의 현지 첫 공개일 기준이다.",
+      "source_url": "https://www.disneyplus.com/en-au/explore/articles/perfect-crown-cast-guide",
+      "evidence": [
+        {
+          "title": "Disney+ Australia — Perfect Crown 출연자 및 공개 일정",
+          "url": "https://www.disneyplus.com/en-au/explore/articles/perfect-crown-cast-guide"
+        }
+      ],
+      "platform": "Disney+"
+    },
+    {
+      "relation_id": "nct-08",
+      "artist_id": "nct",
+      "artist_name": "NCT",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-195",
+      "related_entity": "NCT NATION : To The World in INCHEON",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "일본 Avex Pictures 상품 정보에서 단체 인천 공연 실황의 DVD·Blu-ray·SMTOWN CODE 출시 정보를 확인했다. 극장판과 별도의 홈비디오 상품이다.",
+      "source_url": "https://avex-pictures.co.jp/lineup/96327/",
+      "evidence": [
+        {
+          "title": "Avex Pictures — NCT NATION 인천 공연 실황 일본 상품",
+          "url": "https://avex-pictures.co.jp/lineup/96327/"
+        }
+      ]
+    },
+    {
+      "relation_id": "lim-young-woong-08",
+      "artist_id": "lim-young-woong",
+      "artist_name": "임영웅",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-196",
+      "related_entity": "인 악토버 (In October)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-197",
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": "2024-07-06",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "임영웅이 주인공 영웅 역으로 출연한 단편영화를 티빙이 국내 공개했다.",
+      "source_url": "https://cjnews.cj.net/%ED%8B%B0%EB%B9%99-%EC%98%A4%EB%8A%986%EC%9D%BC-%EC%A0%95%EC%98%A4-%EC%9E%84%EC%98%81%EC%9B%85-%EB%8B%A8%ED%8E%B8%EC%98%81%ED%99%94-%EC%9D%B8-%EC%95%85%ED%86%A0%EB%B2%84-%EA%B3%B5%EA%B0%9C/",
+      "evidence": [
+        {
+          "title": "CJ 뉴스룸 — 티빙 인 악토버 공개",
+          "url": "https://cjnews.cj.net/%ED%8B%B0%EB%B9%99-%EC%98%A4%EB%8A%986%EC%9D%BC-%EC%A0%95%EC%98%A4-%EC%9E%84%EC%98%81%EC%9B%85-%EB%8B%A8%ED%8E%B8%EC%98%81%ED%99%94-%EC%9D%B8-%EC%95%85%ED%86%A0%EB%B2%84-%EA%B3%B5%EA%B0%9C/"
+        }
+      ],
+      "platform": "TVING"
+    },
+    {
+      "relation_id": "lim-young-woong-09",
+      "artist_id": "lim-young-woong",
+      "artist_name": "임영웅",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-198",
+      "related_entity": "미스터트롯 : 더 무비",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-197",
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "임영웅 출연 서울 공연 실황 영화의 티빙 공개 이력을 확인했다.",
+      "source_url": "https://cjnews.cj.net/%ED%8B%B0%EB%B9%99-%EC%98%A4%EB%8A%986%EC%9D%BC-%EC%A0%95%EC%98%A4-%EC%9E%84%EC%98%81%EC%9B%85-%EB%8B%A8%ED%8E%B8%EC%98%81%ED%99%94-%EC%9D%B8-%EC%95%85%ED%86%A0%EB%B2%84-%EA%B3%B5%EA%B0%9C/",
+      "evidence": [
+        {
+          "title": "CJ 뉴스룸 — 티빙 임영웅 출연작 소개",
+          "url": "https://cjnews.cj.net/%ED%8B%B0%EB%B9%99-%EC%98%A4%EB%8A%986%EC%9D%BC-%EC%A0%95%EC%98%A4-%EC%9E%84%EC%98%81%EC%9B%85-%EB%8B%A8%ED%8E%B8%EC%98%81%ED%99%94-%EC%9D%B8-%EC%95%85%ED%86%A0%EB%B2%84-%EA%B3%B5%EA%B0%9C/"
+        }
+      ],
+      "platform": "TVING"
+    },
+    {
+      "relation_id": "lim-young-woong-10",
+      "artist_id": "lim-young-woong",
+      "artist_name": "임영웅",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-199",
+      "related_entity": "뽕숭아학당",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-197",
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "임영웅 출연 TV조선 예능의 티빙 공개 이력을 확인했다.",
+      "source_url": "https://cjnews.cj.net/%ED%8B%B0%EB%B9%99-%EC%98%A4%EB%8A%986%EC%9D%BC-%EC%A0%95%EC%98%A4-%EC%9E%84%EC%98%81%EC%9B%85-%EB%8B%A8%ED%8E%B8%EC%98%81%ED%99%94-%EC%9D%B8-%EC%95%85%ED%86%A0%EB%B2%84-%EA%B3%B5%EA%B0%9C/",
+      "evidence": [
+        {
+          "title": "CJ 뉴스룸 — 티빙 임영웅 출연작 소개",
+          "url": "https://cjnews.cj.net/%ED%8B%B0%EB%B9%99-%EC%98%A4%EB%8A%986%EC%9D%BC-%EC%A0%95%EC%98%A4-%EC%9E%84%EC%98%81%EC%9B%85-%EB%8B%A8%ED%8E%B8%EC%98%81%ED%99%94-%EC%9D%B8-%EC%95%85%ED%86%A0%EB%B2%84-%EA%B3%B5%EA%B0%9C/"
+        }
+      ],
+      "platform": "TVING"
+    },
+    {
+      "relation_id": "riize-07",
+      "artist_id": "riize",
+      "artist_name": "RIIZE",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-200",
+      "related_entity": "PLAVE",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": "2026-11-30",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "RIIZE와 PLAVE의 공동 싱글 Lowkey 음원과 뮤직비디오가 공개됐다.",
+      "source_url": "https://riizeofficial.jp/news/20261130/",
+      "evidence": [
+        {
+          "title": "RIIZE 일본 공식 사이트 — PLAVE 협업 Lowkey 발매",
+          "url": "https://riizeofficial.jp/news/20261130/"
+        }
+      ]
+    },
+    {
+      "relation_id": "riize-08",
+      "artist_id": "riize",
+      "artist_name": "RIIZE",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-201",
+      "related_entity": "서울관광 글로벌 캠페인",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "RIIZE 단체가 서울관광 글로벌 홍보 캠페인 영상에 참여했다. 지역은 캠페인 주체와 홍보 대상인 서울의 소재지를 가리킨다.",
+      "source_url": "https://www.youtube.com/watch?v=wmn2cSeJpUk",
+      "evidence": [
+        {
+          "title": "RIIZE 공식 채널 — 서울관광 글로벌 캠페인",
+          "url": "https://www.youtube.com/watch?v=wmn2cSeJpUk"
+        },
+        {
+          "title": "Visit Seoul — 서울 명예관광 홍보대사 RIIZE",
+          "url": "https://japanese.visitseoul.net/"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-31",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-202",
+      "related_entity": "SUIATSU",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2026-11-25",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "일본 미니 4집 SUIATSU의 전곡 디지털 배포 개시를 확인했다.",
+      "source_url": "https://www.sonymusic.co.jp/artist/StrayKids/info/588872",
+      "evidence": [
+        {
+          "title": "Sony Music Japan — SUIATSU 음원 배포 개시",
+          "url": "https://www.sonymusic.co.jp/artist/StrayKids/info/588872"
+        }
+      ]
+    },
+    {
+      "relation_id": "ive-17",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-203",
+      "related_entity": "Be Alright",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "일본 EP Be Alright의 현지 상품 및 음원 발매 공지를 확인했다.",
+      "source_url": "https://www.sonymusic.co.jp/artist/IVE/info/576645",
+      "evidence": [
+        {
+          "title": "Sony Music Japan — Be Alright 출시",
+          "url": "https://www.sonymusic.co.jp/artist/IVE/info/576645"
+        }
+      ]
+    },
+    {
+      "relation_id": "riize-09",
+      "artist_id": "riize",
+      "artist_name": "RIIZE",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-204",
+      "related_entity": "Sunburst",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2026-08-26",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "일본 세 번째 싱글 Sunburst 일반판의 현지 실물 발매 이력이다.",
+      "source_url": "https://riizeofficial.jp/discography/sunburst_normal/",
+      "evidence": [
+        {
+          "title": "RIIZE 일본 공식 사이트 — Sunburst 일반판",
+          "url": "https://riizeofficial.jp/discography/sunburst_normal/"
+        }
+      ]
+    },
+    {
+      "relation_id": "i-dle-15",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-205",
+      "related_entity": "We made",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2026-08-05",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2026-06-17",
+      "announced_at_precision": "day",
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "일본 공식 수입판 예약 판매와 예정 발매일을 확인했다. 현지 발매 완료와 현재 판매 여부는 미확인이다.",
+      "source_url": "https://www.universal-music.co.jp/i-dle/news/2026-06-17-2/",
+      "evidence": [
+        {
+          "title": "Universal Music Japan — We made 일본 공식 수입판",
+          "url": "https://www.universal-music.co.jp/i-dle/news/2026-06-17-2/"
+        }
+      ]
+    },
+    {
+      "relation_id": "newjeans-10",
+      "artist_id": "newjeans",
+      "artist_name": "NewJeans",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-206",
+      "related_entity": "Supernatural — NJ × MURAKAMI",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "공식 일본 유통 상품에서 NewJeans와 무라카미 다카시의 협업판 음반을 확인했다.",
+      "source_url": "https://store-annex.universal-music.co.jp/product/d2ce13966/",
+      "evidence": [
+        {
+          "title": "Universal Music Store Japan — Supernatural NJ × MURAKAMI 상품",
+          "url": "https://store-annex.universal-music.co.jp/product/d2ce13966/"
+        }
+      ]
+    },
+    {
+      "relation_id": "le-sserafim-07",
+      "artist_id": "le-sserafim",
+      "artist_name": "LE SSERAFIM",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-207",
+      "related_entity": "LE SSERAFIM TOUR ‘PUREFLOW’ — Macau (Galaxy Arena)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "MO"
+      ],
+      "start_date": "2026-11-07",
+      "start_date_precision": "day",
+      "end_date": "2026-11-08",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Macau Galaxy Arena 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://www.galaxymacau.com/offers/entertainment/2026-le-sserafim-tour-pureflow-macau/",
+      "evidence": [
+        {
+          "title": "Galaxy Arena — PUREFLOW 마카오 공식 공연 일정",
+          "url": "https://www.galaxymacau.com/offers/entertainment/2026-le-sserafim-tour-pureflow-macau/"
+        }
+      ]
+    },
+    {
+      "relation_id": "seventeen-08",
+      "artist_id": "seventeen",
+      "artist_name": "SEVENTEEN",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-208",
+      "related_entity": "SEVENTEEN NEW_ 투어 세트리스트",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "CN"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "중국 본토 Apple Music에서 이 그룹과 트랙이 표시된 공식 큐레이션 페이지를 확인했다. 확인 범위는 재생목록의 카탈로그 노출이다.",
+      "source_url": "https://music.apple.com/cn/playlist/%E6%BC%94%E5%87%BA%E6%9B%B2%E7%9B%AE%E5%8D%95-seventeen-new-%E4%B8%96%E7%95%8C%E5%B7%A1%E6%BC%94/pl.81e8127615d14c74b89b4609e554c609",
+      "evidence": [
+        {
+          "title": "Apple Music 중국 본토 — SEVENTEEN NEW_ 투어 세트리스트",
+          "url": "https://music.apple.com/cn/playlist/%E6%BC%94%E5%87%BA%E6%9B%B2%E7%9B%AE%E5%8D%95-seventeen-new-%E4%B8%96%E7%95%8C%E5%B7%A1%E6%BC%94/pl.81e8127615d14c74b89b4609e554c609"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "twice-06",
+      "artist_id": "twice",
+      "artist_name": "TWICE",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-210",
+      "related_entity": "TWICE THIS IS FOR 투어 세트리스트",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "CN"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "중국 본토 Apple Music에서 이 그룹과 트랙이 표시된 공식 큐레이션 페이지를 확인했다. 확인 범위는 재생목록의 카탈로그 노출이다.",
+      "source_url": "https://music.apple.com/cn/playlist/%E6%BC%94%E5%87%BA%E6%9B%B2%E7%9B%AE%E5%8D%95-twice-this-is-for-%E4%B8%96%E7%95%8C%E5%B7%A1%E6%BC%94/pl.d2f42cd4d6914b948f91c411678d682e",
+      "evidence": [
+        {
+          "title": "Apple Music 중국 본토 — TWICE THIS IS FOR 투어 세트리스트",
+          "url": "https://music.apple.com/cn/playlist/%E6%BC%94%E5%87%BA%E6%9B%B2%E7%9B%AE%E5%8D%95-twice-this-is-for-%E4%B8%96%E7%95%8C%E5%B7%A1%E6%BC%94/pl.d2f42cd4d6914b948f91c411678d682e"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "illit-08",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-211",
+      "related_entity": "ILLIT 2026 설맞이 플레이리스트",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "CN"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "중국 본토 Apple Music에서 ILLIT이 선곡에 참여한 재생목록 페이지를 확인했다.",
+      "source_url": "https://music.apple.com/cn/playlist/2026-%E6%96%B0%E5%B9%B4%E6%AD%8C%E5%8D%95-illit/pl.b3aeed623697434285ea27389f0b0c1a",
+      "evidence": [
+        {
+          "title": "Apple Music 중국 본토 — ILLIT 2026 설맞이 플레이리스트",
+          "url": "https://music.apple.com/cn/playlist/2026-%E6%96%B0%E5%B9%B4%E6%AD%8C%E5%8D%95-illit/pl.b3aeed623697434285ea27389f0b0c1a"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "bts-17",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-212",
+      "related_entity": "ARIRANG",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2026",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "미국 Apple Music 카탈로그의 아티스트 음반 등재와 페이지에 표기된 음원 발매일을 확인했다. 개별 재생 권한이나 계약 기간은 미확인이다.",
+      "source_url": "https://music.apple.com/us/artist/bts/883131348/full-albums",
+      "evidence": [
+        {
+          "title": "Apple Music US — ARIRANG",
+          "url": "https://music.apple.com/us/artist/bts/883131348/full-albums"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "blackpink-23",
+      "artist_id": "blackpink",
+      "artist_name": "BLACKPINK",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-213",
+      "related_entity": "DEADLINE (JISOO ver.)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2026-02-27",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "미국 Apple Music 카탈로그의 아티스트 음반 등재와 페이지에 표기된 음원 발매일을 확인했다. 개별 재생 권한이나 계약 기간은 미확인이다.",
+      "source_url": "https://music.apple.com/us/album/deadline-jisoo-ver-ep/1880301811",
+      "evidence": [
+        {
+          "title": "Apple Music US — DEADLINE (JISOO ver.)",
+          "url": "https://music.apple.com/us/album/deadline-jisoo-ver-ep/1880301811"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "seventeen-09",
+      "artist_id": "seventeen",
+      "artist_name": "SEVENTEEN",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-214",
+      "related_entity": "HAPPY BURSTDAY",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2025-05-26",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "미국 Apple Music 카탈로그의 아티스트 음반 등재와 페이지에 표기된 음원 발매일을 확인했다. 개별 재생 권한이나 계약 기간은 미확인이다.",
+      "source_url": "https://music.apple.com/us/album/happy-burstday/1846801259",
+      "evidence": [
+        {
+          "title": "Apple Music US — HAPPY BURSTDAY",
+          "url": "https://music.apple.com/us/album/happy-burstday/1846801259"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "stray-kids-32",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-202",
+      "related_entity": "SUIATSU",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2026-11-25",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "미국 Apple Music 카탈로그의 아티스트 음반 등재와 페이지에 표기된 음원 발매일을 확인했다. 개별 재생 권한이나 계약 기간은 미확인이다.",
+      "source_url": "https://music.apple.com/us/album/suiatsu/6829772542",
+      "evidence": [
+        {
+          "title": "Apple Music US — SUIATSU",
+          "url": "https://music.apple.com/us/album/suiatsu/6829772542"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "aespa-17",
+      "artist_id": "aespa",
+      "artist_name": "aespa",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-215",
+      "related_entity": "Rich Man",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2025-09-05",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "미국 Apple Music 카탈로그의 아티스트 음반 등재와 페이지에 표기된 음원 발매일을 확인했다. 개별 재생 권한이나 계약 기간은 미확인이다.",
+      "source_url": "https://music.apple.com/us/album/rich-man-the-6th-mini-album-ep/1833163982",
+      "evidence": [
+        {
+          "title": "Apple Music US — Rich Man",
+          "url": "https://music.apple.com/us/album/rich-man-the-6th-mini-album-ep/1833163982"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "ive-18",
+      "artist_id": "ive",
+      "artist_name": "IVE",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-216",
+      "related_entity": "REVIVE+",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2026-02-23",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "미국 Apple Music 카탈로그의 아티스트 음반 등재와 페이지에 표기된 음원 발매일을 확인했다. 개별 재생 권한이나 계약 기간은 미확인이다.",
+      "source_url": "https://music.apple.com/us/album/revive/1873882195",
+      "evidence": [
+        {
+          "title": "Apple Music US — REVIVE+",
+          "url": "https://music.apple.com/us/album/revive/1873882195"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "newjeans-11",
+      "artist_id": "newjeans",
+      "artist_name": "NewJeans",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-217",
+      "related_entity": "Get Up",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2023-07-21",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "미국 Apple Music 카탈로그의 아티스트 음반 등재와 페이지에 표기된 음원 발매일을 확인했다. 개별 재생 권한이나 계약 기간은 미확인이다.",
+      "source_url": "https://music.apple.com/us/album/newjeans-2nd-ep-get-up/1695951888",
+      "evidence": [
+        {
+          "title": "Apple Music US — Get Up",
+          "url": "https://music.apple.com/us/album/newjeans-2nd-ep-get-up/1695951888"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "le-sserafim-08",
+      "artist_id": "le-sserafim",
+      "artist_name": "LE SSERAFIM",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-218",
+      "related_entity": "PUREFLOW, Pt. 1",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2026-05-22",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "미국 Apple Music 카탈로그의 아티스트 음반 등재와 페이지에 표기된 음원 발매일을 확인했다. 개별 재생 권한이나 계약 기간은 미확인이다.",
+      "source_url": "https://music.apple.com/us/album/pureflow-pt-1/1894802719",
+      "evidence": [
+        {
+          "title": "Apple Music US — PUREFLOW, Pt. 1",
+          "url": "https://music.apple.com/us/album/pureflow-pt-1/1894802719"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "twice-07",
+      "artist_id": "twice",
+      "artist_name": "TWICE",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-219",
+      "related_entity": "THIS IS FOR",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2025-07-11",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "미국 Apple Music 카탈로그의 아티스트 음반 등재와 페이지에 표기된 음원 발매일을 확인했다. 개별 재생 권한이나 계약 기간은 미확인이다.",
+      "source_url": "https://music.apple.com/us/album/this-is-for/1813490993",
+      "evidence": [
+        {
+          "title": "Apple Music US — THIS IS FOR",
+          "url": "https://music.apple.com/us/album/this-is-for/1813490993"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "nct-09",
+      "artist_id": "nct",
+      "artist_name": "NCT",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-220",
+      "related_entity": "Golden Age",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2023-08-27",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "미국 Apple Music 카탈로그의 아티스트 음반 등재와 페이지에 표기된 음원 발매일을 확인했다. 개별 재생 권한이나 계약 기간은 미확인이다.",
+      "source_url": "https://music.apple.com/us/album/golden-age-the-4th-album/1766840493",
+      "evidence": [
+        {
+          "title": "Apple Music US — Golden Age",
+          "url": "https://music.apple.com/us/album/golden-age-the-4th-album/1766840493"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "riize-10",
+      "artist_id": "riize",
+      "artist_name": "RIIZE",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-221",
+      "related_entity": "ODYSSEY",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2025",
+      "start_date_precision": "year",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "미국 Apple Music 카탈로그의 아티스트 음반 등재와 페이지에 표기된 음원 발매일을 확인했다. 개별 재생 권한이나 계약 기간은 미확인이다.",
+      "source_url": "https://music.apple.com/us/artist/riize/1702435257",
+      "evidence": [
+        {
+          "title": "Apple Music US — ODYSSEY",
+          "url": "https://music.apple.com/us/artist/riize/1702435257"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "illit-09",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-222",
+      "related_entity": "SUPER REAL ME",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2024-03-25",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "미국 Apple Music 카탈로그의 아티스트 음반 등재와 페이지에 표기된 음원 발매일을 확인했다. 개별 재생 권한이나 계약 기간은 미확인이다.",
+      "source_url": "https://music.apple.com/us/album/super-real-me-ep/1734500886",
+      "evidence": [
+        {
+          "title": "Apple Music US — SUPER REAL ME",
+          "url": "https://music.apple.com/us/album/super-real-me-ep/1734500886"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "i-dle-16",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-223",
+      "related_entity": "We are",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2025-05-19",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "미국 Apple Music 카탈로그의 아티스트 음반 등재와 페이지에 표기된 음원 발매일을 확인했다. 개별 재생 권한이나 계약 기간은 미확인이다.",
+      "source_url": "https://music.apple.com/us/album/we-are-ep/1810452962",
+      "evidence": [
+        {
+          "title": "Apple Music US — We are",
+          "url": "https://music.apple.com/us/album/we-are-ep/1810452962"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "iu-10",
+      "artist_id": "iu",
+      "artist_name": "IU",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-224",
+      "related_entity": "Unknown Planet",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2026-09-10",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "미국 Apple Music 카탈로그의 아티스트 음반 등재와 페이지에 표기된 음원 발매일을 확인했다. 개별 재생 권한이나 계약 기간은 미확인이다.",
+      "source_url": "https://music.apple.com/us/artist/iu/409076743",
+      "evidence": [
+        {
+          "title": "Apple Music US — Unknown Planet",
+          "url": "https://music.apple.com/us/artist/iu/409076743"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "lim-young-woong-11",
+      "artist_id": "lim-young-woong",
+      "artist_name": "임영웅",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-225",
+      "related_entity": "IM HERO 2",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-209",
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2025-08-29",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "current",
+      "validity": "active",
+      "verified_at": "2026-12-12",
+      "summary": "미국 Apple Music 카탈로그의 아티스트 음반 등재와 페이지에 표기된 음원 발매일을 확인했다. 개별 재생 권한이나 계약 기간은 미확인이다.",
+      "source_url": "https://music.apple.com/us/album/im-hero-2/1836064679",
+      "evidence": [
+        {
+          "title": "Apple Music US — IM HERO 2",
+          "url": "https://music.apple.com/us/album/im-hero-2/1836064679"
+        }
+      ],
+      "platform": "Apple Music"
+    },
+    {
+      "relation_id": "i-dle-17",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-226",
+      "related_entity": "BMG Rights Management (US) LLC",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "미국 카탈로그의 We are 음반 권리 문구는 Cube Entertainment의 BMG Rights Management (US) LLC 독점 라이선스를 명시한다. 해당 음반 외 범위와 기간은 미공개다.",
+      "source_url": "https://music.apple.com/us/album/we-are-ep/1810452962",
+      "evidence": [
+        {
+          "title": "Apple Music US — We are 음반 라이선스 표기",
+          "url": "https://music.apple.com/us/album/we-are-ep/1810452962"
+        }
+      ]
+    },
+    {
+      "relation_id": "lim-young-woong-12",
+      "artist_id": "lim-young-woong",
+      "artist_name": "임영웅",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-086",
+      "related_entity": "Kakao Entertainment",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "미국 카탈로그의 IM HERO 2 음반 권리 문구는 물고기뮤직이 Kakao Entertainment에 라이선스를 제공했음을 명시한다. 해당 음반에 한정하며 계약 기간과 전체 적용 지역은 미공개다.",
+      "source_url": "https://music.apple.com/us/album/im-hero-2/1836064679",
+      "evidence": [
+        {
+          "title": "Apple Music US — IM HERO 2 음반 라이선스 표기",
+          "url": "https://music.apple.com/us/album/im-hero-2/1836064679"
+        }
+      ]
+    },
+    {
+      "relation_id": "bts-18",
+      "artist_id": "bts",
+      "artist_name": "BTS",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-227",
+      "related_entity": "Tencent Music Entertainment Group",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "CN"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2023-05-16",
+      "announced_at_precision": "day",
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Tencent Music의 중국 본토 음원 유통 관련 HYBE 파트너십 발표에서 BTS가 소속 아티스트로 명시됐다. HYBE를 경유하는 사업 관계이며, 개별 트랙·플랫폼·계약 기간은 확인 범위 밖이다.",
+      "source_url": "https://ir.tencentmusic.com/2023-05-16-Tencent-Music-Entertainment-Group-Announces-First-Quarter-2023-Unaudited-Financial-Results?asPDF=1#page=4",
+      "evidence": [
+        {
+          "title": "Tencent Music — 2023년 1분기 실적 발표",
+          "url": "https://ir.tencentmusic.com/2023-05-16-Tencent-Music-Entertainment-Group-Announces-First-Quarter-2023-Unaudited-Financial-Results?asPDF=1#page=4"
+        },
+        {
+          "title": "Tencent Music — 2026년 3분기 실적 발표 질의응답 자료",
+          "url": "https://filecache.investorroom.com/mr5irasia_tencent_tc/221/download/TME%20Transcript%203Q26.pdf#page=2"
+        },
+        {
+          "title": "Korea JoongAng Daily — HYBE 중국 음악 유통 계약 보도",
+          "url": "https://www.koreajoongangdaily.com/business/hybe-signs-official-music-distribution-deal-in-china/11200725"
+        }
+      ]
+    },
+    {
+      "relation_id": "seventeen-10",
+      "artist_id": "seventeen",
+      "artist_name": "SEVENTEEN",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-227",
+      "related_entity": "Tencent Music Entertainment Group",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "CN"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": "2023-05-16",
+      "announced_at_precision": "day",
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Tencent Music의 중국 본토 음원 유통 관련 HYBE 파트너십 발표에서 SEVENTEEN가 소속 아티스트로 명시됐다. HYBE를 경유하는 사업 관계이며, 개별 트랙·플랫폼·계약 기간은 확인 범위 밖이다.",
+      "source_url": "https://ir.tencentmusic.com/2023-05-16-Tencent-Music-Entertainment-Group-Announces-First-Quarter-2023-Unaudited-Financial-Results?asPDF=1#page=4",
+      "evidence": [
+        {
+          "title": "Tencent Music — 2023년 1분기 실적 발표",
+          "url": "https://ir.tencentmusic.com/2023-05-16-Tencent-Music-Entertainment-Group-Announces-First-Quarter-2023-Unaudited-Financial-Results?asPDF=1#page=4"
+        },
+        {
+          "title": "Tencent Music — 2026년 3분기 실적 발표 질의응답 자료",
+          "url": "https://filecache.investorroom.com/mr5irasia_tencent_tc/221/download/TME%20Transcript%203Q26.pdf#page=2"
+        },
+        {
+          "title": "Korea JoongAng Daily — HYBE 중국 음악 유통 계약 보도",
+          "url": "https://www.koreajoongangdaily.com/business/hybe-signs-official-music-distribution-deal-in-china/11200725"
+        }
+      ]
+    },
+    {
+      "relation_id": "illit-10",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-228",
+      "related_entity": "ILLIT LIVE ‘PRESS START♥︎’ — Aichi (Aichi Prefectural Art Theater)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2026-06-13",
+      "start_date_precision": "day",
+      "end_date": "2026-06-14",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Aichi Aichi Prefectural Art Theater 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://weverse.io/illit/notice/33462",
+      "evidence": [
+        {
+          "title": "ILLIT 일본 공연 공식 티켓 공지",
+          "url": "https://weverse.io/illit/notice/33462"
+        }
+      ]
+    },
+    {
+      "relation_id": "illit-11",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-229",
+      "related_entity": "ILLIT LIVE ‘PRESS START♥︎’ — Osaka (ORIX Theater)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2026-06-20",
+      "start_date_precision": "day",
+      "end_date": "2026-06-21",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Osaka ORIX Theater 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://weverse.io/illit/notice/33462",
+      "evidence": [
+        {
+          "title": "ILLIT 일본 공연 공식 티켓 공지",
+          "url": "https://weverse.io/illit/notice/33462"
+        }
+      ]
+    },
+    {
+      "relation_id": "illit-12",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-230",
+      "related_entity": "ILLIT LIVE ‘PRESS START♥︎’ — Fukuoka (Fukuoka Sunpalace)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2026-06-29",
+      "start_date_precision": "day",
+      "end_date": "2026-06-30",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Fukuoka Fukuoka Sunpalace 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://weverse.io/illit/notice/33462",
+      "evidence": [
+        {
+          "title": "ILLIT 일본 공연 공식 티켓 공지",
+          "url": "https://weverse.io/illit/notice/33462"
+        }
+      ]
+    },
+    {
+      "relation_id": "illit-13",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-231",
+      "related_entity": "ILLIT LIVE ‘PRESS START♥︎’ — Kobe (GLION Arena Kobe)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2026-07-18",
+      "start_date_precision": "day",
+      "end_date": "2026-07-19",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Kobe GLION Arena Kobe 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://weverse.io/illit/notice/33462",
+      "evidence": [
+        {
+          "title": "ILLIT 일본 공연 공식 티켓 공지",
+          "url": "https://weverse.io/illit/notice/33462"
+        }
+      ]
+    },
+    {
+      "relation_id": "illit-14",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-232",
+      "related_entity": "ILLIT LIVE ‘PRESS START♥︎’ — Tokyo (Toyota Arena Tokyo)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2026-07-23",
+      "start_date_precision": "day",
+      "end_date": "2026-07-26",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Tokyo Toyota Arena Tokyo 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://weverse.io/illit/notice/33462",
+      "evidence": [
+        {
+          "title": "ILLIT 일본 공연 공식 티켓 공지",
+          "url": "https://weverse.io/illit/notice/33462"
+        }
+      ]
+    },
+    {
+      "relation_id": "illit-15",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-233",
+      "related_entity": "ILLIT LIVE ‘PRESS START♥︎’ 추가 회차 — Hong Kong (AsiaWorld-Expo Hall 10)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "HK"
+      ],
+      "start_date": "2026-08-23",
+      "start_date_precision": "day",
+      "end_date": "2026-08-23",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "Hong Kong AsiaWorld-Expo Hall 10 공연의 공시 일정을 확인했다. 실제 개최 여부는 미확인이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://weverse.io/illit/notice/36657",
+      "evidence": [
+        {
+          "title": "BELIFT LAB — 홍콩 추가 회차 공지",
+          "url": "https://weverse.io/illit/notice/36657"
+        }
+      ]
+    },
+    {
+      "relation_id": "illit-16",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-234",
+      "related_entity": "BREAK EVEN",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "일본 공식 판매처에서 5집 미니앨범 예약 접수를 공지했다. 현지 판매 개시와 계약 기간은 미확인이다.",
+      "source_url": "https://www.universal-music.co.jp/illit/news/2026-09-28/",
+      "evidence": [
+        {
+          "title": "Universal Music Japan — BREAK EVEN 예약 판매",
+          "url": "https://www.universal-music.co.jp/illit/news/2026-09-28/"
+        }
+      ]
+    },
+    {
+      "relation_id": "le-sserafim-09",
+      "artist_id": "le-sserafim",
+      "artist_name": "LE SSERAFIM",
+      "relation_type": "collaboration",
+      "categories": [
+        "collaboration"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-218",
+      "related_entity": "PUREFLOW, Pt. 1",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "unknown",
+      "validity": "unverified",
+      "verified_at": "2026-12-12",
+      "summary": "일본 공식 판매처의 정규 2집 예약 판매 공지를 확인했다. 일본 계약 기간은 미확인이다.",
+      "source_url": "https://www.universal-music.co.jp/lesserafim/news/2026-04-13/",
+      "evidence": [
+        {
+          "title": "Universal Music Japan — PUREFLOW 현지 예약 판매",
+          "url": "https://www.universal-music.co.jp/lesserafim/news/2026-04-13/"
+        }
+      ]
+    },
+    {
+      "relation_id": "lim-young-woong-13",
+      "artist_id": "lim-young-woong",
+      "artist_name": "임영웅",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-235",
+      "related_entity": "아임 히어로 (IM HERO) — 서울 콘서트 VOD",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-197",
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "공식 보도자료가 티빙의 서울 콘서트 실황 국내 독점 VOD 공개를 명시했다. 현재 독점 유효기간은 미확인이다.",
+      "source_url": "https://cjnews.cj.net/%ED%8B%B0%EB%B9%99-%EC%9E%84%EC%98%81%EC%9B%85-%EC%BD%98%EC%84%9C%ED%8A%B8-%EC%95%84%EC%9E%84-%ED%9E%88%EC%96%B4%EB%A1%9Cim-hero-%EC%84%9C%EC%9A%B8-vod-%EB%8F%85/",
+      "evidence": [
+        {
+          "title": "CJ 뉴스룸 — IM HERO 서울 실황 VOD 독점 공개",
+          "url": "https://cjnews.cj.net/%ED%8B%B0%EB%B9%99-%EC%9E%84%EC%98%81%EC%9B%85-%EC%BD%98%EC%84%9C%ED%8A%B8-%EC%95%84%EC%9E%84-%ED%9E%88%EC%96%B4%EB%A1%9Cim-hero-%EC%84%9C%EC%9A%B8-vod-%EB%8F%85/"
+        }
+      ],
+      "platform": "TVING"
+    },
+    {
+      "relation_id": "lim-young-woong-14",
+      "artist_id": "lim-young-woong",
+      "artist_name": "임영웅",
+      "relation_type": "appearance",
+      "categories": [
+        "appearance"
+      ],
+      "scope": "solo",
+      "related_entity_id": "e-236",
+      "related_entity": "2023 임영웅 앵콜 콘서트 VOD",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": "e-197",
+      "region_codes": [
+        "KR"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "공식 보도자료가 티빙의 앵콜 콘서트 국내 독점 VOD 공개를 명시했다. 현재 독점 유효기간은 미확인이다.",
+      "source_url": "https://cjnews.cj.net/%ED%8B%B0%EB%B9%99-2023-%EC%9E%84%EC%98%81%EC%9B%85-%EC%95%B5%EC%BD%9C-%EC%BD%98%EC%84%9C%ED%8A%B8-vod-%EB%8F%85%EC%A0%90-%EA%B3%B5%EA%B0%9C/",
+      "evidence": [
+        {
+          "title": "CJ 뉴스룸 — 2023 앵콜 콘서트 VOD 독점 공개",
+          "url": "https://cjnews.cj.net/%ED%8B%B0%EB%B9%99-2023-%EC%9E%84%EC%98%81%EC%9B%85-%EC%95%B5%EC%BD%9C-%EC%BD%98%EC%84%9C%ED%8A%B8-vod-%EB%8F%85%EC%A0%90-%EA%B3%B5%EA%B0%9C/"
+        }
+      ],
+      "platform": "TVING"
+    },
+    {
+      "relation_id": "illit-17",
+      "artist_id": "illit",
+      "artist_name": "ILLIT",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-237",
+      "related_entity": "FILA",
+      "brand_operator_entity_id": "e-238",
+      "brand_operator": "ABC-MART",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2026-03-26",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "ILLIT 단체가 ABC-MART 일본 전국 매장·공식 온라인 스토어의 FILA WAVYDAY FLOW 캠페인 2차 광고에 참여했다.",
+      "source_url": "https://prtimes.jp/a/?c=74055&f=d74055-784-f82319235d2c02ca4e60e0f299319e7a.pdf&r=784#page=1",
+      "evidence": [
+        {
+          "title": "ABC-MART 보도자료 — FILA WAVYDAY FLOW 일본 캠페인",
+          "url": "https://prtimes.jp/a/?c=74055&f=d74055-784-f82319235d2c02ca4e60e0f299319e7a.pdf&r=784#page=1"
+        }
+      ]
+    },
+    {
+      "relation_id": "le-sserafim-10",
+      "artist_id": "le-sserafim",
+      "artist_name": "LE SSERAFIM",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-239",
+      "related_entity": "Rakuten Viki",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "US"
+      ],
+      "start_date": "2026-10-14",
+      "start_date_precision": "day",
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "LE SSERAFIM 단체가 참여한 Viki Pass It On 광고가 미국에 공개됐다. 별도로 특정되지 않은 해외 시장은 코드화하지 않았다.",
+      "source_url": "https://www.prnewswire.com/news-releases/k-pop-sensation-le-sserafim-headlines-new-brand-campaign-for-asian-entertainment-streamer-rakuten-viki-302908660.html",
+      "evidence": [
+        {
+          "title": "Rakuten Viki 공식 보도자료 — Viki Pass It On 캠페인",
+          "url": "https://www.prnewswire.com/news-releases/k-pop-sensation-le-sserafim-headlines-new-brand-campaign-for-asian-entertainment-streamer-rakuten-viki-302908660.html"
+        }
+      ]
+    },
+    {
+      "relation_id": "le-sserafim-11",
+      "artist_id": "le-sserafim",
+      "artist_name": "LE SSERAFIM",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-240",
+      "related_entity": "LE SSERAFIM TOUR ‘PUREFLOW’ — Osaka (Kyocera Dome Osaka)",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "JP"
+      ],
+      "start_date": "2026-12-19",
+      "start_date_precision": "day",
+      "end_date": "2026-12-20",
+      "end_date_precision": "day",
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "announced",
+      "validity": "planned",
+      "verified_at": "2026-12-12",
+      "summary": "Osaka Kyocera Dome Osaka 공연이 공식 일정에 등재됐다. 개최 여부는 향후 확인 대상이다. 첫·마지막 회차의 현지 날짜를 기록했다.",
+      "source_url": "https://weverse.io/lesserafim/notice/38889",
+      "evidence": [
+        {
+          "title": "LE SSERAFIM 일본 공식 예매 공지 — PUREFLOW in Osaka",
+          "url": "https://weverse.io/lesserafim/notice/38889"
+        }
+      ]
+    },
+    {
+      "relation_id": "i-dle-18",
+      "artist_id": "i-dle",
+      "artist_name": "i-dle",
+      "relation_type": "performance",
+      "categories": [
+        "performance",
+        "overseas"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-241",
+      "related_entity": "i-dle WORLD TOUR [SYNCOPATION] — Mexico City",
+      "brand_operator_entity_id": null,
+      "brand_operator": null,
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": [
+        "MX"
+      ],
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "cancelled",
+      "validity": "cancelled",
+      "verified_at": "2026-12-12",
+      "summary": "Cube Entertainment의 북중미 취소 공식 입장과 멕시코시티 일정 포함 사실이 보도됐다. 이 행은 원본의 US·CA 취소 범위와 별개인 멕시코만 반영한다.",
+      "source_url": "https://enews.imbc.com/News/RetrieveNewsInfo/502219",
+      "evidence": [
+        {
+          "title": "iMBC — Cube Entertainment의 SYNCOPATION 북중미 취소 공식 입장",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/502219"
+        }
+      ]
+    },
+    {
+      "relation_id": "stray-kids-33",
+      "artist_id": "stray-kids",
+      "artist_name": "Stray Kids",
+      "relation_type": "brand",
+      "categories": [
+        "brand"
+      ],
+      "scope": "group",
+      "related_entity_id": "e-242",
+      "related_entity": "Tommy Hilfiger",
+      "brand_operator_entity_id": "e-243",
+      "brand_operator": "Tommy Hilfiger",
+      "brand_owner_entity_id": null,
+      "brand_owner": null,
+      "platform_entity_id": null,
+      "region_codes": null,
+      "start_date": null,
+      "start_date_precision": null,
+      "end_date": null,
+      "end_date_precision": null,
+      "announced_at": null,
+      "announced_at_precision": null,
+      "status": "past",
+      "validity": "historical",
+      "verified_at": "2026-12-12",
+      "summary": "PVH가 공개한 Tommy Hilfiger 2024년 봄 광고에 Stray Kids 단체가 참여했다. 해당 캠페인 이력에 한정한다.",
+      "source_url": "https://www.pvh.com/news/tommy-hilfiger-spring-2024-stray-kids",
+      "evidence": [
+        {
+          "title": "PVH — Tommy Hilfiger 2024 봄 Stray Kids 캠페인",
+          "url": "https://www.pvh.com/news/tommy-hilfiger-spring-2024-stray-kids"
         }
       ]
     }
